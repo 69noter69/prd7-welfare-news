@@ -1,0 +1,669 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T09:29:16Z",
+  "window": {
+    "from": "2026-11-29T07:28:20Z",
+    "to": "2026-11-30T09:28:20Z"
+  },
+  "stats": {
+    "fetched": 230,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 19646,
+    "ai_output_tokens": 14194,
+    "cost_thb": 0.33,
+    "runs": 1,
+    "kept": 43,
+    "eastern": 0,
+    "national": 43,
+    "new": 43,
+    "followups": 0,
+    "sources": 28
+  },
+  "items": [
+    {
+      "id": "b2608c9b",
+      "title": "UPDATE: คลังพลิกฐานข้อมูล ‘บัตรสวัสดิการแห่งรัฐ’ เร่งพาคนพ้นความยากจน-ไล่จับสวมสิทธิ กระทรวงการคลังเตรียมใช้ฐานข้อมูลผู้ถือบัตรสวัสดิการแห่งรัฐเพื่อขับเคลื่อน 2 ภารกิจสำคัญ ได้แก่ 1) การพาคนพ้นความยากจน โดยวางแนวทางสร้างงานสร้างอาชีพให้คนวัยทำงาน และ 2) การไล่จับ",
+      "summary": "กระทรวงการคลังเตรียมใช้ฐานข้อมูลผู้ถือบัตรสวัสดิการแห่งรัฐ ขับเคลื่อน 2 ภารกิจ ได้แก่ การพาคนพ้นความยากจนโดยวางแนวทางสร้างงานและสร้างอาชีพให้คนวัยทำงาน และการไล่จับผู้สวมสิทธิ์ เพื่อให้การช่วยเหลือเข้าถึงผู้มีสิทธิ์อย่างแท้จริง",
+      "url": "https://news.google.com/rss/articles/CBMiywdBVV95cUxNSTZqSUNEb1RfOXlZTDVwMWhPV3pKNjgyNGlrRWk3WUFYM1JWQnU4dTRqOUoxZjFMRlpjVUhlX2NPSnpVbTh5OEdzcl9xUGFELVcwSUsySUJ5WE9BNWN5MWpPdVJXSl9IWDZKRUNfTTFmX3FKZ29jZDk2TnU0RkdkVkJmWEZDVWZZdU8tdUdFcHYxZ19OM1NINUE0UndTcUNRR2gxUWktbW1oUEluUnpPTnFwLXBlOHFKb1p6LWs1dlFEZjdScHBRUmZhOWRJSUlaUE5MVEtSWHQ0LXZYLU1MNUxFa01GUWg3R19RS1NHZnFRWUttcFdEWEhJUHh6akpPOFdqRW9hUzc1V1FCOUdUOExaTzNaY2lUQUZYZ0VDUXNzLTBLazJRN0ZCclRGc2MzbEpRVDVRcDZkZzZLVTJwU2UwcUFYV2VsUDg5TG9Zck1HcTBuejNtWVg2S21hZWVOQmQwTkhQTGJkN3pXVElLRjFLX0xLLTJMcEI4NjJHaEFSOXNnNmNrcU80YzZIcWlLM2NpU3BNSXpQeHJSeUJ1ZDBtX2ZxLXA5U2RxdC1uWTN2a2Fmb09SdW9BaXNmdHdHZ3NNRkpfdEJwMTVKWXZOOWxsM1RrOFB1YWZReEFScHBMRTVKVTdNSERqcFlHM1JoSk1DcEhEN1NmTTdyaXVDV1dBNEZEb0U5TkpkTnNqQWphWGFvYlpHNEM4NjR1dGpReV9YT3duQ09maEJXaE1IV095RlZTOEQ3eDJ6QlFZdzBIcWpldGFmSXFrR1lZSUVJV3hUOVd1VE00T1IzVHRnYmZ3cG5FWVFpLVVBUVVKOVVjSmMzbmdTUHpIY0wxdGxGSTJWdV9Denp5b18zM0U3YVZZblpSWTJZVFZxTDJac2JUaTVJcEhVakF5Z3Y4eUhhblctbGtEYXFGaW5FMFdhczVtRUxjeE9GenVnWENURjFvbXVoRW1SOXhRaXAxSHp4TkNsYU5VUzQ0VUY4NXZjUnRJQWw5VVR2NWpsb2pCRGRlVFlDTEJIZ2U4U2RjTS1aaG81V1pabW9zTVpNTklFZHhIMm1fX293ZTd4UGJEbG5lQm84X3JpUnVFeHlfSkJlSkdaTTNQYzVBMHo0MHNkY2swbG52T3ZmYjMtc25VQW10YWpZYldsWGt0c1VjMTRyeFBEV3JtTV9TU3VxOGY3VlFzcG9VVXhtZVVVRlduTUJmVndYQ2d5RmlNcWhvY09ZRW5xZFl1d2JvdFRiWXZFcjlYSjFIN0J2bUxQVFlfa2NmR0NzVjMyLUt4bw?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-11-30T02:53:40Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "นโยบายรัฐระดับชาติที่เกี่ยวข้องกับผู้มีรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "50661b76",
+      "title": "คลังพลิกฐานข้อมูล ‘บัตรสวัสดิการแห่งรัฐ’ เร่งพาคนพ้นความยากจน-ไล่จับสวมสิทธิ",
+      "summary": "กระทรวงการคลังพลิกฐานข้อมูลบัตรสวัสดิการแห่งรัฐ เร่งพาคนพ้นความยากจนและไล่จับการสวมสิทธิ์ ข่าวนี้เป็นการรายงานการเตรียมการของกระทรวงการคลังเกี่ยวกับการใช้ฐานข้อมูลบัตรสวัสดิการแห่งรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zOG1KY3hmdzJtNWtVeC1Ydld2eFFRbHBKZnBVNlFDOEVJRXhGMmdVQWNyVEZrZ1BKSGk1UG9YQS1KT2xnOXU4eS1QTFZmWkQ2QURDVTVwQnlLNWR5Y1dITUNqNW5tUQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-11-30T03:03:41Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายสวัสดิการแห่งรัฐระดับชาติ"
+    },
+    {
+      "id": "f401ea64",
+      "title": "ตรวจวันโอน 3 กลุ่มเปราะบาง ธันวาคม 2569 ใช้จ่ายก่อนปีใหม่",
+      "summary": "ข่าวระบุการตรวจสอบวันโอนเงินให้กลุ่มเปราะบางสามกลุ่มในเดือนธันวาคม 2569 เพื่อให้ประชาชนนำไปใช้จ่ายก่อนปีใหม่ รายละเอียดวันโอนและจำนวนเงินต่อกลุ่มไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB2YWZwX2ZpTmg2YXFUZ1hZUnNqdnM5bi1IOWlXcTJrT3R2d1VNVlpnNzFpMl8zTGc0SEd1M2hwb1pEY0VETWc?oc=5",
+      "source": "www.ch7.com",
+      "published_at": "2026-11-30T08:13:42Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินช่วยเหลือกลุ่มเปราะบางเข้าถึงประชาชนโดยตรง"
+    },
+    {
+      "id": "2069e277",
+      "title": "เจาะลึก บัตรสวัสดิการแห่งรัฐ ธันวาคม 2569 กดเงินสดได้กี่บาท",
+      "summary": "เป็นข่าวเจาะลึกเกี่ยวกับบัตรสวัสดิการแห่งรัฐในเดือนธันวาคม 2569 โดยเน้นจำนวนเงินสดที่ผู้ถือบัตรสามารถกดได้ ข้อความที่ให้มามีเพียงหัวข้อ ไม่มีจำนวนเงินระบุในข่าวที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Cb2V4YURsTEdITFAwa3BIU0hqVkYyN2hfVmpGcWQ3dF90NnFsNl9xaTlDMVA2RWktd1FDaFJtZ1RSZTdjcHdvZi1JZDhMR2lRc1RZc213?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-11-30T08:49:19Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เกี่ยวข้องกับเงินที่ผู้ถือบัตรได้รับโดยตรง"
+    },
+    {
+      "id": "01513a01",
+      "title": "หนี้ครัวเรือนไทย 16.43 ล้านล้านบาท หนี้เสียพุ่ง ฉุดกำลังซื้อปี 2027",
+      "summary": "รายงานระบุหนี้ครัวเรือนไทยอยู่ที่ 16.43 ล้านล้านบาท และหนี้เสียเพิ่มสูงขึ้น ซึ่งอาจฉุดกำลังซื้อของประชาชนในปี 2027 ข้อมูลส่วนอื่นของรายงานไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBreHBGOWJCUnI5aThHWHVJaGVDR1BnT2VOTmVZc0J6dEI5RU9xa1haOXBqRmtXTF9qajZTdlBrNGViRHp6VzBzTHlrQjVjNVJqV1o1bUxZNlpvZzR3eWp3?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-11-30T06:17:48Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "สถานการณ์หนี้ครัวเรือนกระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "5608b5bf",
+      "title": "กระทรวงการคลังใช้ฐานข้อมูลบัตรสวัสดิการแห่งรัฐ เตรียมสร้างงานและตรวจบริษัทสวมสิทธิ",
+      "summary": "กระทรวงการคลังใช้ฐานข้อมูลบัตรสวัสดิการแห่งรัฐ เตรียมสร้างงานให้ผู้ถือบัตรและตรวจสอบบริษัทที่สวมสิทธิ์ ข่าวระบุแนวทางดำเนินการเบื้องต้นโดยยังไม่มีรายละเอียดด้านงบประมาณหรือวันเริ่มต้น",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNYWNpcGJvLUtrRnFodE80Nm11ZWc0NllPSDJUcXhXRHVrWFJXWUxjaW1SSEhpaEp2VWRUSTJKZ3JCRlZSemd2OXNJckdZOWR3WW5UaUtENjBqNDY1N1NXN2pBbUxuYm55UFB2V0h1UmtLWEZid09ZQUxCWmstbjdfTXY0WGl4ZS14ZnQxTHVxanE4UGR3YzhDMmRfOXNqcDc3RzNtcWlzSXhvZTd3YjFXV2tzY0w3S2QtMVpsUWRiZ1RmblhFWnF0QVhWdm5ROXptM2lsOU1BZjVPZWpTV2U1VXc2YlViQVNwTEhobzVhVVNjZ1lZam42XzktbWI4TTU1Z0hadEdkeFE2MnRrVkdxWFRHb2d3MnMzUTdIQTlNTGxsZ3E0a0g5UjhqakV2cXNkSHRzQWNqdWhjdVBiVlZtVXRJUFZ1UQ?oc=5",
+      "source": "คลาวด์ปัง",
+      "published_at": "2026-11-30T04:10:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการเฉพาะเจาะจงต่อผู้ถือบัตรสวัสดิการ"
+    },
+    {
+      "id": "e23e47c3",
+      "title": "ผู้ว่าแบงก์ชาติ โชว์ 11 มาตรการ แก้หนี้ครัวเรือนปี 70 จ่อทบทวนเพดานดอกเบี้ย ช่วยปชช.ได้หลายล้านคน",
+      "summary": "ผู้ว่าการธนาคารแห่งประเทศไทยแถลง 11 มาตรการแก้ปัญหาหนี้ครัวเรือนสำหรับปี 2570 และจะทบทวนเพดานดอกเบี้ย ระบุว่ามาตรการจะช่วยประชาชนได้หลายล้านคน รายละเอียดแต่ละมาตรการไม่ปรากฏในเนื้อข่าวที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93OXZUdC1NU1hyYzhoMUtja09ES3IxWTRRUHZoMFVVTnpWb29pSnJQRDdEUEhldFRHZVY1YTF3emR0LU8xUy1uZFJic3JPaTRLLUtrMXRxSHBnWFU?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-11-29T23:11:55Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "นโยบายแก้หนี้ครัวเรือนระดับชาติที่ส่งผลต่อประชาชนจำนวนมาก"
+    },
+    {
+      "id": "aedb46e0",
+      "title": "โอกาสทองคนอยากมีบ้าน! รัฐบาลจัดหนักส่ง 'การเคหะฯ' ลดราคา 16 โครงการสูงสุด 30% เริ่มต้น 2.5 แสน จองแค่ 1,000 บาท กู้ไม่ผ่านเช่าซื้อตรงได้-ยกเว้นเช็กเครดิตบูโร!",
+      "summary": "รัฐบาลสั่งการให้การเคหะแห่งชาติลดราคาบ้าน 16 โครงการ สูงสุดร้อยละ 30 โดยราคาเริ่มต้นที่ 2.5 แสนบาท จองได้ด้วยเงินเพียง 1,000 บาท และผู้ที่กู้ซื้อบ้านไม่ผ่านสามารถเข้าโครงการเช่าซื้อตรงได้ พร้อมยกเว้นการตรวจเครดิตบูโร",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KcU93MHpNek9TSzJ4aUtHWU9vRkJKdWI0Vm5HTm9yeTc3NExidmdxdWF5djItdXhrR21YTmNXbUc4WTJXTGJDYUtJVlRHSWU3dmhYR194ZjVwU2VmOUlXY3F1T2VjTmVQWkJNQ0Vn?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-11-29T14:27:00Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "มาตรการที่มีตัวเลขราคาและเงื่อนไขชัดเจน เอื้อประชาชนรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "88205d99",
+      "title": "'วิทัย' กาง 11 แผนงาน ธปท.ปี 70 ชูแก้หนี้ครัวเรือน-หนุน SME เข้าถึงสินเชื่อ-กำกับดูแล Non Bank",
+      "summary": "นายวิทัย เปิดเผยแผนงาน 11 ประการของธนาคารแห่งประเทศไทย (ธปท.) ประจำปี 2570 โดยให้ความสำคัญกับการแก้ไขปัญหาหนี้ครัวเรือน การสนับสนุนให้ผู้ประกอบการ SME เข้าถึงสินเชื่อ และการกำกับดูแลผู้ประกอบธุรกิจ Non Bank รายละเอียดของแต่ละแผนงานไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TSWJYM3VhV1dIeVR4Q3JZWUVPUy14cWtCeXhUQV9FcU9YeE9Ic2JsVEJ6SnFCMEYySFg2aTEteG5NVTZwbFpwS2pTcmppMVdyWHpIWi1CS2l5US1kSzRmOXU3d0lfTTZ4YnZNcnhB?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-11-30T07:07:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "แผนแก้หนี้ครัวเรือนเป็นมาตรการระดับชาติ"
+    },
+    {
+      "id": "850fbcdf",
+      "title": "“คลัง” ดันสร้างงาน–เพิ่มรายได้ผู้ถือ “บัตรสวัสดิการแห่งรัฐ” มุ่งแก้จนยั่งยืน",
+      "summary": "กระทรวงการคลังผลักดันการสร้างงานและเพิ่มรายได้ให้ผู้ถือบัตรสวัสดิการแห่งรัฐ โดยมุ่งเป้าแก้ปัญหาความยากจนอย่างยั่งยืน ข่าวไม่ได้ระบุรายละเอียดมาตรการเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4xWXdwODB5bFhZMjJUc2pnaDNKYk1rQ09mVzJfVVd0Zy1lNWdGTVFrcDc3ZHZHZEdidDhQS2ZHSWhROTMzcXh4MGtLRThzMlBqTnVv?oc=5",
+      "source": "ข่าวหุ้นธุรกิจออนไลน์",
+      "published_at": "2026-11-30T05:19:37Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการแก้จนต่อผู้ถือบัตรสวัสดิการ"
+    },
+    {
+      "id": "b2170a6e",
+      "title": "“เอกนิติ” เผยไทยช่วยไทยพลัส 60/40 ครบ 6 เดือน ช่วยลดค่าครองชีพ จ่อสรุปผลให้นายกฯ ก่อนพิจารณาต่อโครงการ",
+      "summary": "นายเอกนิติเปิดเผยว่าโครงการไทยช่วยไทยพลัสรูปแบบ 60/40 ครบ 6 เดือนแล้ว ช่วยลดค่าครองชีพ และจะสรุปผลเสนอนายกรัฐมนตรีก่อนพิจารณาดำเนินโครงการต่อ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zTUdRa3F4TFFRRDhFZmo1MV9KM3VIYnRkbktVRi1ydmJxalkzbFhBZS0tYksxWERDQVZYX3N6aXlEVjR5TUI3TEg0OWNoRTk1Y19EZFZ4LWVRRmFXV2luXzNR?oc=5",
+      "source": "efin.finance",
+      "published_at": "2026-11-30T02:14:50Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ข้อมูลยืนยันจากรัฐมนตรีเกี่ยวกับผลและขั้นตอนต่ออายุโครงการค่าครองชีพ"
+    },
+    {
+      "id": "f4a4e948",
+      "title": "“ไทยช่วยไทยพลัส” ครบ 6 เดือน ช่วยลดค่าครองชีพได้ผลดี รอประเมินงบ-เศรษฐกิจก่อนเคาะต่ออายุ",
+      "summary": "โครงการไทยช่วยไทยพลัสซึ่งใช้รูปแบบ 60/40 ครบระยะ 6 เดือนแล้ว รายงานว่าช่วยลดค่าครองชีพได้ผลดี ทั้งนี้ต้องรอประเมินงบประมาณและสภาพเศรษฐกิจก่อนพิจารณาต่ออายุโครงการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWR2RVNFRwQnVzMC1RcnNfbnFrdF9SWUlVVUg0TERXX1BYRWxpbEpXVmwzTDcxYkFWSXdPMFVpY0VQYU1fSVRCTXFuQncwYWpUTFZOLWRn?oc=5",
+      "source": "THE BETTER",
+      "published_at": "2026-11-30T01:52:16Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "โครงการช่วยเหลือค่าครองชีพระดับชาติ มีกำหนดการพิจารณาต่ออายุ"
+    },
+    {
+      "id": "f017c37e",
+      "title": "กยศ. เตรียมส่ง SMS 4 รูปแบบ แจ้งเตือนผู้กู้ค้างชำระ 30 พ.ย. นี้",
+      "summary": "กยศ. เตรียมส่ง SMS 4 รูปแบบแจ้งเตือนผู้กู้ที่ค้างชำระ โดยเริ่มวันที่ 30 พ.ย. 2569",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81bDJnSkRGaElxWW5ZV3BYMXlwVUh1MnBFTmlwdHh6SDhNUHhOdUhKcHF2WTJTbmJqdDNzVW81YWpMYmdJMmhtdFQwTXlfYno2aFpGcGdn?oc=5",
+      "source": "THE BETTER",
+      "published_at": "2026-11-30T07:35:48Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวกับลูกหนี้กยศ. มีวันที่ชัดเจน"
+    },
+    {
+      "id": "7e1ad122",
+      "title": "ตัวแทนผู้ประกันตน ขีดเส้น 3 พ.ย. \"จุลพันธ์-สปส.\" ตั้งบอร์ดประกันสังคมชุดใหม่",
+      "summary": "ตัวแทนผู้ประกันตนกำหนดเส้นตายวันที่ 3 พ.ย. ให้นายจุลพันธ์และสำนักงานประกันสังคม (สปส.) เร่งดำเนินการตั้งคณะกรรมการประกันสังคมชุดใหม่ ซึ่งเป็นหน่วยกำกับดูแลสิทธิประโยชน์ของผู้ประกันตนทั่วประเทศ รายละเอียดเพิ่มเติมยังไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14YXVOak1VZEhzenJpWTE3WXNyNGZNaW15RTFXUUhTS01pM25jdV92bTAydXJSakstV0wzb2lrOE9EVU1MUVl0WjlkYTZxWkw0U0taV3pIMno?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-11-30T05:27:05Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวข้องกับสิทธิประโยชน์ผู้ประกันตนและมีกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "ffd08826",
+      "title": "เริ่ม 30 พ.ย. นี้ กยศ. ส่ง SMS ชวน “พี่ชำระหนี้เพื่อน้อง” ย้ำไม่มีแนบลิงก์",
+      "summary": "กองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) จะเริ่มส่ง SMS ชวนผู้กู้ค้างชำระให้ชำระหนี้เพื่อส่งต่อโอกาสให้น้อง ตั้งแต่วันที่ 30 พ.ย. 2569 โดยย้ำว่าข้อความไม่มีการแนบลิงก์",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB0LV9EMDZ2SkpIekt4RWZFT1pXY0NVNVdRMkhFczJYZ1lGYzhpMVRaN2U4dGQ0aHBXMG5RU1NvZGxOZURQaVFqaUxnYkRoRXR1bEduRA?oc=5",
+      "source": "วารสารการเงินธนาคาร",
+      "published_at": "2026-11-30T04:46:55Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวกับลูกหนี้ที่เป็นประชาชนทั่วไป มีวันที่เริ่มชัดเจน"
+    },
+    {
+      "id": "4b519782",
+      "title": "วันนี้วันสุดท้าย ยื่นขอรับเงินเยียวยาน้ำท่วม กทม. เช็กขั้นตอน-วิธีตรวจสอบสถานะ",
+      "summary": "วันนี้เป็นวันสุดท้ายในการยื่นขอรับเงินเยียวยาน้ำท่วมของกรุงเทพมหานคร ประชาชนสามารถตรวจสอบขั้นตอนและสถานะการขอรับเงินได้ ข่าวไม่ระบุจำนวนเงินเยียวยาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1WjBFVktDTHFWSGF3NFFvS3FCRTZieDB4U0U0Wjd0aDcxS01yNjg4TVN1c29xUFNmOVV6NExldWgyMFJGNk9adzhVQTBTSW9XRHNFSzNLdWFhcGFFVlVXWUdnQQ?oc=5",
+      "source": "thairath.co.th",
+      "published_at": "2026-11-30T00:54:25Z",
+      "category": "disaster",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีกำหนดเส้นตายและกระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "b2fb51c2",
+      "title": "อบต.กลาย เชื่อม กปท.-กองทุนสุขภาพชุมชน ดูแลผู้มีภาวะพึ่งพิง-ผู้สูงอายุ",
+      "summary": "องค์การบริหารส่วนตำบลกลาย จังหวัดนครศรีธรรมราช เชื่อมงบกองทุนหลักประกันสุขภาพระดับท้องถิ่น (กปท.) กับกองทุนสุขภาพชุมชน ใช้จัดหาผ้าอ้อมผู้ใหญ่และเตียงผู้ป่วยพร้อมรถเข็นให้ยืม เพื่อลดค่าใช้จ่ายของครอบครัวที่ดูแลผู้สูงอายุและผู้มีภาวะพึ่งพิงที่บ้าน ข่าวลงวันที่ 29 พ.ย. 2569",
+      "url": "https://www.hfocus.org/content/2026/11/40454",
+      "source": "Hfocus",
+      "published_at": "2026-11-29T10:28:33Z",
+      "category": "elderly",
+      "provinces": [
+        "นครศรีธรรมราช"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการท้องถิ่นที่ช่วยผู้สูงอายุและผู้พึ่งพิงโดยตรง มีผลต่อครอบครัวในพื้นที่"
+    },
+    {
+      "id": "7a29bdf0",
+      "title": "กยศ. เตรียมส่ง SMS ถึงผู้ค้างชำระ 4 กลุ่ม แจ้งยอดหนี้ ชวนคืนเงินส่งโอกาสให้น้อง",
+      "summary": "กยศ. เตรียมส่ง SMS ถึงผู้ค้างชำระ 4 กลุ่ม แจ้งยอดหนี้และชวนชำระเพื่อส่งโอกาสให้น้องได้รับการศึกษา",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RaUJ2Wlk5b0h6WnNnOGJvbXJsczl2azB6ZTB1MDdHajlhaE9EQ2JlaGFGT2FQNXA3WnZ2Q0R6SGdMa2FKVkxEMVE1NG9VQ3RJT0h2YmVpZ24?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-11-30T05:25:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "เกี่ยวกับลูกหนี้กยศ. ต่อเนื่องจากข่าวเดียวกัน"
+    },
+    {
+      "id": "71313d00",
+      "title": "เช็ก SMS 4 รูปแบบ กยศ. ดีเดย์ส่งทวงหนี้รุ่นพี่ช่วยรุ่นน้อง ย้ำไม่มีแนบลิงก์เด็ดขาด",
+      "summary": "กยศ. เตรียมส่ง SMS ทวงหนี้รูปแบบ 4 แบบ ในรูปแบบชวนรุ่นพี่ช่วยรุ่นน้อง โดยเริ่มดำเนินการ 30 พ.ย. 2569 และย้ำว่าไม่มีการแนบลิงก์",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9JU21aeGNUamNZdWxqNHgwV3pzVE1KV1BwanVZZVZBaFA4TldKT05MYi1xUUdGRk9aVjl0WUFMUXF6R25BNHBOa1FiblJXb1owMS04?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-11-30T05:11:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "เกี่ยวกับลูกหนี้กยศ. มีวันเริ่มชัดเจน"
+    },
+    {
+      "id": "64276ee3",
+      "title": "ประกันสังคม เดือนธันวาคม 2569 ม.33-ม.39-ม.40 จ่ายกี่บาท",
+      "summary": "ข่าวรายงานอัตราเงินที่ผู้ประกันตนมาตรา 33 มาตรา 39 และมาตรา 40 จะได้รับในเดือนธันวาคม 2569 แต่เนื้อหาในข่าวที่ได้รับไม่แสดงจำนวนเงินเฉพาะแต่ละมาตรา",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aM1V0VUxIbHRKQTktWVVFTlMtY3BMTlpkeEVGSG5Ca2JhSmJkYkV2UzVlUVpZc2YyRFNBdDluRUNmNGtNczVBd3JpNjA?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-11-30T04:46:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เกี่ยวกับสิทธิประโยชน์ประกันสังคมที่ประชาชนได้รับโดยตรง"
+    },
+    {
+      "id": "ae0dacf3",
+      "title": "สปสช. รื้อบัตรทองปฐมภูมิ ปรับสูตรจ่ายวัดผลดูแลเชิงรุกแทนนับหัวผู้ป่วย",
+      "summary": "สปสช. ปรับระบบจ่ายเงินบัตรทองในระดับปฐมภูมิ โดยเปลี่ยนจากการนับจำนวนผู้ป่วยเป็นการวัดผลการดูแลเชิงรุก ข่าวให้รายละเอียดหลักการเบื้องต้น ยังไม่ระบุวันเริ่มใช้หรือจำนวนเงิน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YSGhhT3FHbVl5SEY3RVJPYno2eG1YZ0loTVRSbmJvSHQzcDBiVTdEQTZMYWhmNThielVaR29VRklRc2FKOU4xZnBLdzlfNVdUYnFVRV93?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-11-29T12:05:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มีผลต่อการดูแลสุขภาพของผู้ถือบัตรทอง"
+    },
+    {
+      "id": "75cc14bc",
+      "title": "'กยศ.' ส่ง SMS ชวนลูกหนี้ 4 กลุ่มชำระหนี้ ส่งต่อโอกาสให้น้อง",
+      "summary": "กยศ. ส่ง SMS ชวนลูกหนี้ 4 กลุ่มชำระหนี้เพื่อส่งต่อโอกาสให้น้อง โดยไม่มีการแนบลิงก์ในข้อความ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HRHlxUXB4TzM3MEpfNTF6Qnp3MzJVYXRITGxhT1c3WEExYUpkR3BkdzlyZWdBbmdxelRVQjViR1h6aWhFUGF2ZF9tVDY1RzVhZEx2VGpPYVFHdkxT?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-11-30T07:09:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "เกี่ยวกับลูกหนี้กยศ. ข้อมูลซ้ำกับข่าวอื่น"
+    },
+    {
+      "id": "c862a182",
+      "title": "‘ปฐมภูมิ’ ไม่ใช่แค่เบื้องต้น แต่คือหัวใจสำคัญ ชี้ปรับงบ 500 บาทต่อคน วัดผลที่ ‘สุขภาพดีขึ้นจริง’",
+      "summary": "ผู้อำนวยการกองสนับสนุนระบบสุขภาพปฐมภูมิเผยทิศทางปีงบประมาณ 2570 เน้นการลงทุนก่อนป่วยและลดงานเอกสาร โดยปรับงบเป็น 500 บาทต่อคน และวัดผลจากสุขภาพที่ดีขึ้นจริง นำร่องใน 108 อำเภอเริ่ม 1 ธ.ค. 2569 ร่วมกับทีมสุขภาพ 3 หมอและท้องถิ่น",
+      "url": "https://www.hfocus.org/content/2026/11/40455",
+      "source": "Hfocus",
+      "published_at": "2026-11-30T02:41:55Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีการปรับงบและวันเริ่มนำร่องชัดเจน"
+    },
+    {
+      "id": "a6462867",
+      "title": "กคช. เปิดเกมรุกตลาดที่อยู่อาศัย! จัดโปรโมชัน 16 โครงการ ลดสูงสุด 30% ดอกเบี้ยเริ่ม 1.5% เพิ่มโอกาสคนไทยมีบ้านเป็นของตนเอง",
+      "summary": "การเคหะแห่งชาติ (กคช.) จัดโปรโมชันโครงการที่อยู่อาศัยรวม 16 โครงการ ลดราคาสูงสุดร้อยละ 30 พร้อมอัตราดอกเบี้ยปีแรกเริ่มต้นร้อยละ 1.5 เพื่อเพิ่มโอกาสให้ประชาชนมีที่อยู่อาศัยเป็นของตนเอง ข่าวไม่ระบุระยะเวลาการจัดโปรโมชัน",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE14UUFnQ3NrakJDSGRFdG1JRXdJOGpteDdZbnBhWDE1QVItUG01d0JBS1F4Nk9MZEtkcnhuTjJjNVZXdUZIaDluUDRpZw?oc=5",
+      "source": "RYT9",
+      "published_at": "2026-11-30T02:22:59Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการที่อยู่อาศัยของรัฐที่ช่วยผู้มีรายได้น้อยเข้าถึงบ้าน"
+    },
+    {
+      "id": "d2838aa9",
+      "title": "เลื่อนช่วยชาวนาไร่ละ 1,000 ปล่อยให้ฝันลม ๆ แล้ง ๆ ต่อไป?",
+      "summary": "ข่าววิจารณ์การเลื่อนการจ่ายเงินช่วยเหลือชาวนาไร่ละ 1,000 บาท ซึ่งอาจทำให้เกษตรกรต้องรอการช่วยเหลือต่อไป เนื้อหาในข่าวไม่ระบุกำหนดการจ่ายใหม่หรือจำนวนผู้ได้รับผลกระทบ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAxVzJmYkJyNnhYX0VSUG8wYUtFbG5KWTZ4MC1hRWFObU42OUpvVkVNMHRYc2x1ZlNEQUJvQWVJQTNVcGQ2Q0RFdE9MTjR3aGRQVWExT09sUVhROWw2WUE?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-11-30T02:11:00Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "การเลื่อนมาตรการช่วยเหลือเกษตรกรโดยตรง แต่ข้อมูลยังไม่ครบถ้วน"
+    },
+    {
+      "id": "7b155218",
+      "title": "ผู้ประกันตนบุกประกันสังคม จี้ตั้งบอร์ดชุดใหม่ใน 3 ธ.ค. ทวงคำตอบปมตัดสิทธิ์ผู้สมัครคะแนนสูง-จี้เปิดงบย้อนหลัง",
+      "summary": "ผู้ประกันตนเข้ายื่นต่อสำนักงานประกันสังคมเรียกร้องให้จัดตั้งคณะกรรมการชุดใหม่ภายในวันที่ 3 ธ.ค. 2569 เพื่อให้คำตอบกรณีตัดสิทธิ์ผู้สมัครที่ได้คะแนนสูง และขอให้เปิดเผยงบประมาณย้อนหลัง",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NQUZFV0o2Rkg5R1I5TG5TM21DYjhYRmgtc3pweHdrTndoSVpDNldpc2ZSem5JY0l4WVpubm9CVEp0Vjc2T2EyMWRHTVg2Uzl1RDZHOERaSjdZYlZwcDN5d3dvX3cyTTBBRjVvVQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-11-30T05:21:56Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวข้องกับสิทธิประกันสังคมของผู้ประกันตน มีกำหนดเวลา"
+    },
+    {
+      "id": "1db69db5",
+      "title": "“วิทัย” เปิด 3 ภารกิจธปท.ปี 70 ผ่าตัดหนี้ครัวเรือน-ดันสินเชื่อ SME ปฏิรูป Non-Bank จ่อออก 11 มาตรการช่วยเหลือ",
+      "summary": "นายวิทัย รัตนากร ผู้ว่าการธนาคารแห่งประเทศไทย เปิดเผยภารกิจปี 2570 ได้แก่ การแก้ปัญหาหนี้ครัวเรือน การดันสินเชื่อ SME และการปฏิรูป Non-Bank โดยเตรียมออกมาตรการช่วยเหลือ 11 มาตรการ ข่าวยังไม่ระบุรายละเอียดของแต่ละมาตรการ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ec25lQnY2TXVZci1XaERKTUhFS1diTGNlV0JOWnl0ZTB3VnFNMS1pOFJDbEUwV2xWYmdIcC1Bc055ejhEc2poY2RhSHNfOXJDTU5fdkYxWDdHOWNGUTI0Z1F3?oc=5",
+      "source": "efin.finance",
+      "published_at": "2026-11-30T01:54:46Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการช่วยเหลือหนี้ครัวเรือนที่มีจำนวนชัดเจน"
+    },
+    {
+      "id": "b244a859",
+      "title": "รัฐบาลลดข้อจำกัดทางการเงิน เปิดโอกาสคนไทยมีบ้าน! พม. โดยการเคหะแห่งชาติ จัดโปรโมชัน 16 โครงการทั่วประเทศ ลดสูงสุด 30% ดอกเบี้ยปีแรกเริ่มต้น 1.5% เงินจองเริ่มต้นเพียง 1,000 บาท | สวพ.FM91",
+      "summary": "พม. โดยการเคหะแห่งชาติจัดโปรโมชันโครงการที่อยู่อาศัย 16 โครงการทั่วประเทศ ลดราคาสูงสุดร้อยละ 30 ดอกเบี้ยปีแรกเริ่มต้นร้อยละ 1.5 และเงินจองเริ่มต้นเพียง 1,000 บาท เพื่อให้ประชาชนเข้าถึงการมีบ้าน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5makFkUDJRRUt3X1AtS0k1bkdDMjFTM2FqbVBZNWhKcU5XT3hOSzY3VWRHbU9XSzBzbmRvYlZsZkxYMU9UMkhHRWRyS2phbHVTZ296SXZB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-11-29T19:11:58Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการที่อยู่อาศัยพร้อมเงื่อนไขการเงินที่เข้าถึงได้"
+    },
+    {
+      "id": "ae3c9c96",
+      "title": "ผู้ประกันตนฮึ่ม! จี้ตั้งบอร์ดประกันสังคมชุดใหม่ภายใน 4 ธ.ค. ขีดเส้น 3 ธ.ค. ต้องชัด ไม่งั้นปักหลักค้างคืน",
+      "summary": "ผู้ประกันตนเรียกร้องให้มีการตั้งคณะกรรมการประกันสังคมชุดใหม่ภายในวันที่ 4 ธันวาคม และกำหนดเส้นตายวันที่ 3 ธันวาคมให้มีความชัดเจน มิฉะนั้นจะปักหลักค้างคืนเพื่อเรียกร้อง ข่าวไม่ระบุการตอบสนองจากหน่วยงานที่เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHVDBDWl96ZXpXcC1UZ0tfalFSbzg4RGlPTjN5bTB0djhJSlRNazdGSTFGbmNHQUlZUWdXQnFNYVVQNWdYREZjcHE1WFBFeHhFbGZMT1JR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-11-30T08:55:33Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวข้องกับสิทธิผู้ประกันตนและมีกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "306c1837",
+      "title": "ปชป. พาชาวแฟลตคลองจั่น ฟ้องศาลปกครอง เอาผิด “ชัชชาติ-กทม.” บริหารน้ำท่วมพลาด เยียวยาล่าช้า",
+      "summary": "พรรคประชาธิปัตย์พาชาวแฟลตคลองจั่นฟ้องศาลปกครองเอาผิดผู้ว่าราชการกรุงเทพมหานครและกรุงเทพมหานคร โดยกล่าวหาว่าบริหารจัดการน้ำท่วมผิดพลาดและเยียวยาล่าช้า",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybk5NZ0RhU0NfcjJjWjhrZzFLTlp2cnEteG5wTzBuYTlWZjh6NGNpWWdBT3NFQi04SERneWRUTFpmYkVSZE1wN3hNRzJCLUZvYnhoQ3FxYzZER1U?oc=5",
+      "source": "thairath.co.th",
+      "published_at": "2026-11-30T05:08:09Z",
+      "category": "housing",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "ผลกระทบต่อประชาชนในที่อยู่อาศัยและการเยียวยา แต่เป็นข้อพิพาททางการเมือง"
+    },
+    {
+      "id": "10e397f4",
+      "title": "ผู้ว่าฯ แบงก์ชาติเปิด 3 ภารกิจหลักปี 2570 แก้หนี้ครัวเรือน พลิกสินเชื่อ SME ให้เป็นบวก ยกระดับกำกับ Non-Bank",
+      "summary": "ผู้ว่าการธนาคารแห่งประเทศไทยกำหนดภารกิจหลักปี 2570 ได้แก่ การแก้หนี้ครัวเรือน การพลิกสินเชื่อ SME ให้เป็นบวก และยกระดับการกำกับดูแลสถาบันการเงินนอกระบบธนาคาร (Non-Bank) ข่าวเป็นการประกาศเป้าหมายในภาพกว้าง",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02ZkZWX0xFdVp5VWVqZGZoRkpRc3F1YTVPTlVQOUM3d2QwYlBwNGdMY09lSndvLUxTcTlQM3VHdmVBUG5ITnVaUnl3OXpFdjFLQkE2TTkta0tsLXNXUmt1OUFXbjJqU2ptZV9EV0hR?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-11-30T04:40:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับหนี้ครัวเรือนแต่เป็นการประกาศภารกิจในภาพรวม"
+    },
+    {
+      "id": "c0b7b31a",
+      "title": "\"หมออนุกูล\" ชี้ CARE Model เปลี่ยนวิธีจ่าย แต่ยังไม่แก้โครงสร้างงบ ห่วงโควตากระทบผู้ป่วย",
+      "summary": "นายแพทย์อนุกูลจากชมรมโรงพยาบาลศูนย์และโรงพยาบาลทั่วไปชี้ว่า CARE Model เป็นเพียงการปรับวิธีจ่ายงบผู้ป่วยใน ยังไม่ใช่การเปลี่ยนแปลงใหญ่ แม้ปี 2570 จะได้งบเพิ่มเกือบ 2 หมื่นล้านบาท แต่กังวลว่าโควตา RW ที่เต็มจะกระทบบริการฉุกเฉินและการส่งต่อผู้ป่วย",
+      "url": "https://www.hfocus.org/content/2026/11/40456",
+      "source": "Hfocus",
+      "published_at": "2026-11-30T03:04:04Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับบัตรทองและผู้ป่วย แต่เป็นความเห็นวิพากษ์"
+    },
+    {
+      "id": "20e83365",
+      "title": "‘ธนพงษ์’ เปิดใจปมถูกตัดสิทธิบอร์ดประกันสังคม กางไทม์ไลน์โต้กระบวนการไต่สวนไม่เป็นธรรม",
+      "summary": "นายธนพงษ์เปิดเผยเกี่ยวกับกรณีถูกตัดสิทธิการเป็นกรรมการบอร์ดประกันสังคม พร้อมชี้แจงไทม์ไลน์กระบวนการไต่สวนที่ตนเห็นว่าไม่เป็นธรรม ประกันสังคมเป็นระบบสวัสดิการสำคัญของแรงงาน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBWSHdDeE1WeVR6WDZPLXhXbnFkclJ5M1FoVFNVTnZlSUhZTk5wMEY5VHFRanktbXVVT2Z3dmRWRWRWTnJsVUpsU1p6NDRLWVRvd2lJYmdrRQ?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-11-29T09:21:39Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการกำกับดูแลระบบประกันสังคม"
+    },
+    {
+      "id": "f62d8d85",
+      "title": "พาณิชย์เร่งระบายลำไย เอกชน 10 บริษัทช่วยซื้อกว่า 16,000 กก. ราคาผลผลิตเริ่มทรงตัว",
+      "summary": "กรมการค้าภายในเร่งระบายลำไยช่วยเกษตรกรหลังผลผลิตออกสู่ตลาดแล้วกว่าร้อยละ 40 โดยเปิดจำหน่ายที่สามย่านมิตรทาวน์ 8 วัน ยอดขายทะลุ 4,000 กิโลกรัม และมีเอกชน 10 บริษัทช่วยซื้อลำไยกว่า 16,000 กิโลกรัม ทำให้ราคาผลผลิตเริ่มทรงตัว",
+      "url": "https://www.prachachat.net/economic/news-2104320",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-11-30T07:31:50Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ช่วยเหลือเกษตรกรด้านราคาผลผลิต แต่เป็นมาตรการระดับปฏิบัติการ"
+    },
+    {
+      "id": "32dae72d",
+      "title": "เปิดโควตา ‘RW’ แต่ละเขต ภายใต้ CARE Model ใช้คาดการณ์เงินที่จะได้ จากงบ IP บัตรทอง' 70",
+      "summary": "รายงานเปิดเผยโควตา RW แยกตามเขตภายใต้ CARE Model ซึ่งใช้คาดการณ์เงินงบผู้ป่วยในบัตรทองปี 2570 รายละเอียดตัวเลขไม่ปรากฏในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ObzVNQ2xuSlpRdzVmNzFPbjBReVlCVVFrNERrVlotbUNzRGJrZXRta2htbURnT0Z3TUZNVW5wckI4REJhZnpKaHhjeWpYYjBlX2hUMFJlcER1VFU?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-11-30T04:47:43Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับงบบัตรทอง แต่ข้อมูลในเนื้อข่าวจำกัด"
+    },
+    {
+      "id": "2dfd401f",
+      "title": "เปิดเอกสารลับ กกต.สปส. ตัดสิทธิ์ ‘ธนพงษ์’ นั่งบอร์ดประกันสังคม",
+      "summary": "มีรายงานเกี่ยวกับเอกสารที่เกี่ยวข้องกับการตัดสิทธิ์นายธนพงษ์ในการเป็นกรรมการบอร์ดประกันสังคม ข่าวระบุเพียงหัวข้อ เนื้อหาโดยละเอียดไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MdDQ4akwtQVZmcDB1UG5ka0pIWER4NzQ4RXdneWlaWnhIQzE2azRueGZNemJJYnQ2aU9uZDZ3dllOU2p3czMzbFJjbV8tZ2dMelR2S2RYNktueG8?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-11-29T13:00:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับประกันสังคม แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "d2a7c539",
+      "title": "ธปท. เดินเกมรุกคุม Non-bank ปลดภาระลดหนี้ครัวเรือน",
+      "summary": "ธนาคารแห่งประเทศไทยดำเนินมาตรการกำกับผู้ประกอบธุรกิจ Non-bank เพื่อลดภาระหนี้ครัวเรือน ข่าวมีเพียงหัวข้อ ไม่มีรายละเอียดมาตรการหรือวันที่บังคับใช้",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vRktDMS1DcnVram9zcXpBV290d044TWFZNW90VF9sajFOcVB4dGhQdUVXRDVYQ2FfZVNPTlJmc3ZzUEtlcWR1bjhzY3ozRi0zWms1TE93?oc=5",
+      "source": "มิติหุ้น",
+      "published_at": "2026-11-29T10:28:04Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับหนี้ครัวเรือน แต่เป็นข่าวสั้นและไม่มีรายละเอียด"
+    },
+    {
+      "id": "0c6ec16e",
+      "title": "“จตุพร” ผ่าปมร้อนประกันสังคม! \"ธนพงษ์\" ชนะ 9 แสนเสียงก็ไร้ความหมาย หากมีคุณสมบัติต้องห้าม จี้\"กลุ่มก้าวหน้าฯ\" หยุดหาเหตุหักล้างข้อเท็จจริง ย้ำกฎหมายต้องมาก่อน!?",
+      "summary": "ข่าวการโต้แย้งเกี่ยวกับคุณสมบัติของผู้ได้รับเลือกเป็นกรรมการประกันสังคม โดยนายจตุพรระบุว่าหากมีคุณสมบัติต้องห้ามแม้ได้คะแนนเสียงสูง การเลือกก็ไร้ผล และเรียกร้องให้ยึดกฎหมายเป็นหลัก เนื้อหาเป็นความเห็นทางการเมืองระหว่างฝ่ายต่าง ๆ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Ud3daUm9WamhxZjJkVWxNdWswQkpSQXczUzFTbzRwZG4wU1Y5eDBJeXlLUndiRHlMT2VZbTduemtWaEhLMzM3RTFVMkx6TEE?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-11-29T08:22:40Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับการกำกับดูแลประกันสังคม แต่เป็นประเด็นความขัดแย้งและความเห็น"
+    },
+    {
+      "id": "8245e7b1",
+      "title": "ขบวนเคลื่อนไหวผู้หญิงนักปกป้องสิทธิฯ เรียกร้องรัฐสวัสดิการ-กระจายที่ดิน-หยุดมลพิษขามแดน",
+      "summary": "ขบวนเคลื่อนไหวผู้หญิงนักปกป้องสิทธิฯ เรียกร้องให้รัฐจัดสวัสดิการ กระจายที่ดิน และหยุดมลพิษข้ามพรมแดน ข่าวเป็นการเรียกร้องจากภาคประชาสังคม",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE8wcXFRcDBGTUxDXzBxZU1mTlNtTEpwemFIc0FPaHR3Q1Y4VEw1RVplcnRIR1FsS0cxRFRiQmdBdGNmQng3UjlJR01RZUhWVlZrem1BZElqWQ?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-11-29T10:01:39Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เป็นข้อเรียกร้องของภาคประชาสังคม ไม่ใช่มาตรการรัฐ"
+    },
+    {
+      "id": "f94df089",
+      "title": "KKP ชี้เศรษฐกิจไทยโตต่ำสุดอาเซียน แม้ส่งออก AI พุ่ง 17.7% เตือน K-Shape รุนแรง",
+      "summary": "KKP Research ประเมินการเติบโตของ GDP ไทยปี 2569-2570 ที่ 2.6% และปี 2571 ที่ 2.5% พร้อมระบุว่ากำลังซื้อของครัวเรือนยังอ่อนแอ และเตือนถึงความเสี่ยงจากราคาน้ำมัน เงินเฟ้อ ค่าเงินบาท และดอกเบี้ย ซึ่งเป็นการวิเคราะห์เศรษฐกิจโดยภาคเอกชน",
+      "url": "https://www.khaosod.co.th/economics/news_10489099",
+      "source": "ข่าวสด",
+      "published_at": "2026-11-30T08:28:30Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับกำลังซื้อครัวเรือนแต่เป็นการประเมินทั่วไป"
+    },
+    {
+      "id": "ce60ca20",
+      "title": "สมาคมข้าราชการ อบจ. พอใจระบบเบิกจ่าย สปสช. ช่วยลดภาระท้องถิ่นขนาดเล็ก",
+      "summary": "นายกสมาคมข้าราชการ อบจ. ระบุว่าระบบเบิกจ่ายกลางของ สปสช. ช่วยให้ข้าราชการท้องถิ่นและครอบครัวเข้าถึงบริการรักษาพยาบาล คัดกรองโรค และตรวจสุขภาพประจำปีได้สะดวกขึ้น และช่วยลดภาระของท้องถิ่นขนาดเล็ก เป็นความเห็นของผู้ให้สัมภาษณ์",
+      "url": "https://www.hfocus.org/content/2026/11/40458",
+      "source": "Hfocus",
+      "published_at": "2026-11-30T08:16:10Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เป็นความเห็นและไม่ใช่กลุ่มรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "1bd35037",
+      "title": "SAM ตั้ง “บุษกร ธีระปัญญาชัย” ผู้ช่วยผู้ว่าการ ธปท. นั่งประธานบอร์ดคนใหม่",
+      "summary": "บริษัท บริหารสินทรัพย์สุขุมวิท จำกัด (SAM) แต่งตั้งนางบุษกร ธีระปัญญาชัย ผู้ช่วยผู้ว่าการ ธปท. เป็นประธานกรรมการ มีผลตั้งแต่ 12 ต.ค. 2569 โดยบริษัทระบุจะเร่งแก้ปัญหาหนี้ครัวเรือนอย่างเป็นระบบในฐานะ Social AMC",
+      "url": "https://www.khaosod.co.th/economics/news_10489042",
+      "source": "ข่าวสด",
+      "published_at": "2026-11-30T07:58:46Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับการแก้หนี้ครัวเรือน แต่เป็นข่าวการแต่งตั้งกรรมการ"
+    },
+    {
+      "id": "ecabd51d",
+      "title": "แฉแหลกมาเฟียผ้าเหลืองจับมือ จนท.รัฐ! ชาวบ้านบางปูบุกจี้ มท.2 ล้างขบวนการยึดบ้านคนจน | มุมข่าว",
+      "summary": "ชาวบ้านบางปูเข้ายื่นเรื่องต่อรองประธานบุคคลสำคัญ มท.2 เรียกร้องให้จัดการขบวนการที่ถูกกล่าวหาว่ายึดบ้านของคนยากจน โดยมีการกล่าวหาว่ามีการร่วมมือกับเจ้าหน้าที่รัฐ ข้อมูลในรายงานยังไม่ปรากฏข้อเท็จจริงที่ยืนยันแล้ว",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJUGVlS3BiT1BBeWp0SnVhRm9fR2hCakFOMmoyRC1pbmYzcXVSamhmYld0SmFpbXFLcWloazdCdzJOa212bjJnS3ZKYnZGeE9MS2dIUzR3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-11-30T07:40:27Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ประเด็นที่อาจกระทบคนจนด้านที่อยู่อาศัย แต่เป็นข้อกล่าวหาที่ยังไม่ยืนยัน"
+    }
+  ]
+}
