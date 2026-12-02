@@ -1,0 +1,415 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-02T22:25:05Z",
+  "window": {
+    "from": "2026-12-01T20:24:21Z",
+    "to": "2026-12-02T22:24:21Z"
+  },
+  "stats": {
+    "fetched": 202,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 12904,
+    "ai_output_tokens": 10512,
+    "cost_thb": 0.24,
+    "runs": 1,
+    "kept": 26,
+    "eastern": 0,
+    "national": 26,
+    "new": 25,
+    "followups": 1,
+    "sources": 20
+  },
+  "items": [
+    {
+      "id": "50661b76",
+      "title": "คลังพลิกฐานข้อมูล ‘บัตรสวัสดิการแห่งรัฐ’ เร่งพาคนพ้นความยากจน-ไล่จับสวมสิทธิ",
+      "summary": "กระทรวงการคลังพลิกฐานข้อมูลบัตรสวัสดิการแห่งรัฐ เร่งช่วยให้ประชาชนพ้นความยากจน และเร่งติดตามตรวจสอบการสวมสิทธิ์ ข่าวไม่ระบุจำนวนเงินหรือกำหนดเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zOG1KY3hmdzJtNWtVeC1Ydld2eFFRbHBKZnBVNlFDOEVJRXhGMmdVQWNyVEZrZ1BKSGk1UG9YQS1KT2xnOXU4eS1QTFZmWkQ2QURDVTVwQnlLNWR5Y1dITUNqNW5tUQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-02T14:48:30Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "นโยบายสวัสดิการแห่งชาติระดับประเทศ",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "0596a4e6",
+      "title": "UPDATE: คลังเร่งแก้หนี้รายย่อย NPL แบงก์รัฐ 2 แสนราย เปิดทางจ่ายต้นครึ่งเดียว ปิดจบบัญชี คาดรับลูกหนี้เร็วสุด 1 ม.ค. 2570 กระทรวงการคลังเตรียมโอนหนี้เสียลูกหนี้รายย่อยจากสถาบันการเงินเฉพาะกิจของรัฐ 4 แห่ง จำนวนประมาณ 200,000 ราย มูลหนี้รวม 3,800 ล้านบาท ให้บริษัทบริห",
+      "summary": "กระทรวงการคลังเตรียมโอนหนี้เสียของลูกหนี้รายย่อยจากสถาบันการเงินเฉพาะกิจของรัฐ 4 แห่ง ประมาณ 200,000 ราย มูลหนี้รวม 3,800 ล้านบาท ให้บริษัทบริหารสินทรัพย์ เปิดทางให้ลูกหนี้จ่ายชำระต้นเงินเพียงครึ่งเดียวเพื่อปิดบัญชี โดยคาดว่าจะเริ่มรับลูกหนี้ได้เร็วที่สุดในวันที่ 1 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiggdBVV95cUxQZVZoNk5FT1hGOGZ6dUNhWHZNVzhWSmNTZi05WDlUX0dqOGdvd1pLQ25xSTAzWGlTX212UjJMYl85OHJuN2RQbDVrOFdnakV4TzRnMk4xNVFaSTMwSFhVRjNDYkF6dndBU1puTmlYQVpCUXBIal9PaGlDTGxaYThFYnExaEJ2ZEdjckN0S09zSEhwSXpFOFQwQUw3NlBIX3RQbkVPYUhJM3F5bkQ3WVA0dFRyQ0ZUSml6ZE1pRDRPUlFUQWxqVk92MTF5cFJuVk9icjdscWxMNjh4aXMzZkg1enllX09GMlJOWGI3Tnd2UGRSMlZOeWxGOTJtbGlRM18zbmJfZ1VxOFl3UGdDb25LakwzZFVDYUZkTGhFM0M4bzBKMFdpUGZGRjRyUENxZ2hEb1BZMm9VMVZQUTlsNGFyNXRxNmlCY1VISG5XLWJLUENSOGhuSGdwQzBqTGtYS24zRnZuZXRPOFM1cEVVZ1BwNWdjeTQ5cG11bE5OdkZkZE9KWDkwbEIyOEV3UlRvdndZYmFYempjSUtvdEpLc3poS3REVFpoSUxBSm5Idmx1WG1ENEpmci1lU3pNMXRXVDFJWGYxODAzNWhIcmR6UndoOWtacE5TYTV0ZnJGa3Y0VGNpa21YMFBNQ0N1N1hDWlB5VXVDa05nTUVKbUN4d0taX3lFUTctNUJndUpRZnZKUWkzU1BrZzlfRnY5S3psSkhoOFVudDF2T25FazEtRmdMN21PZ21lUFJHdjdYUnc1eC02N2JFR2x5UHF1NjMyR3U4LWtnNzBpeXdqbjlhMmRndFVCZFpkd2U5ekRlcEFhbFlYV2ptZTRDODhqdnV0a04zeWpZSGxDeUNjWEx5NURYY2VJVEhnSmowdS1xTy1wWDdCV09wQWVoVkQ5V1hFM09jN19fcGU2R0xPUGlOXzF0NS1wbEpDUVRHV3RiRnpNQ0pzNm95dFlweG5kdk42SWlDd2FmSXpENjFCR0ZfWDlSLXZtTThEX1hOUEs4OVRORFBveEVjUmRDMWVXTi1tZkhidmt6SW9uN01NWDF3blJSWnFsVDYyeEIyQTdyTnR0R3MwX0xQajBQLS0xVi1Fak9od3d2Smx5Z2xLTHZVTTk0Umt6ZlhBZ1BGZUxrd01aM3Q5R1RnX3NCQTJjOEVMR2xWRzBmZTQ1SWkzSXJWT291a1FR?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-02T10:13:48Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "มาตรการแก้หนี้ระดับชาติ ส่งผลต่อลูกหนี้รายย่อยจำนวนมาก"
+    },
+    {
+      "id": "c8b7f2b9",
+      "title": "เคาะจ่ายเงิน 3 กลุ่มเปราะบาง ธ.ค.69 โอนไวขึ้น 1,000 บาท เข้าพร้อมกัน",
+      "summary": "มีการกำหนดการจ่ายเงินให้กลุ่มเปราะบาง 3 กลุ่มในเดือนธันวาคม 2569 โดยจะโอนเร็วขึ้นและเข้าบัญชีพร้อมกัน ครั้งละ 1,000 บาท ข่าวไม่ได้ระบุชื่อกลุ่มเปราะบางทั้งสามกลุ่มอย่างชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wbUFhVjBTd0xDeW9KcUkzZEhzYjJXSVN2NG1JVUR3LWlDUmRtWGJpTUw3VFBwU29EUEsxUU80VHY4Nnpsc1FCUFI5bzFjSnEtNkhpZzBzX2JyS090UnZNZzNIeFRhQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-02T08:12:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินช่วยเหลือกลุ่มเปราะบางโอนถึงประชาชนจริง"
+    },
+    {
+      "id": "4e71b614",
+      "title": "คลังยกระดับ “บัตรสวัสดิการแห่งรัฐ” ช่วยสร้างงาน-กวาดล้างสวมสิทธิ์",
+      "summary": "กระทรวงการคลังยกระดับบัตรสวัสดิการแห่งรัฐ โดยมีเป้าหมายช่วยสร้างงานและกวาดล้างการสวมสิทธิ์ ข่าวไม่ระบุรายละเอียดจำนวนผู้ได้รับสิทธิ์หรือวงเงินที่เปลี่ยนแปลง",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBObENuVHpVNEZlbzJUSDFOZDBtRF9HU0dMS1NQX3I1YVRJYWtTYXFFM0x6VDhtSWJKaW9iNlpTZnhBbl9ROVkzcklXb2NrQk5yM0pMZw?oc=5",
+      "source": "วารสารการเงินธนาคาร",
+      "published_at": "2026-12-02T05:54:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายบัตรสวัสดิการแห่งรัฐระดับประเทศ"
+    },
+    {
+      "id": "c6c94d21",
+      "title": "รมว.แรงงาน ลงนามกฎกระทรวงสูตร CARE แล้ว มีผล 1 ก.ย. 70 เร่งประกาศราชกิจจาฯ-พัฒนาระบบรองรับ",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานลงนามในกฎกระทรวงว่าด้วยสูตร CARE ซึ่งมีผลบังคับใช้ตั้งแต่วันที่ 1 กันยายน 2570 ขณะนี้อยู่ระหว่างเร่งประกาศในราชกิจจานุเบกษาและพัฒนาระบบรองรับ สูตรนี้เกี่ยวข้องกับการคำนวณสิทธิประโยชน์ของผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45eks1R0QwTGttZVBydUFzQldsMXBLa3JLMjFfUzl2SWJKR2p5RjJPZnIzcy0zelR5R2hLTnNTNEhaVlJKcFNoUGRWNXZxNC1SM1NYa3dR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-02T07:58:59Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "กฎกระทรวงมีผลต่อสิทธิผู้ประกันตนโดยตรง"
+    },
+    {
+      "id": "db35a8ff",
+      "title": "'คลัง' ผนึก ARI-AMC เปิด 'ARI CARE' อุ้ม 2 แสนบัญชี 3.8 พันล้าน แก้หนี้ครัวเรือน",
+      "summary": "กระทรวงการคลังร่วมกับ ARI และ AMC เปิดโครงการ “ARI CARE” เพื่อช่วยเหลือบัญชีหนี้ประมาณ 2 แสนบัญชี วงเงินรวม 3.8 พันล้านบาท ภายใต้เป้าหมายแก้ปัญหาหนี้ครัวเรือน",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MSUF0cHVuV01yTHRLelFFQ1hzdEZaemFWR3RzTkE4SHFFVTVZYmtFQUR2YTNUZG1vYUFFVTNqZHhleUZIOVlRWU1uRHNlTVBCcU5UYkFPQ1hYMHRj?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-02T07:26:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "มาตรการแก้หนี้ครัวเรือนระดับชาติ มีจำนวนบัญชีและวงเงินชัดเจน"
+    },
+    {
+      "id": "4e16e459",
+      "title": "คลังผนึกแบงก์รัฐ–ARI-AMC พลิกโฉมแก้หนี้ครัวเรือน ปลดล็อกหนี้กว่า 2 แสนราย สู่ชีวิตทางการเงินครั้งใหม่",
+      "summary": "กระทรวงการคลังร่วมกับธนาคารของรัฐและบริษัทบริหารสินทรัพย์ ARI และ AMC ดำเนินมาตรการแก้หนี้ครัวเรือน ซึ่งช่วยปลดล็อกหนี้ของลูกหนี้กว่า 2 แสนราย ข่าวไม่ได้ระบุวงเงินหรือเงื่อนไขการเข้าร่วมโดยละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzSnJXTERvYW80ZnhNY3cwaDVVN3Rmekktd1RmdHpxSi0yTnpubHpHUHdzVnVCWTJFcVhtVzdNZmZvNXlsN2VpMVFNX285a3NYUlI4ZlNR?oc=5",
+      "source": "อมรินทร์ทีวี ช่อง 34",
+      "published_at": "2026-12-02T13:08:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 86,
+      "why": "มาตรการแก้หนี้ครัวเรือนที่มีผลต่อลูกหนี้จำนวนมาก แต่รายละเอียดยังไม่ครบ"
+    },
+    {
+      "id": "808b4929",
+      "title": "รมว.แรงงาน ลงนามเงินบำนาญชราภาพสูตรCARE แล้ว รอประกาศราชกิจจาฯ บังคับใช้ 1 ก.ย. 70",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานลงนามแล้วในเงินบำนาญชราภาพสูตร CARE โดยรอการประกาศในราชกิจจานุเบกษาก่อนมีผลบังคับใช้ในวันที่ 1 กันยายน 2570 เงินบำนาญนี้เกี่ยวข้องกับผู้สูงอายุที่เป็นผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBZOEc4RzFYdEE1eTlfSy1xcDFvNGI4eGZqQVB3R3RCUWNWQ3JnWnNxdFpxeXd1RWZXc2xpendwY1UzT1dJYjZQZktITDNGN1k3Q3FQNjIyNVBpQQ?oc=5",
+      "source": "จส. 100",
+      "published_at": "2026-12-02T08:53:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "สิทธิบำนาญชราภาพมีกำหนดวันบังคับใช้ชัดเจน"
+    },
+    {
+      "id": "6a6a6636",
+      "title": "วิธีลงทะเบียน ยื่นขอสิทธิ์รับเงิน \"ซ่อมแซมบ้านผู้สูงอายุ\" หลังละ 60,000 บาท",
+      "summary": "มีการเผยแพร่วิธีลงทะเบียนและยื่นขอสิทธิ์รับเงินสนับสนุนการซ่อมแซมบ้านผู้สูงอายุ ในวงเงินหลังละ 60,000 บาท ข่าวไม่ระบุขั้นตอนรายละเอียดหรือกำหนดเวลาปิดรับสมัคร",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84X3REeUQ0bVZCZC1UejA2Z1pLX3dyUXdVRThlcnIwLUxoRzVtakRJS2dkb0tKdVBYYkFhZVFIbzJ4M0xHcFV4bUl4T1hKU2NP?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-02T07:08:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการช่วยเหลือผู้สูงอายุพร้อมวงเงินชัดเจน"
+    },
+    {
+      "id": "9c3889b8",
+      "title": "รัฐบาลเผย “ไทยช่วยไทยพลัส” 6 เดือน ใช้สิทธิเดินทาง 1.9 หมื่นคน สะพัด 10 ล. ลดค่าครองชีพ-กระตุ้นศก.",
+      "summary": "รัฐบาลเผยผลโครงการ “ไทยช่วยไทยพลัส” ระยะ 6 เดือนว่า มีผู้ใช้สิทธิเดินทางประมาณ 1.9 หมื่นคน และมีเงินสะพัดราว 10 ล้านบาท โครงการมีวัตถุประสงค์เพื่อลดค่าครองชีพและกระตุ้นเศรษฐกิจ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE10RFlFSFlvMXl4U2wyWW1vYjF6aFZibllRWktDWV9MbzlZa0pLZEVCQWRNTU5FN1JnZmtjQ1pYcnBUYk1TNzRKUDhyeDNEek9aS2I4X0pWZEdKQVNwM1JVMw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-02T02:29:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการที่มีผู้ใช้สิทธิจริงและมีผลต่อค่าครองชีพของประชาชน"
+    },
+    {
+      "id": "e45be794",
+      "title": "ออมสิน ผนึกแบงก์รัฐ–Ari AMC ปลดล็อกหนี้เสีย เดินหน้าช่วยรายย่อย",
+      "summary": "ธนาคารออมสินร่วมลงนามบันทึกข้อตกลงความร่วมมือ (MOU) กับสมาคมสถาบันการเงินของรัฐและ Ari AMC เพื่อขานรับนโยบายกระทรวงการคลังในการบริหารหนี้รายย่อย ปลดล็อกหนี้เสียและเปิดทางให้ประชาชนตั้งหลักทางการเงิน โดยมีนายทรงพล ชีวะปัญญาโรจน์ ผู้อำนวยการธนาคารออมสิน เป็นผู้ลงนามร่วม",
+      "url": "https://www.prachachat.net/finance/news-2106028",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-02T13:04:04Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ความร่วมมือระดับสถาบันการเงินรัฐเพื่อแก้หนี้รายย่อย มีผลต่อประชาชนโดยตรง"
+    },
+    {
+      "id": "db772bd1",
+      "title": "ธปท.กางแผนปี 70 งัด 11 มาตรการ อุ้ม SMEs รื้อเครดิตบูโร แก้หนี้ครัวเรือน",
+      "summary": "ธนาคารแห่งประเทศไทยเตรียมแผนปี 2570 โดยมี 11 มาตรการ ครอบคลุมการช่วยเหลือผู้ประกอบการ SMEs การปรับปรุงระบบเครดิตบูโร และการแก้ไขปัญหาหนี้ครัวเรือน ข่าวไม่ได้ระบุวงเงินหรือวันที่เริ่มใช้มาตรการแต่ละข้อ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lM0lOaDN1dlBQNWV3SWg5Y0s4UWZTdlFZdjljYlhnYzRCeXVmZkxiRnJUS0U4cjQ5UTdoOUJUaEFoZGlHbmpBakJUSDczWVh6Ymt6Y0Nn?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-02T09:38:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการแก้หนี้ครัวเรือนระดับชาติ"
+    },
+    {
+      "id": "7e752a9f",
+      "title": "หาดใหญ่ | ก้าวใหม่วงการแพทย์ไทย ม.อ. เร่งผลักดัน CAR-T Cell เข้าสิทธิบัตรทอง หวังลดภาระค่ารักษาเปิดโอกาสผู้ป่วยทั่วประเทศ",
+      "summary": "มหาวิทยาลัยสงขลานครินทร์ เร่งผลักดันการรักษาด้วยเซลล์ CAR-T Cell ให้เข้าสิทธิบัตรทอง เพื่อลดภาระค่ารักษาและเปิดโอกาสให้ผู้ป่วยทั่วประเทศเข้าถึงการรักษา ข่าวยังไม่ระบุวันที่บังคับใช้",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE44TzF2eVdNZUhFSjZVNU1OaEI0VXRYRlJ0VHlpVnQxZTMyT2ZmQTdxSkd0ZFBYUHNPcFI1Q2lWX1JHem5SRjRkS3Q1OVFUd21yN0JKMHR0UnN4QQ?oc=5",
+      "source": "HATYAI FOCUS",
+      "published_at": "2026-12-02T13:53:55Z",
+      "category": "health",
+      "provinces": [
+        "สงขลา"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวข้องกับสิทธิบัตรทองและค่ารักษาของประชาชน"
+    },
+    {
+      "id": "d0eb505e",
+      "title": "กบน. เคาะขึ้นราคาน้ำมันเบนซิน-แก๊สโซฮอล 0.75 บาทต่อลิตร ส่วนแก๊สโซฮอล E20 คงเดิม",
+      "summary": "คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง (กบน.) มีมติเมื่อวันที่ 2 ธันวาคม 2569 ให้ปรับขึ้นราคาขายปลีกน้ำมันเบนซินและแก๊สโซฮอล์ E10 ลิตรละ 0.75 บาท โดยแก๊สโซฮอล์ E20 คงราคาเดิม เหตุผลหลักมาจากความเสี่ยงด้านภูมิรัฐศาสตร์ในตะวันออกกลาง",
+      "url": "https://www.khaosod.co.th/breaking-news/news_10492000",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-02T12:14:34Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ราคาพลังงานขึ้นกระทบค่าครองชีพประชาชนทั่วประเทศ"
+    },
+    {
+      "id": "3567dded",
+      "title": "“ไทยช่วยไทยพลัส” 6 เดือน เงินสะพัดกว่า 10 ล้านบาท ช่วยลดค่าครองชีพ-กระตุ้นเศรษฐกิจภายในประเทศ",
+      "summary": "โครงการไทยช่วยไทยพลัสมีเงินสะพัดในระบบกว่า 10 ล้านบาทในช่วง 6 เดือน โดยมีวัตถุประสงค์เพื่อช่วยลดค่าครองชีพและกระตุ้นเศรษฐกิจภายในประเทศ ข่าวไม่ได้ระบุรายละเอียดเพิ่มเติมเกี่ยวกับกลุ่มเป้าหมายหรือเงื่อนไขการใช้จ่าย",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94T2pLU1R4UnJKeWdhRzBjMFBkS0RsRTYwN0JoLXd5VTZxLUstdGFma2hOSEZzNThkX3ZmeHJiWnJoRXpOdUoxa3dFRzJicmxKU2duamVMMnhYcDZlejl6Z2hTaE1Fd1dH?oc=5",
+      "source": "Workpoint TV",
+      "published_at": "2026-12-02T02:00:05Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการรัฐด้านค่าครองชีพที่มีผลจริง"
+    },
+    {
+      "id": "58a64c49",
+      "title": "ประกันสังคมเปิดจุดแข็ง ‘เก็บเอง-ใช้เอง’ ปรับสิทธิประโยชน์ไว เดินหน้า AI ตรวจจับเบิกจ่ายผิดปกติ",
+      "summary": "สำนักงานประกันสังคมจัดงานเมื่อวันที่ 1 ธันวาคม 2569 ที่โรงแรมพูลแมน กรุงเทพ คิง เพาเวอร์ (รางน้ำ) โดยชี้จุดแข็งของกองทุนที่เก็บเงินและบริหารเอง และปรับสิทธิประโยชน์ตามสถานการณ์ รวมถึงเปิดข้อมูลการลงทุนผ่านเว็บไซต์ และเดินหน้าใช้ AI ตรวจจับการเบิกจ่ายที่ผิดปกติ",
+      "url": "https://www.hfocus.org/content/2026/12/40478",
+      "source": "Hfocus",
+      "published_at": "2026-12-02T01:49:36Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีการปรับสิทธิประโยชน์และระบบตรวจสอบของกองทุนประกันสังคมที่ส่งผลต่อผู้ประกันตน"
+    },
+    {
+      "id": "b0aa164f",
+      "title": "มติกบน.ขึ้นราคาน้ำมัน เบนซิน-แก๊สโซฮอล์ E10 ลิตรละ 75 สตางค์ มีผล 3 ธ.ค.",
+      "summary": "กบน.มีมติปรับขึ้นราคาเบนซินและแก๊สโซฮอล์ E10 ลิตรละ 0.75 บาท เนื่องจากสถานการณ์ตะวันออกกลางที่ตึงเครียด มีผลบังคับใช้ตั้งแต่วันที่ 3 ธันวาคม 2569",
+      "url": "https://www.matichon.co.th/economy/news_6000269",
+      "source": "มติชน",
+      "published_at": "2026-12-02T12:15:49Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "มีผลบังคับใช้และกระทบค่าครองชีพโดยตรง"
+    },
+    {
+      "id": "edc578aa",
+      "title": "องค์กรใหญ่เร่งปรับเกม HR ชู “Accessibility” เปิดโอกาสแรงงานคนพิการ 4.18 แสนคน",
+      "summary": "ภาคธุรกิจเร่งปรับนโยบายการจ้างงานเพื่อรองรับร่างกฎหมายจ้างงานคนพิการ หลังคณะรัฐมนตรีให้ความเห็นชอบร่างแก้ไขพระราชบัญญัติคนพิการ ซึ่งเปิดโอกาสแรงงานวัยทำงานกว่า 418,000 คนที่ยังไม่ได้ประกอบอาชีพ",
+      "url": "https://www.prachachat.net/biz-movement/news-2106010",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-02T12:28:57Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีผลต่อการจ้างงานคนพิการทั่วประเทศ"
+    },
+    {
+      "id": "0199da2b",
+      "title": "ภาระสวัสดิการ‘รักษาพยาบาล’พุ่งไม่หยุด-‘โจทย์ใหญ่’ก่อนไทยเผชิญ‘วิกฤติการคลัง’",
+      "summary": "รายงานระบุว่าภาระด้านสวัสดิการรักษาพยาบาลของรัฐมีแนวโน้มเพิ่มขึ้นอย่างต่อเนื่อง และเป็นโจทย์สำคัญที่ต้องแก้ไขก่อนที่ประเทศไทยจะเผชิญวิกฤติการคลัง ข่าวนี้ให้ภาพรวมเชิงนโยบาย ไม่มีตัวเลขหรือกำหนดเวลาที่ระบุไว้ในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNcTZvOFB0aWVDUUNleDVPLUZKczUtZnp2TzItZFlVUk1HWDlQamhSWC1WT3QzNmZXNUJXd0dlQzB3NzRkaGk4SnJEV2J1bzJMZnZCSkNSZ3NFV0ZkdDlFbV8xenJUc3REQk1CaE5ObFZyb3RJd0NEdGRNN0FlMlhjWF8taTJROHRlRXFNRTBBdlQ0WlNHX3k5S243Zkk2WG4zTVFQbFRHbjNBaE9ZckI5RE9xdXgzSXhUNDliLUdGOHNoNFlyQmViOFV4RXdxZVJnbkFMbXIwSHRkMHhXRjVweWFaZHlJa0l2VzlGamVHSjY4ZHhlRDByR1RDdTBid2h2M1E?oc=5",
+      "source": "สำนักข่าวอิศรา",
+      "published_at": "2026-12-02T01:14:18Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ประเด็นสวัสดิการรักษาพยาบาลระดับประเทศ แต่เป็นข้อวิเคราะห์ ไม่มีมาตรการหรือเงินถึงมือประชาชนโดยตรง"
+    },
+    {
+      "id": "97b0bc98",
+      "title": "ดูแลกลุ่มเปราะบางรับมือ PM2.5 เพิ่มห้องปลอดฝุ่นอีก 300 ห้อง",
+      "summary": "มีการดูแลกลุ่มเปราะบางในการรับมือฝุ่น PM2.5 โดยเพิ่มห้องปลอดฝุ่นอีก 300 ห้อง ข่าวไม่ระบุพื้นที่ดำเนินการหรือกำหนดเวลาที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE52emhZTGczc2RydEVOdklISlR0NF9vbmNCSXlRYTVEU09XNF91dUxwSUVHVU9PMGV6UWhkTkZFNkFZSDk0Rkc2S21tYkhFMnFOVnNhSy1lXzZxVjVJZkxMZERtNVNZUQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-02T06:03:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการช่วยกลุ่มเปราะบาง แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "bf0d456c",
+      "title": "ราคาน้ำมันวันนี้ (3 ธ.ค.) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด",
+      "summary": "ราคาน้ำมันประจำวันที่ 3 ธันวาคม 2569 ตามข้อมูลของบางจาก แก๊สโซฮอล์ 95 ลิตรละ 37.44 บาท แก๊สโซฮอล์ 91 ลิตรละ 37.07 บาท ดีเซล B7 ลิตรละ 39.34 บาท และดีเซล B20 ลิตรละ 32.9 บาท",
+      "url": "https://www.prachachat.net/economic/news-2106112",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-02T22:12:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ราคาน้ำมันรายวันกระทบค่าครองชีพ แต่เป็นข้อมูลราคาประจำวัน"
+    },
+    {
+      "id": "467e6f5a",
+      "title": "ภาคธุรกิจกระอัก ค่าไฟพุ่ง 5 บาท ส.อ.ท.ต้านอุดหนุนข้ามกลุ่ม-ซ้ำเติมค่าครองชีพ เหล็ก-SMEs-ร้านอาหารโอด",
+      "summary": "ส.อ.ท. คัดค้านการอุดหนุนค่าไฟแบบข้ามกลุ่ม เนื่องจากค่าไฟที่เพิ่มขึ้นราว 5 บาทจะซ้ำเติมค่าครองชีพ โดยเฉพาะผู้ประกอบการเหล็ก SMEs และร้านอาหาร ข่าวนี้เน้นมุมภาคธุรกิจเป็นหลัก",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNTFRneXdMWGpJZkJ3bDN0R1BQWkNJYjJJQThLTUlsenNzLWNlRVNfbml0amtpdE9TY0FjN3lESWhoN1BiQVY1cWNNVldYMkVkUXdKN3NyZDZDbUNnNDJF?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-02T01:19:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับค่าครองชีพ แต่เน้นมุมธุรกิจ"
+    },
+    {
+      "id": "777eeb94",
+      "title": "พัทลุงปากเท้าเปื่อยระบาดหนัก โคเริ่มป่วยตายปศุสัตว์สั่งทั้ง 11 อำเภอเร่งระดมฉีดวัคซีนป้องกัน",
+      "summary": "โรคปากเท้าเปื่อยระบาดหนักในโคเนื้อและวัวพื้นเมืองในจังหวัดพัทลุง ทั้ง 11 อำเภอ เริ่มมีโคป่วยตาย ปศุสัตว์จังหวัดสั่งการให้เร่งระดมฉีดวัคซีนป้องกัน ซึ่งกระทบรายได้เสริมของครัวเรือนเกษตรกรที่เลี้ยงสัตว์",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10492058",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-02T13:20:02Z",
+      "category": "farmers",
+      "provinces": [
+        "พัทลุง"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "กระทบรายได้เกษตรกรรายย่อยในระดับจังหวัด แต่ไม่ใช่มาตรการสวัสดิการ"
+    },
+    {
+      "id": "b05eb916",
+      "title": "เสียงจากคนใช้รถเก่าใน จ.ขอนแก่น เมินโครงการรถเก่าแลกรถใหม่ หวั่นแบกหนี้เพิ่ม อยากให้ลดค่าครองชีพมากกว่า",
+      "summary": "ประชาชนในจังหวัดขอนแก่นบางส่วนไม่เข้าร่วมโครงการรถเก่าแลกรถใหม่ เนื่องจากกังวลว่าจะเพิ่มภาระหนี้สิน และอยากให้รัฐช่วยลดค่าครองชีพมากกว่า ข่าวเป็นความเห็นจากประชาชนในพื้นที่ ไม่มีตัวเลขของโครงการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UR1hPMVdjQkVMSXhuOXJ2MkxGVzQ2NzlOa29MQnJxbTFKNjg2V1NteGNaZFhMU0R3c1ppdU9xVlNDdjVtVWstY1hBYXEzcTBTUDgwLVZLaU1LaVE?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-02T09:02:59Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นประชาชนระดับพื้นที่เกี่ยวกับภาระหนี้"
+    },
+    {
+      "id": "5810dd36",
+      "title": "KKP มองตลาดรถยนต์ปี 2570 ฟื้นตัวต่อเนื่อง แต่สินเชื่อโตไม่ทันตลาด ชี้หนี้ครัวเรือน–สงครามราคา EV พลิกโจทย์บริหารความเสี่ยง",
+      "summary": "ธนาคารเกียรตินาคินภัทรเผยแพร่มุมมองว่าตลาดรถยนต์ปี 2570 จะฟื้นตัวต่อเนื่องแต่สินเชื่อเติบโตไม่ทันตลาด โดยชี้ว่าหนี้ครัวเรือนและสงครามราคารถยนต์ไฟฟ้า (EV) เป็นโจทย์สำคัญด้านการบริหารความเสี่ยง",
+      "url": "https://thaipublica.org/2026/12/kkp-outlook-2027-car-market-recovery-auto-loans-lag/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-02T15:45:20Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข่าวประชาสัมพันธ์และการวิเคราะห์ของเอกชน เกี่ยวข้องหนี้ครัวเรือนเพียงทางอ้อม"
+    },
+    {
+      "id": "856cd998",
+      "title": "‘จตุรงค์’ เดินหน้านั่งบอร์ดประกันสังคมแทน ‘ธนพงษ์’ ลั่นแม้มีเสียงเดียวก็พร้อมสู้เพื่อผู้ประกันตน",
+      "summary": "นายจตุรงค์เดินหน้าเข้าดำรงตำแหน่งกรรมการบอร์ดประกันสังคมแทนนายธนพงษ์ และให้คำมั่นว่าจะสู้เพื่อผู้ประกันตนแม้จะมีเสียงเดียว ข่าวเป็นเรื่องการเปลี่ยนแปลงตัวบุคคลในคณะกรรมการ ไม่มีมาตรการหรือเม็ดเงินที่ระบุ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3dndzOHFwbWNtTWJ1ZEJuS2FyeGtHUk1kZGwtMkMtNHJtajl5a2loOTdvUDFhUU1fUWxRdzFyOUZwRk81ZXdONlZaNWZjbS1xNGNFUVI2V21kaFZiVko5Yml0d1JRaDBraEE?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-02T05:59:35Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับผู้ประกันตนแต่เป็นข่าวบุคคล"
+    }
+  ]
+}
