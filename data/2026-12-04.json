@@ -1,0 +1,715 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T01:46:21Z",
+  "window": {
+    "from": "2026-12-02T23:45:19Z",
+    "to": "2026-12-04T01:45:19Z"
+  },
+  "stats": {
+    "fetched": 231,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 21347,
+    "ai_output_tokens": 15579,
+    "cost_thb": 0.36,
+    "runs": 1,
+    "kept": 46,
+    "eastern": 0,
+    "national": 46,
+    "new": 45,
+    "followups": 1,
+    "sources": 31
+  },
+  "items": [
+    {
+      "id": "e97240c4",
+      "title": "เช็กเลย…วันนี้! ‘ปภ.-ออมสิน’ โอนเงินเยียวยาน้ำท่วมกว่า 69 ล้าน 10,985 ครัวเรือน รวม 4 จังหวัด",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) ร่วมกับธนาคารออมสิน โอนเงินเยียวยาอุทกภัยให้ผู้ประสบภัยกว่า 69 ล้านบาท จำนวน 10,985 ครัวเรือน ใน 4 จังหวัด โดยโอนในวันนี้ ประชาชนสามารถตรวจสอบสถานะการรับเงินได้ตามช่องทางที่กำหนด",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HZjMwajRnOW5Temk0b0tZSHBaV0JxWGlsY1BwMHc5YmQ0UXpha1psbmdHYUZTWHVaM0JQYm1VRzRUT3A3eHFOOXFzamtfMlpnN3lR?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-03T09:07:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินเยียวยาถึงมือประชาชนจริง"
+    },
+    {
+      "id": "50661b76",
+      "title": "คลังพลิกฐานข้อมูล ‘บัตรสวัสดิการแห่งรัฐ’ เร่งพาคนพ้นความยากจน-ไล่จับสวมสิทธิ",
+      "summary": "กระทรวงการคลังเร่งพลิกฐานข้อมูลบัตรสวัสดิการแห่งรัฐ มุ่งช่วยให้ประชาชนรายได้น้อยหลุดพ้นจากความยากจน และเข้มงวดตรวจจับการสวมสิทธิ์รับสวัสดิการ รายละเอียดจำนวนเงินและกรอบเวลาดำเนินการไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zOG1KY3hmdzJtNWtVeC1Ydld2eFFRbHBKZnBVNlFDOEVJRXhGMmdVQWNyVEZrZ1BKSGk1UG9YQS1KT2xnOXU4eS1QTFZmWkQ2QURDVTVwQnlLNWR5Y1dITUNqNW5tUQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-03T09:03:03Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "นโยบายสวัสดิการแห่งรัฐระดับประเทศ",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "0383a65a",
+      "title": "ข่าวดีผู้ประกันตน! รมว.แรงงาน ลงนามกฎกระทรวง 'สูตร CARE' มีผล 1 ก.ย. 70 นี้",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานลงนามในกฎกระทรวงว่าด้วยสูตร CARE สำหรับบำนาญประกันสังคม โดยมีผลบังคับใช้ตั้งแต่วันที่ 1 กันยายน 2570",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBiVTkwMVNQVjRMZjlLendhNW5rVkYyamRLZklHbXhrXzg2cFlxSzk5VnhRTG5wbjRYOUhEX2Zjb0ptR2drdk81aHJ6YWdHRTVSTG03RGxmbw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-03T01:47:25Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "กฎกระทรวงลงนามแล้วและมีกำหนดบังคับใช้ชัดเจน"
+    },
+    {
+      "id": "0030c60e",
+      "title": "ประกาศแล้ว ! ประกันสังคมแจ้งข่าวดี ลงนาม สูตร CARE มีผลบังคับใช้ เริ่มใช้ 1 ก.ย. 70",
+      "summary": "สำนักงานประกันสังคมประกาศว่าสูตร CARE ได้รับการลงนามและมีผลบังคับใช้แล้ว โดยเริ่มใช้ตั้งแต่วันที่ 1 กันยายน 2570 สำหรับการคำนวณบำนาญของผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15VkxyOXNTYjZlaWZQMF9VT21CLThPcThHZE9VbFhhLXZBWWxKOFdaNVh3QkthTF9OalRiU08tM0dhZjFWY0VmTkoxQldWR3puWHhVeHdn?oc=5",
+      "source": "สยามนิวส์",
+      "published_at": "2026-12-03T04:28:28Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "ประกาศอย่างเป็นทางการของสำนักงานประกันสังคมพร้อมวันที่บังคับใช้"
+    },
+    {
+      "id": "bcc6b567",
+      "title": "บำนาญ สูตร CARE มาแล้ว รมว.แรงงาน ลงนามสำเร็จ จ่อใช้ 1 ก.ย. 70 | มุมข่าว",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานลงนามรับรองสูตร CARE สำหรับบำนาญ โดยกำหนดเริ่มใช้ในวันที่ 1 กันยายน 2570 ผู้ประกันตนที่เกี่ยวข้องควรติดตามผลกระทบต่อการรับบำนาญ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrVy1McWJPVTFYazg3MzlNblFMSVpnVzItNHFMTmktZHZQUzNPbGNaRUgtdW1EaGk4QjJqVGMtZmN0YW1nRGNPOWtzT0lWQWFTOHdPQnZB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-03T02:34:40Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "การลงนามนโยบายบำนาญที่มีกำหนดเริ่มใช้แล้ว"
+    },
+    {
+      "id": "fc092205",
+      "title": "เปิดสูตรบำนาญประกันสังคม CARE ใครได้เงินเพิ่ม ใครได้เงินลด เริ่ม 1 ก.ย. 2570",
+      "summary": "มีการเปิดเผยสูตรคำนวณบำนาญประกันสังคมแบบ CARE โดยระบุว่าผู้รับบำนาญบางกลุ่มจะได้รับเงินเพิ่มขึ้นและบางกลุ่มจะลดลง มีผลบังคับใช้ตั้งแต่วันที่ 1 กันยายน 2570",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EZUtmMXpHVVd0eWVQNnV1eFBSNUs2OVR6M1B1b1hCY1FJaHFCNEJ6UnlXQkNVOWJ0TjFmZlRMeVJRZU9DN0RheDYyTW05TXgyVHNmMkY2V3I?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-03T01:38:50Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายบำนาญที่กระทบเงินที่ผู้สูงอายุและผู้ประกันตนได้รับโดยตรง"
+    },
+    {
+      "id": "ed9de7d0",
+      "title": "เงินอุดหนุนบุตรเดือนธันวาคม 2569 โอนไวขึ้น เช็กปฏิทินจ่ายเงินที่นี่",
+      "summary": "กรมบัญชีกลางหรือหน่วยงานที่เกี่ยวข้องเผยแพร่กำหนดการโอนเงินอุดหนุนเด็กแรกเกิดประจำเดือนธันวาคม 2569 ซึ่งมีการโอนเร็วขึ้น ผู้ปกครองสามารถตรวจสอบปฏิทินการจ่ายเงินได้",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oSE8tSTNGb3hWODMyaHJNYk1LLUU5Y0Q2cDlDRHE4TXlkSFluaWxFNnFZY20xVFN2WGRUaVQxOGZiNUw2OUZET2xXZFNKaFE1dDQ3bmstOEI4UVhW?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-03T18:00:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินอุดหนุนเด็กถึงมือประชาชนโดยตรงพร้อมกำหนดการ"
+    },
+    {
+      "id": "c5263fa5",
+      "title": "4 จังหวัด รับเงินเยียวยาน้ำท่วม 3 ธ.ค. 69 ครอบคลุม 10,985 ครัวเรือน",
+      "summary": "มีการจ่ายเงินเยียวยาอุทกภัยในวันที่ 3 ธันวาคม 2569 ให้แก่ 4 จังหวัด ครอบคลุม 10,985 ครัวเรือน โดยเป็นเงินช่วยเหลือโดยตรงแก่ผู้ประสบภัย ไม่ระบุจังหวัดและจำนวนเงินต่อครัวเรือนในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9BWjlrMVRiTy1JOWE4OFpyeFJYMXFjUFRyYUFsbTQ1TlQwSXd4VVlUWmhKY0NSN2pmaU9QdDB5bmNla2RQajlHdkIxc3c?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-03T10:03:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินเยียวยาถึงมือประชาชนผู้ประสบภัยจริง"
+    },
+    {
+      "id": "b90bb0ad",
+      "title": "เกษตรฯ เร่งเยียวยาน้ำท่วมเกษตรกร จ่อช่วยเพิ่มครัวเรือนละ 5,000 บาท",
+      "summary": "กระทรวงเกษตรและสหกรณ์เร่งเยียวยาเกษตรกรที่ได้รับผลกระทบจากน้ำท่วม โดยมีแนวทางจ่ายเงินช่วยเหลือเพิ่มเติมครัวเรือนละ 5,000 บาท ยังไม่ระบุกรอบเวลาและจังหวัดที่ได้รับการช่วยเหลือในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1WaXZyYXQxWVVYVVE4SzcyQ3pmRWN0UTRZWnRhdWNiY3llWjZBb1FTS3FscEdCSnh2MkFjTGhYNVBiV1R0Y0o0ZUM4UlRPcTdla2hwWmZwa1JhVUJjdEhOSjluRjVmVzd3STJlT2l3?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-03T08:58:00Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินเยียวยาถึงมือเกษตรกรโดยตรง"
+    },
+    {
+      "id": "6a94fbf0",
+      "title": "ออมสิน-ศธ.คิกออฟแก้หนี้ครู เฟส 2 ปิดหนี้นอกระบบ-บัตรเครดิตสูงสุด 3 ล้านบาท/ราย ดอกเบี้ยพิเศษ 5.795%",
+      "summary": "ธนาคารออมสินและกระทรวงศึกษาธิการเริ่มโครงการแก้หนี้ครู เฟส 2 โดยปล่อยกู้เพื่อปิดหนี้นอกระบบและหนี้บัตรเครดิต วงเงินสูงสุด 3 ล้านบาทต่อราย ไม่ต้องใช้ผู้ค้ำประกัน คิดดอกเบี้ยพิเศษ 5.795% ต่อปี",
+      "url": "https://thaipublica.org/2026/12/gsb-moe-teacher-debt-relief-phase-2-3m-loan/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-03T15:59:20Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "มีวงเงิน เงื่อนไข และดอกเบี้ยชัดเจน"
+    },
+    {
+      "id": "e06a4a52",
+      "title": "ออมสินจับมือ ศธ. แก้หนี้ครูเฟส 2 ลดดอกเบี้ยเหลือ 5.795% ปิดหนี้บัตร-หนี้นอกระบบ",
+      "summary": "ธนาคารออมสินร่วมกับกระทรวงศึกษาธิการ ดำเนินโครงการแก้หนี้ครู เฟส 2 โดยกำหนดอัตราดอกเบี้ยพิเศษ 5.795% ต่อปี สำหรับการปิดหนี้บัตรเครดิต และหนี้นอกระบบของครูผู้เข้าร่วมโครงการ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5aVWxncENzZnJQc3pndDllZjhrS0xFUmVQN0xTNVIwTkMtZlFtQWUtdFlYS1FHTlcxMnNHSGFTR0NvRTNxVmIybE81TGRhdEhhY0VZMGJhbGxQUmpVTDRJdDRn?oc=5",
+      "source": "efin.finance",
+      "published_at": "2026-12-03T09:37:23Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "มีอัตราดอกเบี้ยและกลไกที่ชัดเจน"
+    },
+    {
+      "id": "dbe95453",
+      "title": "“ไทยช่วยไทยพลัส” ครบ 6 เดือน ช่วยลดค่าครองชีพได้ผลดี รอประเมินงบ-เศรษฐกิจก่อนเคาะต่ออายุ",
+      "summary": "มาตรการไทยช่วยไทย พลัส ครบระยะ 6 เดือนแล้ว รัฐบาลระบุว่าช่วยบรรเทาค่าครองชีพของประชาชนได้ผลดี โดยอยู่ระหว่างประเมินงบประมาณและสภาพเศรษฐกิจก่อนพิจารณาต่ออายุมาตรการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94ZnJUV2xjNVpWaWJOR2t1b3RKVWduYUtBb213NnRTZXRNSTNEeXQzSkFZNi1hZktNcUFNcTl0N0Ntc2VNY0o4T0xQclpIQVAyNlBwNDZR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-02T23:52:45Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "มาตรการค่าครองชีพที่มีผลต่อประชาชนและกำลังพิจารณาต่ออายุ"
+    },
+    {
+      "id": "5e1467a5",
+      "title": "ออมสินเดินหน้าแก้หนี้ครู! ลดดอกเบี้ยเหลือ 3.50% ช่วยแล้วกว่า 1.57 แสนบัญชี เปิดสินเชื่อดอกเบี้ย 5.75% รวมหนี้บัตร–หนี้นอกระบบ",
+      "summary": "ธนาคารออมสินรายงานว่า โครงการแก้หนี้ครูได้ช่วยเหลือแล้วกว่า 1.57 แสนบัญชี โดยลดอัตราดอกเบี้ยเหลือ 3.50% และเปิดสินเชื่อดอกเบี้ย 5.75% สำหรับรวมหนี้บัตรเครดิตและหนี้นอกระบบ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YWG5BX3U0V3NPNVVLVjhmTkdnbDlNNWxjbG45aVl4emt0Q2dYcVYzbzVvQVQ4YlRxa21jZWI1VWVpbEFmaDN3NWdlNU82eVU?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-03T12:00:25Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีผลการดำเนินงานและอัตราดอกเบี้ยชัดเจน"
+    },
+    {
+      "id": "df53010c",
+      "title": "บอร์ด สปสช. เคาะ 4 มติ ยกระดับ ‘มะเร็งรักษาทุกที่’ เพิ่มค่าจัดหาอวัยวะเป็น 6 หมื่นบาท หนุนยาไทย",
+      "summary": "คณะกรรมการ สปสช. มีมติให้พัฒนาเครือข่ายบริการ 'มะเร็งรักษาทุกที่' และเพิ่มค่าจัดหาอวัยวะจากผู้บริจาคสมองตายจาก 40,000 บาทเป็น 60,000 บาทต่ออวัยวะ พร้อมสนับสนุนยาและผลิตภัณฑ์การแพทย์ที่ผลิตในประเทศ และปรับแผนจัดหายา 7 รายการ ใช้งบเพิ่มกว่า 20 ล้านบาท",
+      "url": "https://www.hfocus.org/content/2026/12/40497",
+      "source": "Hfocus",
+      "published_at": "2026-12-03T11:02:32Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มติที่มีผลต่อการรักษาผู้ป่วยมะเร็งและงบประมาณจริง"
+    },
+    {
+      "id": "e6a74f4a",
+      "title": "ออมสินเปิด”แก้หนี้ครู เฟส 2″ช่วย 6 แสนคน รีไฟแนนซ์ปิดบัตรเครดิต-กดเงินสด-หนี้นอกระบบ",
+      "summary": "ธนาคารออมสินเปิดโครงการแก้หนี้ครู เฟส 2 ตั้งเป้าช่วยเหลือครูประมาณ 6 แสนคน โดยรีไฟแนนซ์หนี้บัตรเครดิต สินเชื่อเงินสด และหนี้นอกระบบ เพื่อปรับโครงสร้างภาระหนี้ให้ลดลง",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95VU5oMm1ncXFhbl9XOUZsX1VqVng3LXRkYkxDdXBxR3dtMU9PVkctdFI1WUlzQkhvYVhKSEtaaVZDMERMSzVrMFNMV294alBJbDhr?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-03T09:08:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการแก้หนี้ที่มีกลุ่มเป้าหมายชัดเจน"
+    },
+    {
+      "id": "4e1f1e26",
+      "title": "ครูเฮ! “ประเสริฐ” จับมือ ออมสินอุ้มหนี้ครู ลดดอกเบี้ยเหลือ 3.5% เปิดทางเคลียร์หนี้บัตร-หนี้นอกระบบ",
+      "summary": "รัฐมนตรีประเสริฐ จันทรรวงทอง ร่วมกับธนาคารออมสินเปิดโครงการช่วยเหลือหนี้ครู โดยลดอัตราดอกเบี้ยเหลือร้อยละ 3.5 เพื่อให้ครูสามารถปิดหนี้บัตรเครดิตและหนี้นอกระบบได้ รายละเอียดจำนวนครูที่เข้าร่วมและกรอบเวลาไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBMTkZRaDhKek9lVDVmNjgweC1tWVpHSlk5MVJsNTAzT1dSdlg1a0NJSFRQaW1zTzNmb1FGNHdVMmU3MjVhc2J1UGVuVXk4dkxkOElV?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-03T07:59:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดดอกเบี้ยแก้หนี้ให้กลุ่มข้าราชการครูที่ได้ประโยชน์จริง"
+    },
+    {
+      "id": "e06c0cb6",
+      "title": "มท.ชงคลัง ปรับเกณฑ์โซลาร์ปชช. อุดหนุน7.5 หมื่นบาท/หลัง ผุดออปชัน3kW เสนอครม. 8 ธ.ค.",
+      "summary": "กระทรวงมหาดไทยเสนอให้กระทรวงการคลังปรับเกณฑ์โครงการโซลาร์เซลล์ประชาชน โดยอุดหนุนเงินหลังละ 7.5 หมื่นบาท และเพิ่มทางเลือกระบบขนาด 3 กิโลวัตต์ เสนอเข้าคณะรัฐมนตรีในวันที่ 8 ธันวาคม",
+      "url": "https://www.matichon.co.th/politics/news_6001752",
+      "source": "มติชน",
+      "published_at": "2026-12-03T23:03:23Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการสนับสนุนการเงินโดยตรงแก่ประชาชน มีกำหนดเสนอ ครม."
+    },
+    {
+      "id": "07f61b77",
+      "title": "คลังจ่อชง \"TISA\" เข้า ครม. ภายในเดือนนี้ ยืนยันพร้อมบังคับใช้ 1 ม.ค.70 หนุนออมถาวร ชูกรอบสิทธิประโยชน์สูงสุด 8 แสนบาท ผนึกก.ล.ต.ให้ความรู้ผู้ลงทุน",
+      "summary": "กระทรวงการคลังเตรียมเสนอร่างมาตรการ TISA เข้าที่ประชุมคณะรัฐมนตรีภายในเดือนนี้ คาดบังคับใช้ 1 มกราคม 2570 เพื่อส่งเสริมการออมระยะยาว มีกรอบสิทธิประโยชน์สูงสุด 800,000 บาท โดยร่วมกับสำนักงานคณะกรรมการกำกับหลักทรัพย์ฯ ให้ความรู้แก่ผู้ลงทุน",
+      "url": "https://news.google.com/rss/articles/CBMihwdBVV95cUxOMHJIdDcxcHI3R0NubndZbXZvRGNpMlhoRURHM2cxeTZDYkE1WTlJdk1uVThHaWI1dUtYR3dFVlU0bkVpNl9zU1lUOEV6dXdRMnNoZW9XYzhuSWZKM0dkV05mdHRFd2ZiSHh6d0JHTHExWHhZcDhfdWR0bWtYbmg0ekxfVkpwOHFWVEpPVHVaZnlmU2RlN1pSVHVfZFJ5R3FwbENnS2R5NjRYUG5IMmN0RnltUXpvaXdYT09Id1F3dDZ4dUZ5R01MVloyaFJ4VU5IbE01a2xfLUtYRmM4V1FIbEl4eElkQlpEdlRFLWlycV90RnY3TkYyVkpsdzZRYXhYSEVwTTlzQ3RMYnVLUFF1eEo4UTFSaUc3N0FjQm5jc2hIaDBpbFRaRW5VeWZUcTNNQ3d0N2RsRm1Nc1ZuWWM3NHRnUlYtaEUyb2JZc3A4VHFBaUVCVTNieEU4NDg4d3QxemdIMXNjaTRIYklYeTVJTEkwUlhEemJib0dYZGdIcXdaQTZuSGpOWW5mQTBFc1RTYlQzY1VUR3lXaUxkOEp6MkhYYm5kbUJxbUJZQzBlWkNXT2hRdnY4V0EwTDl4SXNTRERib21hV3pPb3JOb0F3R194Y1ZJa1BVdExCMjVqWDM1UEtWRGQzLUJVVDdKYU14VjhUdHBrUk50TmplN3B3b0ZCVWdYb0R0UTM2blBqT2JIRlJ4NUh6SEQ0dF9sNUhXUHlLQ19KOUNMS2hxN215eGRXQzd6bFdMaTk4dnZrYjl1UDV6LXpVX1doaVpVUzJjUjBIeUxOdEhrVUtwY24yanpjU3dIRUQwYnNhbzFuem45UGdNR2M0Z1hNSmFjZG1RUk4wbnlrblhrUjlnSEwzS3EyZFMxd2NWYzh5MFFrdFladm9fWlM2cHpDRHE0QnBlemxJN3Bvejc2X3B3QU9hZ002UnF5dWxhM0FYdmtUQkYxVEdaR1JtcmZ5WmdadHZRN2djc05kZm8tdmpfMzhWZHNuMjE0bHUyNTdPd3Q2YmtkRnJBbFktR0xjV2EtQ1JycURBOXZvelZpaHdrb3ZkUDN2N29DNzdUcFVya2xvUmVSUFNDUzNvREhsajZzUTViWVF2TzdFT3NqYXNkSjBmcDBDeGZ5MmRiT2RlQ3Z5OFVOeC1XNU41RHpTbVFKbm9hMk1TbGl0SEpHdlRxQmZtYXpFbGxfeE0?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-03T06:06:19Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการออมระยะยาวมีกำหนดเวลาและวงเงินชัดเจน"
+    },
+    {
+      "id": "61b44913",
+      "title": "‘มติบอร์ด สปสช.’ 3 ธ.ค. 69 ยกระดับมะเร็งรักษาทุกที่ เพิ่มค่าจัดหาอวัยวะปลูกถ่ายไต หนุนยาที่ผลิตในประเทศ",
+      "summary": "บอร์ด สปสช. มีมติเมื่อวันที่ 3 ธันวาคม 2569 ยกระดับการรักษาโรคมะเร็งให้สามารถรับบริการได้ทุกสถานพยาบาล เพิ่มค่าใช้จ่ายจัดหาอวัยวะสำหรับการปลูกถ่ายไต และสนับสนุนการใช้ยาที่ผลิตในประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42bUlTMm1rZ3VQak0wQXA3bWdiVjFtc0t0ekljb2YyZ25EcXBZQUw4eDIwUWoxZHdJRFdYZndBMVp3MFJIRWtQOXJlcU5pcHlBakJuV3J4ZWU3cHc?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-03T13:41:35Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการด้านสุขภาพระดับชาติที่ส่งผลต่อผู้ป่วยหลักประกันสุขภาพ"
+    },
+    {
+      "id": "31c90bcd",
+      "title": "ปิดประชุม UHC 2569 ชู 6 ข้อเสนอ ยกระดับธรรมาภิบาล 3 กองทุน ดันประชาชนร่วมตัดสินใจ ส่งต่อ สปสช. เจ้าภาพปี 2570",
+      "summary": "การประชุม UHC ปี 2569 ปิดลงโดยเสนอ 6 ข้อ เพื่อยกระดับธรรมาภิบาลของกองทุนหลักประกันสุขภาพทั้ง 3 กองทุน และเปิดให้ประชาชนมีส่วนร่วมตัดสินใจ โดยกำหนดให้ สปสช. เป็นเจ้าภาพในปี 2570",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzbjJFWjliLTFqZEN4ajdMSHFXZ3FmUThkVzhXNTQ3bTV4LTZjQnBOVG1PaU5nUHp2UHJTRWtta1FLSEZUYUVaZUVTclRlNkNpcXoyU3BiM3JVYmc?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-03T09:59:39Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ข้อเสนอด้านระบบหลักประกันสุขภาพ มีผลต่อประชาชน"
+    },
+    {
+      "id": "f1b0aac3",
+      "title": "‘เด็กหลุดจากระบบ’ ไม่ใช่แค่ปัญหาการศึกษา แต่ยังมีโจทย์ที่ใหญ่กว่า คือ ‘สวัสดิการรัฐ’",
+      "summary": "บทความชี้ว่าปัญหาเด็กหลุดจากระบบการศึกษาไม่ได้เกิดจากการศึกษาเพียงอย่างเดียว แต่เกี่ยวข้องกับระบบสวัสดิการของรัฐที่ต้องได้รับการแก้ไขด้วย เนื้อหาในส่วนที่เหลือไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40X3g3elBzaDVoSVdZWDRQZmJaaUYzTW1CakxTS3dvcWYycTY4LWtidFZGeGdWclB0QXpMRTR0RlRhamNPcGczVXNJaDNnTE54dGViWHFiU3owdDNoVkwyU0lmQjFJSW5veXdB?oc=5",
+      "source": "The Active",
+      "published_at": "2026-12-03T04:26:24Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ประเด็นเด็กด้อยโอกาสและสวัสดิการ"
+    },
+    {
+      "id": "fdfacd16",
+      "title": "สนค.เปิดผลวิเคราะห์ขึ้นค่าไฟธุรกิจ 4.73 บาท ดันต้นทุนผลิตน้ำแข็งพุ่ง 5.51% หวั่นอาหารแพง กดดันเงินเฟ้อ",
+      "summary": "สำนักงานเศรษฐกิจการค้าเปิดผลวิเคราะห์ว่าการขึ้นค่าไฟฟ้าสำหรับภาคธุรกิจเป็น 4.73 บาทต่อหน่วยจะทำให้ต้นทุนการผลิตน้ำแข็งเพิ่มขึ้นร้อยละ 5.51 และอาจส่งผลให้ราคาอาหารสูงขึ้นและกดดันอัตราเงินเฟ้อ ข่าวนี้เป็นการวิเคราะห์ผลกระทบเชิงเศรษฐกิจที่อาจส่งถึงค่าครองชีพของประชาชน",
+      "url": "https://www.matichon.co.th/economy/news_6001683",
+      "source": "มติชน",
+      "published_at": "2026-12-03T12:32:56Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ผลกระทบต่อค่าครองชีพและราคาอาหารที่ชัดเจน"
+    },
+    {
+      "id": "fcdfa4ef",
+      "title": "เปิดชีวิตคนพิการไทย 2.3 ล้านคน 20 ปีแห่งสิทธิและสวัสดิการ",
+      "summary": "รายงานทบทวนชีวิตคนพิการไทยกว่า 2.3 ล้านคนในช่วง 20 ปีที่ผ่านมา ครอบคลุมด้านสิทธิและสวัสดิการที่คนพิการได้รับ รายละเอียดเชิงตัวเลขและมาตรการเฉพาะไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRMmF5aktGN0NZUmg1RkdtODEwNkVsYThBemY0X1NlZzI1MUwwZEFFcVVQWUNBV0FzN0xfVGNhUkNrd1FfWTlkV0dPb0ZXSlNYOGtQUmxlVENCRnhy?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-12-03T04:27:17Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวข้องกับสิทธิสวัสดิการคนพิการ"
+    },
+    {
+      "id": "f5e0dfc4",
+      "title": "พม.จัดงานวันคนพิการสากล 2569 ครบ 20 ปี CRPD เปิดฐานข้อมูลหนุนเข้าถึงสิทธิ",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) จัดงานวันคนพิการสากล ประจำปี 2569 ซึ่งครบรอบ 20 ปีของอนุสัญญาว่าด้วยสิทธิคนพิการ (CRPD) โดยมีการเปิดตัวฐานข้อมูลเพื่อสนับสนุนการเข้าถึงสิทธิของคนพิการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvVmxTUTY1ZW9rS0hfc1lDaldQZTBmcjRReGxZNnVqZV9yRk5PVmtVZ2xROURFNV9HcFZsSzZLMWMzeXNuT0RtWEo1RG1LYzN2bl93YnlB?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-03T10:21:00Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวข้องกับสิทธิคนพิการ แต่เป็นข่าวกิจกรรม"
+    },
+    {
+      "id": "37a46604",
+      "title": "ธอส. MOU กยศ. โครงการสนับสนุนผู้กู้ยืมเงินกองทุนฯ ให้มีที่อยู่อาศัยเป็นของตนเอง รูปที่ 6",
+      "summary": "ธนาคารอาคารสงเคราะห์ลงนามบันทึกความเข้าใจกับกองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) เพื่อสนับสนุนให้ผู้กู้ยืมมีที่อยู่อาศัยเป็นของตนเอง รายละเอียดเงื่อนไขและจำนวนผู้เข้าร่วมไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uN3EtQmRZcjZ4dzRndUNsVW9GNjJESlJxek1pUXFBYXJHSE1wY3ZweHNET0VRNERxYjRGUjBEX2F4X192b3BIOWZ1M1NJczVvWlRsSktXZ29yUQ?oc=5",
+      "source": "kapook.com",
+      "published_at": "2026-12-03T11:45:10Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความร่วมมือด้านที่อยู่อาศัยสำหรับผู้กู้ กยศ. ข้อมูลจำกัด"
+    },
+    {
+      "id": "ade3f10f",
+      "title": "‘ธงธรรม’ ชี้ปฏิรูปประกันสังคมไม่ใช่มีคำตอบเดียว ทุกฝ่ายมีสิทธิร่วมผลักดัน ย้ำเป้าหมายต้องโปร่งใส เพิ่มสิทธิประโยชน์ผู้ประกัน วันที่ 3 ธันวาคม 2569 นายธงธรรม เวชยชัย สส.บัญชีรายชื่อ กล่าวผ่านสื่อสังคมออนไลน์ถึงกรณี น.ส.รักชนก ศรีนอก สส.พรรคประชาชน ลาออกจากคณะกรรมาธิการวิสามัญพิจารณาร่าง พ.ร.บ.ประกันสังคม โดยระบุว่า เคารพการตัดสินใจดังกล่าว แต่ต้องการแลกเปลี่ยนความคิดเห็นว่า การปฏิรูปประกันสังคมไม่ได้มีเพียงคำตอบเดียว และควรเริ่มจากการระบุปัญหาให้ชัดเจน ไม่ใช่กำหนดคำตอบที่ต้องการไว้ล่วงหน้า นายธงธรรม กล่าวว่า การตั้งคำถามและข้อสังเกตต่อร่างกฎหมายเป็นส่วนหนึ่งของกระบวนการพิจารณา ไม่ใช่การดิสเครดิตใคร โดยเฉพาะข้อเสนอให้นำสำนักงานประกันสังคมออกนอกระบบราชการ ซึ่งต้องพิจารณาว่าปัญหาเกิดจากโครงสร้างส่วนราชการ คุณสมบัติของกรรมการ หรือข้อจำกัดด้านกฎหมายและการบริหารจัดการ หากสามารถปลดล็อกข้อจำกัดได้โดยยังรักษาระบบตรวจสอบภาครัฐไว้ ก็อาจเป็นอีกแนวทางหนึ่งในการปฏิรูป พร้อมตั้งคำถามว่าการเปลี่ยนโครงสร้างองค์กรจะแก้ปัญหาได้อย่างไรและดีกว่าทางเลือกอื่นอย่างไร นายธงธรรม กล่าวอีกว่า การที่ น.ส.รักชนก",
+      "summary": "นายธงธรรม เวชยชัย สส.บัญชีรายชื่อ ให้ความเห็นผ่านสื่อสังคมออนไลน์ต่อกรณี สส. พรรคประชาชนลาออกจากคณะกรรมาธิการวิสามัญพิจารณาร่าง พ.ร.บ.ประกันสังคม โดยเสนอว่าการปฏิรูปประกันสังคมมีหลายแนวทาง ควรระบุปัญหาให้ชัดเจนก่อน และเป้าหมายต้องโปร่งใสและเพิ่มสิทธิประโยชน์ผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMikAhBVV95cUxOQkhjdTBPVVJleVIzd0dtUWV0R21XTUZpck8wMUNpTDNCLUR0azFBV01oQk8zM2tkMFN0RF9xR0FESC1LOU5vVmt3cGFhR0I4YmtqMVRXWjBFTGE3aXRyd2ozOEJkTWMtTlBRWnBzTXRjNmdFdFVKR0JWVkVwYlk3bkVOd1l5Z0lyUnplQnI5eTZPQWNlSzh0RmotdnV3YlNQQjNLRUppUkVfc1BoX3VVMVd4aDJYaW42c0JBdlBpYVk2aFA0UGx2WUh6SVJmbGV6Q0tLQl81VEdyQXF4ZTlhVHlNY05wTkhITk9tYTh4cGxDUWZydnh2S2hQYVBXejRnTmNEelA5Y01MSk1pdnFQRVZjSEIxZklYX2dkVS1qWFlSYmRJeHhQRVdjRjJvQW1QaEFRSnJrczRWbzNHOE5vSkpMMmNobms0REpnTHJaTWhOa21OdnkxblpHMG9tbnB2Yk9xYm12ekxlTmNzYmtEUk1Qc3dFeUF3LVZMaFlVTjVWT2lwdmlGdFRDN0dTSlNYYmQ4UTBOR0FYdV9HNkhQeXI1OVRWMWNsU18wTXpGZG1XbV91akJ5Y0NtdmZsYlNWdnRwWHVWdGlmeDZrR2NNcHFXbXFXcUwxMHFWUl9VaEUybW5YY1h3dDZpRXJkSXhxVE5tOHhIT2NyQXpqU3NyTEZsYm9uWkdwZ1dUOEFFcDRGbGNrWlpfXy1EU1RfZFVyNkVVV0RsMnFUVFB2MVVveDdTb3J0TUpXWVprUVRpYWFldzNsRHB5UzNGRnprZjhVbk5lSEJvTW9yX0tYNHZwODBXZXlocWRZS1Fic0lJWVlfWHdyekRmc2huZDJNd01kZ253LXluR3hacDlMVm9qYkVRVjR5THVkX1dIX1ZFT2c5cTVLNlhlZVJJaVJmSzJMSlFLWVc5WmNkZ25pNzZYTEs3bVFlQlZNSDVseWxBWUpaQVlHUm9tVVJXckJQT2tpTmVLc3VsaFd0UXlvdlFLNnlnRVlsLUhsM0VtYlo5d3JwSXp5aWY0NXl5Z2pLa0JoaEFnWlhBaDZ2eUJhbk9IcTR0MzlKekF0UHhORDB0ZFFDd01RQjM5Y2RmVU1OQk1IaXViSzdSa0wwaldzTldNbU0xSG1KeGRjMFJ0c1pQQXJGdnNGeG8yc0JsQVpnbkpVVEVjN05pSkJkd0ZxbHMzTHo1WVJKeDNSRFhqanpidDczYk1FZWxQNGZQRWp2aUtFaHA1YVRtb1JlVnpaakxhVThjOU5GeWZRWWFycEE2VHN4R2FkNjNNZnlaVGxlWHREQ2p1aXFnNzhrMzVubkxJcFFTamo0c3dMcnY4WGFZU2pLc0IwSDdpamtmSWh5Ynlkb214VHRFSW5kR1dHTUR1Vw?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-03T11:45:01Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นทางการเมืองต่อกฎหมายประกันสังคม"
+    },
+    {
+      "id": "d4cc3299",
+      "title": "ผู้ว่าฯ แบงก์ชาติเปิด 3 ภารกิจหลักปี 2570 แก้หนี้ครัวเรือน พลิกสินเชื่อ SME ให้เป็นบวก ยกระดับกำกับ Non-Bank",
+      "summary": "ผู้ว่าการธนาคารแห่งประเทศไทยเปิดเผยภารกิจหลักสามประการสำหรับปี 2570 ได้แก่ การแก้ไขปัญหาหนี้ครัวเรือน การพลิกฟื้นสินเชื่อให้แก่วิสาหกิจขนาดกลางและขนาดย่อม (SME) และการยกระดับการกำกับดูแลธุรกิจสินเชื่อนอกระบบธนาคาร (Non-Bank) ข่าวนี้ไม่ได้ระบุมาตรการหรือจำนวนเงินที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16VXZ0NUl4ZEVRMzRtaXJ2LUowUnpHUGhmSTBhV1pMaWQ1YmtybFF4c1ZmYnN2R2VfakJjQ0hUUFhxVi0yYkZJejFfcFBKNU84cS1wSExZME9Id1JlV0lpeFlCOElKTUk?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-03T06:54:11Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นหนี้ครัวเรือนเกี่ยวข้องกับประชาชนรายได้น้อย แต่เป็นแนวนโยบายทั่วไป"
+    },
+    {
+      "id": "472bdbd7",
+      "title": "สธ.ชู “ห้องฉุกเฉินคุณภาพ” ปี 70 คัดแยกเคสวิกฤตใน 4 นาที ถก สปสช.ปมงบ ER คุณภาพ",
+      "summary": "กระทรวงสาธารณสุขนำเสนอแนวคิด 'ห้องฉุกเฉินคุณภาพ' สำหรับปี 2570 โดยมุ่งคัดแยกผู้ป่วยวิกฤตภายใน 4 นาที และหารือกับสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เกี่ยวกับงบประมาณห้องฉุกเฉินที่มีคุณภาพ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5lQ2RaWWRraXM0N0lsR2V1MGI5NENLdkxleXp0QmpJZEtnQ2xlS1VNZGVHSjF2eVJkbWp0cEowX3hnX0VLc0ZQdGhKYllWb013TmE0U0lyOA?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-03T03:41:20Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับบริการสุขภาพ แต่เป็นข้อเสนอเบื้องต้น"
+    },
+    {
+      "id": "f6dca040",
+      "title": "สรุปจบ! รัฐบาลโว! 6 เดือน ไทยช่วยไทย พลัส (60/40) สำเร็จในการช่วยบรรเทาภาระค่าครองชีพประชาชน | TOJO NEWS",
+      "summary": "รัฐบาลประเมินผลการดำเนินงานโครงการไทยช่วยไทย พลัส (60/40) ครบ 6 เดือน ว่าช่วยบรรเทาภาระค่าครองชีพของประชาชนได้สำเร็จ ข่าวนี้เป็นการนำเสนอผลจากหน่วยงานรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uaDZYdUw1cGFNZ2JjdkFJWmVmMzlZNEZ4aEE0UXExNEhvVnI5bmFZRmw5bG0xWDkyXzJUTUxsVnF5dmloTzFBRGJmMTRrZDViNkxzTXNn?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-03T01:04:29Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ผลประเมินมาตรการค่าครองชีพ แต่เป็นการสรุปผลเชิงบวกจากรัฐ"
+    },
+    {
+      "id": "92d5b00f",
+      "title": "TIA ชี้ค่าไฟ 2 อัตรา ‘หนีเสือปะจระเข้’ หวั่นฉุดลงทุน หนีซบเพื่อนบ้าน เสนอ 3 การไฟฟ้าเฉือนกำไร 2 หมื่นล. ช่วยปชช.",
+      "summary": "TIA แสดงความกังวลเกี่ยวกับโครงสร้างค่าไฟแบบ 2 อัตราซึ่งอาจฉุดรั้งการลงทุนและทำให้ผู้ประกอบการย้ายไปลงทุนในประเทศเพื่อนบ้าน พร้อมเสนอให้การไฟฟ้า 3 แห่งลดกำไรประมาณ 2 หมื่นล้านบาทเพื่อช่วยประชาชน",
+      "url": "https://www.matichon.co.th/economy/news_6001882",
+      "source": "มติชน",
+      "published_at": "2026-12-03T14:11:43Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับค่าครองชีพ แต่เป็นข้อเสนอจากภาคเอกชน"
+    },
+    {
+      "id": "b7818863",
+      "title": "พม. จัดงานวันคนพิการสากล 2569 ชู 20 ปี CRPD มุ่งสร้างสังคมเสมอภาค ไม่ทิ้งใครไว้ข้างหลัง",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์จัดงานวันคนพิการสากล ปี 2569 โดยมีแนวคิดครบรอบ 20 ปีอนุสัญญาว่าด้วยสิทธิคนพิการ (CRPD) มุ่งสร้างสังคมที่เสมอภาคและไม่ทิ้งใครไว้ข้างหลัง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4NGk3X2VJZFRQck1QUTB4ZGthWi1jQ2FYWTZEYWlfX1JvZ3ZILVNIQS0tUzREcWJWTGx1Q0ZLMHBZLU93X1ZOTnlUZEIxd2JXUjV5RzVB?oc=5",
+      "source": "THE BETTER",
+      "published_at": "2026-12-03T10:32:45Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "กิจกรรมด้านคนพิการ แต่ไม่มีมาตรการหรือเงินช่วยเหลือเฉพาะ"
+    },
+    {
+      "id": "b5e3a66f",
+      "title": "ชาวบ้านทวงคืนบ้านสวัสดิการรัฐ หลัง บ.น้ำตาลไต้หวัน ใช้เป็นหอพัก รง.",
+      "summary": "ชาวบ้านเรียกร้องคืนบ้านสวัสดิการรัฐที่ถูกบริษัทน้ำตาลจากไต้หวันนำไปใช้เป็นหอพักแรงงาน ประเด็นนี้เกี่ยวข้องกับการใช้ทรัพยากรที่อยู่อาศัยของรัฐ ข้อมูลพื้นที่และรายละเอียดคดีไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBwMXF6NnpsM2lZZl9TU0xMSTZKQlVaek1NczBjMjR1SFZBamRlTHFuVGgxTWljNmhFOG9pOUdJUU5LNHlraF9nX0FfLXlKdkU?oc=5",
+      "source": "公視新聞",
+      "published_at": "2026-12-03T09:25:51Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับที่อยู่อาศัยสวัสดิการ ระดับท้องถิ่น"
+    },
+    {
+      "id": "a3070260",
+      "title": "“ไอซ์ รักชนก” เปิดใจประกาศ “ลาออก” กมธ.ประกันสังคม ลั่นไม่ทิ้งภารกิจปฏิรูป เตรียมเดินสายทั่วประเทศปลุกกระแส",
+      "summary": "รักชนก ศิริกาญจน ประกาศลาออกจากคณะกรรมาธิการประกันสังคม และระบุว่ายังคงมุ่งมั่นในภารกิจปฏิรูปประกันสังคม พร้อมเตรียมเดินสายทั่วประเทศเพื่อรับฟังความคิดเห็นของประชาชน ข่าวนี้เป็นการให้สัมภาษณ์ทางการเมือง ไม่มีมาตรการหรือเงินที่ส่งถึงประชาชนโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1HbTkzT3JReENuT19ma3JlbGZOZ2pUdjUzZHZXNy02M0tkajJybkpvZmxTVWk3cjQ1b2owMktKaU5EcWZDOENDWDlFUm03Wmc?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-03T06:32:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับการปฏิรูปประกันสังคมที่ส่งผลต่อผู้ใช้สิทธิ"
+    },
+    {
+      "id": "b47f9e4b",
+      "title": "เดดไลน์วันนี้! คัดค้าน ‘จตุรงค์’ นั่งบอร์ดประกันสังคมแทน ‘ธนพงษ์’ ก่อนเสนอ รมว.ลงนามแต่งตั้ง",
+      "summary": "มีการคัดค้านการแต่งตั้งนายจตุรงค์เข้าเป็นกรรมการบอร์ดประกันสังคมแทนนายธนพงษ์ก่อนเสนอให้รัฐมนตรีลงนามแต่งตั้ง ข่าวเกี่ยวข้องกับการกำกับดูแลการบริหารกองทุนประกันสังคม",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBITnZYNlB4Tnd3eWpueE0yekR4WU8xTHRySzhEMEE2QzJnbnJFVm0wSmZuWTBDcTlzbFFlWnFKckctdmJWZjRNamJ0OVRXZFhpbEQ0N1QzZnE1Y2liUlRlaWh1NjlRMDQ2dHc?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-03T05:33:46Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับการบริหารกองทุนประกันสังคม แต่เป็นประเด็นบุคลากรมากกว่านโยบายโดยตรง"
+    },
+    {
+      "id": "71e51e7f",
+      "title": "กกต.ประกันสังคมนัดชี้ขาด 4 ธ.ค. ปมคัดค้านจตุรงค์นั่งบอร์ดแทนธนพงษ์",
+      "summary": "คณะกรรมการการเลือกตั้งประกันสังคมนัดพิจารณาชี้ขาดในวันที่ 4 ธันวาคม กรณีมีผู้คัดค้านการให้นายจตุรงค์นั่งกรรมการบอร์ดประกันสังคมแทนนายธนพงษ์ ข่าวนี้มีรายละเอียดจำกัดและเป็นเรื่องการบริหารองค์กร",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1mN0U4U3c1ZWlxSVo2YUxnaUhiaEhhTDhXLUtBbHVIeEE3d0ctUzBmZ1NWMnBpeFBBVmt2ZEw1MkdFaVBzMDN4WjhrLVViMi1BcEZONVZCZFhfYVdvVUdvWktGY1ZnT2RqbnlLQQ?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-12-03T11:25:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับบอร์ดประกันสังคมแต่เป็นเรื่องบุคลากร"
+    },
+    {
+      "id": "b15e52a5",
+      "title": "เก้าอี้บอร์ด สปส. ยังไม่นิ่ง ยื่นค้าน ‘จตุรงค์’ 2 ราย กกต.ประกันสังคมประชุม 4 ธ.ค.",
+      "summary": "มีการยื่นคัดค้านการแต่งตั้งนายจตุรงค์เข้าเป็นกรรมการบอร์ดประกันสังคมจำนวนสองราย และคณะกรรมการการเลือกตั้งประกันสังคมจะประชุมในวันที่ 4 ธันวาคมเพื่อพิจารณา ข่าวนี้เป็นเรื่องการบริหารองค์กรและไม่มีผลต่อสิทธิประโยชน์โดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE96amVFaWZaM1hUQkNRVk5ZUTdyTU55RnJEM3VmSE9aUzAwa2J5YU1CYmtEZmJoTEhSN0ZyTVdJWDBDeXVhR25kaUw2Z1I0T3N6M3VfTW5xZw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-03T10:54:56Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับบอร์ด สปส. แต่เป็นข่าวเชิงบุคลากร"
+    },
+    {
+      "id": "009a5926",
+      "title": "จับตา 4 ธ.ค.นี้ กกต.ประกันสังคม วินิจฉัย 2 คำร้อง ค้านเลื่อนชื่อ ‘จตุรงค์’ แทน ‘ธนพงษ์’",
+      "summary": "คณะกรรมการการเลือกตั้งประกันสังคมจะพิจารณาวินิจฉัยคำร้องคัดค้านสองฉบับในวันที่ 4 ธันวาคม เกี่ยวกับการเสนอชื่อนายจตุรงค์แทนนายธนพงษ์ในคณะกรรมการประกันสังคม ข่าวนี้เป็นเรื่องการบริหารองค์กรและไม่มีมาตรการหรือเงินที่ส่งถึงประชาชนโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBYlhfakxoVkpzWVotWWtnZnpuQU1ORlBHcDVFZGFTclRGWVVQUTRXa2toUXo4TDd1azdiZXJSeGRYZGoxSURQNDluWWpZRFJZcTdWRTZUeHc3ZjJ0dE91Z3UwUUJWSFBqeWRpZ01vSQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-03T10:20:23Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับการกำกับดูแลประกันสังคมแต่เป็นเรื่องบุคลากร"
+    },
+    {
+      "id": "3e59f0a6",
+      "title": "โรงไฟฟ้าขยะกลางชุมชนอ่อนนุช สัญญาหมื่นล้านของกทม. กับรัฐวิสาหกิจ​จีน",
+      "summary": "รายงานเกี่ยวกับโรงไฟฟ้าขยะชุมชนอ่อนนุชของกรุงเทพมหานครที่ทำสัญญากับรัฐวิสาหกิจจีน โดยชี้ประเด็นผลกระทบต่อคุณภาพชีวิตและสุขภาพของคนในชุมชนในเขตประเวศ รายละเอียดมูลค่าสัญญาและการดำเนินการเพิ่มเติมไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://prachatai.com/journal/2026/12/119671",
+      "source": "ประชาไท",
+      "published_at": "2026-12-03T07:41:12Z",
+      "category": "health",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ผลกระทบสุขภาพชุมชนระดับท้องถิ่น ไม่ใช่สวัสดิการโดยตรง"
+    },
+    {
+      "id": "abc1b522",
+      "title": "เช็กราคาน้ำมันวันนี้ 4 ธ.ค.69 เบนซิน-ดีเซลทุกปั๊มปรับขึ้นเท่าไหร่ หลังกบน.มีมติขึ้นราคา",
+      "summary": "รายงานราคาน้ำมันเบนซินและดีเซลวันที่ 4 ธันวาคม 2569 ที่ปรับขึ้นตามมติของคณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง โดยระบุว่าปั๊มน้ำมันทุกแห่งปรับราคาตามมติดังกล่าว",
+      "url": "https://www.matichon.co.th/economy/news_6002022",
+      "source": "มติชน",
+      "published_at": "2026-12-04T01:08:27Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "การปรับราคาน้ำมันมีผลต่อค่าครองชีพ แต่เป็นข่าวราคาทั่วไป"
+    },
+    {
+      "id": "97127844",
+      "title": "เช็กราคาน้ำมันวันนี้ 4 ธ.ค. 69 \"เบนซิน-แก๊สโซฮอล์-ดีเซล\" 6 ปั๊มใหญ่ ลิตรละกี่บาท",
+      "summary": "รายงานราคาน้ำมันวันที่ 4 ธันวาคม 2569 จากปั๊มน้ำมันหลายยี่ห้อ ได้แก่ ปตท. บางจาก พีที คาลเท็กซ์ ซัสโก้ และเชลล์ ครอบคลุมเบนซิน แก๊สโซฮอล์ และดีเซล",
+      "url": "https://www.thairath.co.th/news/society/2976255",
+      "source": "ไทยรัฐ",
+      "published_at": "2026-12-04T00:32:44Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ราคาน้ำมันมีผลต่อค่าครองชีพ แต่เป็นข่าวราคารายวันทั่วไป"
+    },
+    {
+      "id": "48df4ca2",
+      "title": "ราคาน้ำมันวันนี้ (4 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด",
+      "summary": "รายงานราคาน้ำมันวันที่ 4 ธันวาคม 2569 จากปั๊มบางจาก ระบุราคาแก๊สโซฮอล์ 95 อยู่ที่ลิตรละ 38.19 บาท แก๊สโซฮอล์ 91 ลิตรละ 37.82 บาท ดีเซล B7 ลิตรละ 39.34 บาท และดีเซล B20 ลิตรละ 32.90 บาท",
+      "url": "https://www.prachachat.net/economic/news-2106682",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-04T00:17:12Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ราคาน้ำมันมีผลต่อค่าครองชีพ แต่เป็นข่าวราคารายวันทั่วไป"
+    },
+    {
+      "id": "eccccbd3",
+      "title": "‘แก้วตา’ อัด ‘ไอซ์’ ลาออกกมธ.ประกันสังคม ลั่นทำงานเพื่อปชช. ไม่ใช่พอผิดหวังก็เดินออกจากโต๊ะทำงาน",
+      "summary": "นางแก้วตา ตอบโต้การลาออกจากคณะกรรมาธิการประกันสังคมของนายไอซ์ โดยระบุว่างานของกรรมาธิการควรทำเพื่อประชาชน ไม่ควรลาออกเพียงเพราะผิดหวัง ข่าวนี้เป็นการโต้ตอบทางการเมืองและไม่มีมาตรการหรือเงินที่ส่งถึงประชาชนโดยตรง",
+      "url": "https://www.matichon.co.th/politics/news_6001741",
+      "source": "มติชน",
+      "published_at": "2026-12-03T13:15:35Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับประกันสังคมแต่เป็นการโต้เถียงทางการเมือง"
+    },
+    {
+      "id": "62a56642",
+      "title": "ก.เกษตรฯ คุมเข้มชายแดนเมียนมา สั่งทุกด่านตรวจสินค้าเกษตร 100% สกัดสารปนเปื้อน",
+      "summary": "กระทรวงเกษตรและสหกรณ์สั่งยกระดับการตรวจสอบสินค้าเกษตรนำเข้าจากเมียนมาที่ด่านชายแดนทุกแห่งเป็นร้อยละ 100 โดยเฉพาะด้านการปนเปื้อนโลหะหนักและการลักลอบนำเข้า มาตรการนี้มุ่งคุ้มครองเกษตรกรไทยและป้องกันสินค้าไม่ปลอดภัยเข้าสู่ตลาด ข่าวไม่ได้ระบุงบประมาณหรือกำหนดเวลาดำเนินการ",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10493023",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-03T11:35:22Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับการคุ้มครองเกษตรกร แต่เป็นมาตรการควบคุมการค้าชายแดน"
+    },
+    {
+      "id": "c486cbda",
+      "title": "วุ่นอีก! 2 รายยื่นคัดค้าน เลื่อน “จตุรงค์” นั่งบอร์ดประกันสังคมแทน “ธนพงษ์” กกต.นัดชี้ขาด 4 ธ.ค.",
+      "summary": "สำนักงานประกันสังคมเปิดเผยว่ามีผู้ยื่นคำร้องคัดค้านการเลื่อนลำดับนายจตุรงค์ ไพรสิงห์ เข้าดำรงตำแหน่งกรรมการประกันสังคมฝ่ายผู้ประกันตนแทนนายธนพงษ์ เชื้อเมืองพาน โดย กกต.นัดชี้ขาดวันที่ 4 ธันวาคม",
+      "url": "https://www.khaosod.co.th/special-stories/news_10492999",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-03T11:14:36Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับระบบประกันสังคม แต่เป็นประเด็นการแต่งตั้งกรรมการ"
+    },
+    {
+      "id": "6d2359dd",
+      "title": "เอกนิติ ยันคงกรอบเงินเฟ้อปี’70 ที่ 1-3% ชง ครม. ภายใน ธ.ค.นี้",
+      "summary": "รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลังยืนยันกรอบอัตราเงินเฟ้อปี 2570 ที่ร้อยละ 1 ถึง 3 เท่าเดิม และจะเสนอคณะรัฐมนตรีภายในเดือนธันวาคมนี้ พร้อมยืนแผนเพดานขาดดุลงบประมาณร้อยละ 3 รายละเอียดอยู่ระหว่างดำเนินการ",
+      "url": "https://www.prachachat.net/finance/news-2106579",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-03T10:53:16Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องค่าครองชีพทางอ้อม เป็นกรอบมหภาค"
+    },
+    {
+      "id": "48e44928",
+      "title": "รพ.ลานนา-รพ.ลานนา 3 รับการตรวจประเมินสถานพยาบาลในโครงการประกันสังคม",
+      "summary": "โรงพยาบาลลานนาและโรงพยาบาลลานนา 3 เข้ารับการตรวจประเมินสถานพยาบาลภายใต้โครงการประกันสังคม ซึ่งเป็นส่วนหนึ่งของการกำกับดูแลคุณภาพบริการทางการแพทย์สำหรับผู้ประกันตน ข่าวนี้มีรายละเอียดจำกัด ไม่ปรากฏจำนวนเงินหรือกำหนดการที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5xOXIzRVR0S21hZXRfN19vYk90Qk02Yl9ZdDNMYXlvMXk1OUh3UFF5VU11bXJjbmlfUGlZNDU0NzB6dTJsVFVKYnhxcVZ3bmZVbFhGMk1UUHU?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-03T06:07:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับสิทธิประกันสังคมด้านการรักษา แต่เป็นข่าวเชิงกระบวนการ"
+    }
+  ]
+}
