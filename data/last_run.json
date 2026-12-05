@@ -1,14 +1,14 @@
 {
   "ok": true,
-  "date": "2026-12-04",
-  "fetched": 231,
-  "kept": 46,
+  "date": "2026-12-05",
+  "fetched": 236,
+  "kept": 47,
   "eastern": 0,
   "runs_today": 1,
-  "ai_input_tokens": 21347,
-  "ai_output_tokens": 15579,
+  "ai_input_tokens": 20412,
+  "ai_output_tokens": 15733,
   "cost_thb": 0.36,
-  "generated_at": "2026-12-04T01:46:21Z",
+  "generated_at": "2026-12-05T08:48:09Z",
   "ai": {
     "ok": true,
     "model": "claude-haiku-5-5",
@@ -16,5 +16,7 @@
     "failed_batches": 0,
     "error": null
   },
-  "errors": []
+  "errors": [
+    "ไทยรัฐ: HTTPStatusError"
+  ]
 }
