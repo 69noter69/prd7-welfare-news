@@ -1,0 +1,416 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:34:05Z",
+  "window": {
+    "from": "2026-12-05T06:33:17Z",
+    "to": "2026-12-06T08:33:17Z"
+  },
+  "stats": {
+    "fetched": 194,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 13630,
+    "ai_output_tokens": 9849,
+    "cost_thb": 0.23,
+    "runs": 1,
+    "kept": 26,
+    "eastern": 2,
+    "national": 24,
+    "new": 24,
+    "followups": 2,
+    "sources": 17
+  },
+  "items": [
+    {
+      "id": "62afbf46",
+      "title": "ราชกิจจาฯ ประกาศสูตรบำนาญ CARE คำนวณบำนาญประกันสังคม เริ่มใช้ 1 ก.ย. 70",
+      "summary": "ราชกิจจานุเบกษาเผยแพร่กฎกระทรวงสูตรบำนาญ CARE สำหรับคำนวณบำนาญชราภาพของประกันสังคม โดยคำนวณตามเงินสมทบตลอดช่วงการทำงาน มีผลบังคับใช้ 1 กันยายน 2570 คุ้มครองผู้รับบำนาญเดิมไม่ให้ถูกลดสิทธิ และกำหนดช่วงเปลี่ยนผ่าน 5 ปีให้เลือกสูตรที่ได้ประโยชน์สูงกว่า",
+      "url": "https://www.prachachat.net/economic/news-2107524",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-05T09:57:03Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เป็นนโยบายบำนาญที่มีผลต่อผู้ประกันตนทั่วประเทศโดยตรง มีวันที่ชัดเจน"
+    },
+    {
+      "id": "3739aaa2",
+      "title": "เปิดเงื่อนไข 3 โครงการ รถเก่าแลกใหม่ มอเตอร์ไซค์ช่วยไทยพลัส เปลี่ยนอะไหล่ช่วยไทยพลัส",
+      "summary": "รัฐบาลเตรียมออกโครงการเปลี่ยนผ่านยานพาหนะ 3 โครงการ ได้แก่ มอเตอร์ไซค์ช่วยไทยพลัส รถเก่าแลกใหม่ช่วยไทยพลัส และเปลี่ยนอะไหล่ช่วยไทยพลัส โดยเปิดให้ประชาชนเข้ายืนยันตัวตนผ่านโชว์รูมหรือผู้แทนจำหน่ายตั้งแต่วันที่ 4 มกราคม 2570 ตามที่รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลังแถลง",
+      "url": "https://www.khaosod.co.th/special-stories/news_10495093",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-06T03:47:34Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการรัฐที่มีกำหนดเวลาและเกี่ยวกับการเข้าถึงสิทธิของประชาชน"
+    },
+    {
+      "id": "9b684a37",
+      "title": "2 กลุ่ม ยืนยันตัวตนบัตรสวัสดิการแห่งรัฐ วันสุดท้าย 12 ม.ค. 70",
+      "summary": "มีรายงานว่า 2 กลุ่มดำเนินการยืนยันตัวตนสำหรับบัตรสวัสดิการแห่งรัฐ โดยวันสุดท้ายของการยืนยันตัวตนคือวันที่ 12 มกราคม 2570 ผู้ที่เกี่ยวข้องควรตรวจสอบสถานะและดำเนินการก่อนกำหนด",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1oQnVFcldral9KV3JOSU9Vdk80QVA0ZGlnOVFLMERwc2xzb1lzUk1tZmpMYzBUVTdPeHlDZy05Nk5FbGx0RFhRZldpblA?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-06T00:00:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดเส้นตายยืนยันตัวตนบัตรสวัสดิการ"
+    },
+    {
+      "id": "1ea9e678",
+      "title": "น้ำลดแต่ทุกข์ไม่จบ“เงินเยียวยาน้ำท่วม”ถึงมือประชาชนช้า",
+      "summary": "มีรายงานว่าแม้น้ำท่วมจะลดลงแล้ว แต่เงินเยียวยาน้ำท่วมยังไปถึงมือประชาชนล่าช้า ซึ่งสะท้อนความเดือดร้อนของผู้ประสบภัยที่ยังไม่ได้รับความช่วยเหลือ ไม่มีระบุจำนวนเงินหรือพื้นที่ที่ชัดเจนในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JaGstTFF2VjRfV2IxNV9oWm4tdDZGZXhyRFhuNVEtdWdqUFBKWGtUV3VBWWoxQWVkRUZiNkdiNzQzUHhzVE5qbXFPQUxweHBsazFyM2FMTkNDWHJ1YWM0SC1EMFlwYVliRlE?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-05T12:41:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "เกี่ยวข้องกับเงินเยียวยาถึงประชาชนโดยตรงแต่ขาดรายละเอียด"
+    },
+    {
+      "id": "2a28589f",
+      "title": "จากเหนือจรดใต้ ภาคประชาชนทั่วประเทศ แสดงจุดยืนค้านแก้บัตรทอง",
+      "summary": "ภาคประชาชนจากทั่วประเทศแสดงจุดยืนคัดค้านการแก้ไขระบบบัตรทอง ซึ่งเป็นหลักประกันสุขภาพแห่งชาติที่ผู้มีรายได้น้อยจำนวนมากใช้รับบริการ โดยกังวลว่าจะกระทบสิทธิการเข้าถึงบริการสุขภาพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FMHR0eXU5WmFwOC1Qejg2UHd0Tkc0aU01YlhLTHp1QWRHYkV5aldoU2k2a2N4TEdRZDdKUThRVmx1dndLM3FXdllQWVhFV0ZGMFZldTQ4OXVLWTFTV2N4TVNWUlZYc3RZQUM0ZQ?oc=5",
+      "source": "สภาองค์กรของผู้บริโภค",
+      "published_at": "2026-12-06T00:03:08Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "กระทบสิทธิสุขภาพของผู้มีรายได้น้อยทั่วประเทศโดยตรง"
+    },
+    {
+      "id": "5aea21d4",
+      "title": "ภาคการเมืองถกอนาคตบัตรทอง ถึงเวลาแก้ พ.ร.บ.สปสช.หรือยัง? โฆษกรบ.ย้ำปฏิรูป ทั้งสปสช.-สธ.",
+      "summary": "ภาคการเมืองหารือแนวทางแก้ไข พ.ร.บ.สปสช. เพื่อพัฒนาระบบบัตรทองให้ยั่งยืน โดยโฆษกรัฐบาลย้ำการปฏิรูปทั้ง สปสช. และกระทรวงสาธารณสุข ฝ่ายรัฐบาลยืนยันการแก้กฎหมายจะไม่มีการบังคับร่วมจ่ายและไม่ลดสิทธิการรักษา ขณะที่ สว.กทม. ชี้ระบบสุขภาพ 3 กองทุนยังมีความเหลื่อมล้ำ",
+      "url": "https://www.hfocus.org/content/2026/12/40519",
+      "source": "Hfocus",
+      "published_at": "2026-12-05T11:34:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "แก้กฎหมายบัตรทองทั่วประเทศ ไม่ลดสิทธิ"
+    },
+    {
+      "id": "873992be",
+      "title": "‘รถเก่าแลกรถใหม่’ คุ้มค่าหรือไม่",
+      "summary": "เปิดตัวโครงการ “รถเก่าแลกรถใหม่” ซึ่งรัฐและเอกชนร่วมมอบส่วนลด 80,000 บาท แก่เจ้าของรถเก่าที่จดทะเบียนก่อนปี พ.ศ. 2555 หรือมีอายุรถ 14-15 ปีขึ้นไป เพื่อนำไปออกรถใหม่ป้ายแดง บทความตั้งคำถามถึงความคุ้มค่าของนโยบาย",
+      "url": "https://www.prachachat.net/columns/news-2107240",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-06T06:53:42Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มาตรการส่วนลดเงินจริงแก่ประชาชน แต่กลุ่มเป้าหมายเฉพาะเจาะจง"
+    },
+    {
+      "id": "a67380aa",
+      "title": "นักวิจัย มจธ. เตือนโลกร้อนซ้ำเติมภัยพิบัติ-ค่าครองชีพ ชี้คนรายได้น้อยรับผลกระทบหนักกว่า",
+      "summary": "นักวิจัยจากมหาวิทยาลัยเทคโนโลยีพระจอมเกล้าธนบุรี เตือนว่าโลกร้อนจะซ้ำเติมภัยพิบัติและค่าครองชีพ และชี้ว่าประชาชนที่มีรายได้น้อยจะได้รับผลกระทบหนักกว่า ข่าวไม่ระบุข้อมูลเชิงปริมาณ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9WSjF5RW9fT2VSRDhiX1d2M3AwbmQteEpvRlloX0NZQ3lWVGtveFExOUhqa1pzQTZFTUpyVkpITWxPd003UU1vMXBFZTJHa2F1MVZkU2doOFBqV3ljN3hQWg?oc=5",
+      "source": "tcijthai",
+      "published_at": "2026-12-06T00:16:13Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นผลกระทบต่อคนรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "c7d37f67",
+      "title": "เสนอปฏิรูป ‘ประกันสังคม’ มีอิสระการบริหารงานบุคลากร-การเงิน-ลงทุนภายใต้กรอบกฎหมาย",
+      "summary": "มีข้อเสนอปฏิรูปสำนักงานประกันสังคม ให้มีอิสระในการบริหารงานบุคลากร การเงิน และการลงทุน ภายใต้กรอบกฎหมาย ข่าวไม่ระบุกำหนดเวลาหรือจำนวนเงินที่เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzcl94R3gxdXo4NTVFQVNJOHFQUmxQdmtpUGZrd0FnV253TTE3bC1hdXh1RDVWVXZKdUttZ0YtUmJSemU3ZW9rMFFLSFdjMlh2a2NF?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-05T07:10:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวกับระบบสวัสดิการประกันสังคม เป็นข้อเสนอเชิงนโยบาย"
+    },
+    {
+      "id": "e81fba5c",
+      "title": "หนุ่ม 21 รับกินยาฆ่าเห็บหมาวันละ 3-5 เม็ด หลอนทำร้ายตายาย 87-89 ปี เสียชีวิตคาเตียง",
+      "summary": "ชายอายุ 21 ปี รับว่ากินยาฆ่าเห็บสุนัขวันละ 3-5 เม็ดผสมยาแก้ปวด และทำร้ายตาและยายวัย 87-89 ปี ซึ่งเป็นผู้สูงอายุและผู้ป่วยติดเตียงจนเสียชีวิตคาเตียง เหตุเกิดที่หมู่ 1 ตำบลนาเริก อำเภอพนัสนิคม จังหวัดชลบุรี ผลตรวจแพทย์ยังรอการยืนยัน",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10495273",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-06T08:07:26Z",
+      "category": "elderly",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 62,
+      "why": "กระทบผู้สูงอายุและผู้ป่วยติดเตียงในพื้นที่ แต่เป็นคดีอาชญากรรม"
+    },
+    {
+      "id": "b95c175e",
+      "title": "องค์กรสุขภาพชี้โจทย์ใหญ่ UHC ไทย เร่งเพิ่มงบป้องกันโรค-กระจายบริการสู่ชุมชน ลดภาระ รพ.",
+      "summary": "ในเวที UHC 2569 องค์กรสุขภาพเสนอให้เพิ่มงบประมาณด้านการป้องกันโรคและกระจายบริการสู่ชุมชนเพื่อลดภาระโรงพยาบาล สวรส. ระบุคนไทยป่วยเบาหวานร้อยละ 10.6 และความดันโลหิตเกือบร้อยละ 30 แต่งบส่งเสริมสุขภาพและป้องกันโรคอยู่ที่ 9 บาทต่อ 100 บาท",
+      "url": "https://www.hfocus.org/content/2026/12/40523",
+      "source": "Hfocus",
+      "published_at": "2026-12-06T04:10:29Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "นโยบายระบบสุขภาพ UHC เชิงข้อเสนอ"
+    },
+    {
+      "id": "475365ca",
+      "title": "กิจกรรม UHC Day 2026 คณะทูตร่วมลงพื้นที่ดูงาน ‘IMC – บำบัดทดแทนไต’ บัตรทอง",
+      "summary": "กิจกรรม UHC Day 2026 มีคณะทูตร่วมลงพื้นที่ดูงานการดำเนินงาน IMC และการบำบัดทดแทนไตภายใต้ระบบบัตรทอง เป็นการแสดงให้เห็นการให้บริการด้านสุขภาพแก่ผู้มีสิทธิ์หลักประกันสุขภาพถ้วนหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTUmN1NXhhckJ1UVF3UUp3V3c4ejJKT2Jkc0tYbEcxLTVDM21qNU9pSzU5bEFGMmtveG90Zk1yWTZBdDFyVzhxcjU1ak5kbHAxN3YwVG0tVTdYWXc?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-05T07:12:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวข้องกับบัตรทองแต่เป็นกิจกรรมดูงาน",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "5fcb32dc",
+      "title": "ราคาน้ำมันวันนี้ (6 ธ.ค. 69) เช็กราคาดีเซล-แก๊สโซฮอล์ล่าสุด",
+      "summary": "ราคาน้ำมันวันที่ 6 ธันวาคม ตามข้อมูลปั๊มบางจาก แก๊สโซฮอล์ 95 ลิตรละ 38.19 บาท แก๊สโซฮอล์ 91 ลิตรละ 37.82 บาท ดีเซล B7 ลิตรละ 39.34 บาท และดีเซล B20 ลิตรละ (ข้อความถูกตัดทอน) บาท",
+      "url": "https://www.prachachat.net/economic/news-2107635",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-06T00:14:23Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ราคาสินค้าจำเป็นที่กระทบค่าครองชีพ แต่เป็นราคารายวันทั่วไป"
+    },
+    {
+      "id": "2861fb85",
+      "title": "พม.เตรียมลงพื้นที่ บ้าน เม พรีมายา หลังมีคนร้องเรียน พาลูกมาไลฟ์ขายของตอนดึก",
+      "summary": "พม. เตรียมลงพื้นที่บ้านของเม พรีมายา หลังมีผู้ร้องเรียนว่าพาลูกมาไลฟ์ขายของตอนดึก เป็นการตรวจสอบสถานการณ์การคุ้มครองเด็กในกรณีเฉพาะ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RMmRvUTg4bHI0b0RjdWlPUFkwcW1paGd4S0FOZVlJTkx0ZzM3YTNSMnR1d1RwTTNGLWw0cVlHRnMtX0EwdDdidGIxc1lfbFY0RG1vdTlfX0ZoTHFPNXV3UWdIN0t2dw?oc=5",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-05T16:00:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการคุ้มครองเด็กแต่เป็นกรณีเฉพาะรายและยังไม่มีผลสรุป"
+    },
+    {
+      "id": "35128c26",
+      "title": "ครอบครัว “เม พรีมายา” โดนตรวจสอบ! พม. รับเรื่อง ใช้เด็กไลฟ์ขายสินค้าช่วงดึก พร้อมประเมินการเลี้ยงดู",
+      "summary": "พม. รับเรื่องร้องเรียนกรณีครอบครัวของเม พรีมายา ใช้เด็กไลฟ์ขายสินค้าช่วงดึก และจะประเมินการเลี้ยงดูเด็กในครอบครัว เป็นการตรวจสอบการคุ้มครองเด็กในกรณีเฉพาะ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QUGRYMWVSbWpoeFlFOHZyR29XMnVjVEFHSXVIV0RVNHVIbFUwQXczZkRsMlBSMGszZGQzVjdDX3Q1RmFITHJ2bU02LW0xbVl2aGFSUWFFRjZabWw4ZGNPUVhPcHU5NDg?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-05T14:03:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการคุ้มครองเด็กแต่เป็นกรณีเฉพาะรายและไม่ใช่นโยบายสวัสดิการ"
+    },
+    {
+      "id": "95196c46",
+      "title": "พม. สั่ง ศรส.ลุยตรวจเคส เม พรีมายา นำลูกไลฟ์สดดึก หลังมีคนไปร้องเรียน | News In Thailand",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) สั่งให้ ศรส. ตรวจสอบกรณีครอบครัวของเม พรีมายา ที่นำเด็กไลฟ์ขายสินค้าช่วงดึก หลังมีผู้ร้องเรียน โดยมีการประเมินการเลี้ยงดูเด็ก",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUERJYXpFTjVVLXdyM2Y4cGxJejhLenRiLV9nM3lPMTRlbGlYMjVjZEIwdXJSMXY5NFpId1lCZTNiVTgwcGtRZjJLSW9rVExBS2FxSkd3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-05T13:42:25Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการคุ้มครองเด็ก แต่เป็นกรณีเฉพาะรายและยังไม่มีผลสรุป"
+    },
+    {
+      "id": "b272c417",
+      "title": "อัปเดต ! บัตรทองทำยังไง ปี 2569 ย้ายสิทธิด้วยตัวเองได้ไหม รักษาที่ไหนได้บ้าง รูปที่ 15",
+      "summary": "บทความแนะนำวิธีการย้ายสิทธิบัตรทองด้วยตนเองในปี 2569 และสถานพยาบาลที่สามารถใช้สิทธิรักษาได้ ข้อมูลในข่าวเป็นการอธิบายขั้นตอนทั่วไป ไม่ปรากฏตัวเลขหรือกำหนดเวลาเฉพาะ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxZEh0YUJoUHVGS2xDZjJrdDNza0QyZkZRXzlpWkh5aDJIcXdmVmhlLVdtTnd1UUE1cGtORlJpRDRZTmxtOFVvdGthVzMwVmZTRzdJWVhkVVhHaUQ1?oc=5",
+      "source": "kapook.com",
+      "published_at": "2026-12-05T10:42:34Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อมูลการใช้สิทธิบัตรทอง เชิงแนะนำ"
+    },
+    {
+      "id": "643cb0e8",
+      "title": "เม พรีมายา ยอมให้ พม. ตรวจสอบเลี้ยงดูลูก หลังถูกแจ้งสายด่วน 1300",
+      "summary": "เม พรีมายา ยอมให้กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) เข้าตรวจสอบการเลี้ยงดูบุตร หลังมีผู้แจ้งเหตุผ่านสายด่วน 1300 เกี่ยวกับการพาบุตรไลฟ์ขายของจนดึกดื่น โดยการตรวจสอบเป็นไปตามกระบวนการของหน่วยงานรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmczB3QzVOU1IzVkh4dmp0LXlzWVZsSnN2Vkh2bDhVS1pDZThRY29WWm5KRnIxNTVIM0tHLXBvLXJSZXRtZjR3N1N4Q1haUU15aDRpazlQVDg5S09meWJ1cFZvY0JhNmN6d3l5WlZn?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-12-06T06:55:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ประเด็นสวัสดิภาพเด็ก แต่เป็นข่าวบุคคลเฉพาะราย"
+    },
+    {
+      "id": "ea7a8b13",
+      "title": "ดุสิตโพลสนใจศึกซักฟอก อยากให้อภิปรายค่าครองชีพปัญหาศก. เน้นความเดือดร้อนปชช. รอฟัง \"หนู-โรม\"",
+      "summary": "ผลสำรวจของดุสิตโพลระบุว่า ประชาชนอยากให้การอภิปรายไม่ไว้วางใจในการประชุมสภาเน้นปัญหาค่าครองชีพและเศรษฐกิจที่กระทบประชาชน โดยรอฟังการอภิปรายของนายหนูและนายโรม ข่าวไม่มีตัวเลขผลสำรวจในส่วนที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80U1Vla0JiLWNSNWxDdFFCUzhtMUpoU29UTWpmcXhGVUl3ak5NWS1wVWxZWVZFTGtoQkd3MGNFZGdGZHVMajhoSlZwT0JEN3U3dTJvTG9Jd3hac1RPMFYzNw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-06T02:40:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นประชาชนต่อประเด็นค่าครองชีพ ไม่ใช่มาตรการ"
+    },
+    {
+      "id": "572c2299",
+      "title": "เวที UHC 2026 ถอดบทเรียน ‘ระบบบัตรทอง’ เชื่อม ‘Bottom-up’ กับ ‘Top-down’ สร้างหลักประกันสุขภาพถ้วนหน้า",
+      "summary": "เวที UHC 2026 ได้ถอดบทเรียนระบบบัตรทอง โดยเน้นการเชื่อมโยงแนวทาง Bottom-up และ Top-down เพื่อสร้างหลักประกันสุขภาพถ้วนหน้า เป็นการอภิปรายเชิงนโยบายและการทบทวนการดำเนินงาน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE50WVJIakRGNVhMejdSYW1WdXM4RW1MWTFyN2phZV8yeWtPbzdJb0RvS3VHZXFSVUhGM1lHVFY5N2JNV01lY1RqTjdyUlc3ZGNtUm1Id2dUZw?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-12-05T09:56:15Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับบัตรทองในเชิงทบทวนนโยบาย"
+    },
+    {
+      "id": "e5d72656",
+      "title": "รมว.แรงงาน รับรองบอร์ดประกันสังคมชุดใหม่ครบ 14 คน เริ่มงานทันที ประชุมนัดแรก 8 ธ.ค. นี้",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานรับรองคณะกรรมการประกันสังคมชุดใหม่ครบ 14 คน และให้เริ่มปฏิบัติงานทันที โดยมีการประชุมนัดแรกในวันที่ 8 ธันวาคม",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5idVUwbDZheUJoUzdrVFZDMVdyTThDX2pZd0EwM3Q4RWZYU1dVWFFoWnlqS3VMUkFqbDVtdnBSZEdidTYtQlBDYWFTU0F3UUxpSnVUdk5XTUZ4ajA?oc=5",
+      "source": "thairath.co.th",
+      "published_at": "2026-12-05T09:16:21Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับกองทุนประกันสังคมของผู้ใช้แรงงาน"
+    },
+    {
+      "id": "be6f5913",
+      "title": "พาลูกไลฟ์ขายของ ผิดกฎหมายข้อไหนบ้าง? เปิดบทลงโทษ พ.ร.บ.คุ้มครองเด็ก",
+      "summary": "มีการพูดถึงบทลงโทษตามกฎหมายกรณีผู้ปกครองพาเด็กไลฟ์สดขายของ โดยอ้างถึง พ.ร.บ.คุ้มครองเด็กและ พ.ร.บ.คุ้มครองแรงงาน หลังมีกรณีอินฟลูเอนเซอร์ชื่อดังถูกร้องเรียน ข่าวไม่ได้ระบุผลการดำเนินคดีที่ชัดเจน",
+      "url": "https://www.khaosod.co.th/special-stories/news_10495186",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-06T05:42:07Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ประเด็นคุ้มครองเด็กเชิงกฎหมาย ไม่ใช่สวัสดิการโดยตรง"
+    },
+    {
+      "id": "cc04b140",
+      "title": "เปิดใจอดีตบอร์ดเลือกตั้ง ชำแหละราชการ มีกลไก “อำนาจ” ฮุบ “บอร์ดประกันสังคม”",
+      "summary": "อดีตกรรมการเลือกตั้งวิพากษ์กลไกของภาคราชการที่อาจเข้าควบคุมคณะกรรมการประกันสังคม ข่าวเป็นความเห็นส่วนบุคคลของผู้ให้สัมภาษณ์ ไม่มีมาตรการหรือตัวเลขที่ยืนยันได้จากเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Ga01HODNBX3FNZm9BSjBSdDlpbFVQU1RXWDZMeEpiRGxqVEhac08tMTBpSVFXNDE5QWdXWWdFc3JxRWFaSEs1SktWaGIxRjRjZFVSeUpHUE9SX2JyemF3?oc=5",
+      "source": "Policy Watch",
+      "published_at": "2026-12-05T07:47:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับการกำกับดูแลประกันสังคม แต่เป็นความเห็น"
+    },
+    {
+      "id": "560b1b26",
+      "title": "การเคหะฯ จัดกิจกรรมวันพ่อแห่งชาติ ทำบุญตักบาตร – ดูแลกลุ่มเปราะบาง",
+      "summary": "การเคหะแห่งชาติจัดกิจกรรมเนื่องในวันพ่อแห่งชาติ ได้แก่ การทำบุญตักบาตร และการดูแลกลุ่มเปราะบาง รายละเอียดเพิ่มเติมยังไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1uRmp2YjRQTTFBNWhFNHR4VDE1aTNIeWpjM0VNTWhKTmxxdjUzeFBza2RObE94azRoZXRnOVhNTmJsSnB3S2lXYVlESlhzX1pQZVdF?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-05T07:24:00Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "กิจกรรมดูแลกลุ่มเปราะบาง เชิงสังคมทั่วไป",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "8d03c486",
+      "title": "แจงปมตัดสิทธิ 'ธนพงษ์' พ้นบอร์ดประกันสังคม ย้ำหลักฐานใหม่ชี้ขาดคุณสมบัติ",
+      "summary": "มีการชี้แจงกรณีการตัดสิทธิของนายธนพงษ์ ที่พ้นจากการเป็นกรรมการบอร์ดประกันสังคม โดยย้ำว่าการพิจารณาคุณสมบัติจะยึดหลักฐานใหม่เป็นสำคัญ เนื้อหาเน้นกระบวนการภายในของคณะกรรมการ ไม่มีรายละเอียดเกี่ยวกับการจ่ายเงินหรือสวัสดิการโดยตรงต่อประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9HNGd3ZzAxZ2V3c2NNWUlBLW5VMG1CR2VCTU0wRzJObm5qMkttQk5pTFNmeTBLSG9XLUFzOHJQZU5wdGt4SU92STZVYXAwa1VpVTFDNG1yYndRdw?oc=5",
+      "source": "thaipost.net",
+      "published_at": "2026-12-05T07:06:23Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับการบริหารประกันสังคมแต่เป็นประเด็นบุคคลในคณะกรรมการ"
+    },
+    {
+      "id": "fffbf0ab",
+      "title": "ไทยออยล์ฉลอง 65 ปี จัดวิ่งการกุศล ระดมทุน 1.5 ล้านมอบ 6 หน่วยงานด้านสาธารณสุขและสวัสดิการสังคมในจังหวัดชลบุรี",
+      "summary": "บริษัท ไทยออยล์ จัดกิจกรรมวิ่งการกุศลเนื่องในวาระครบรอบ 65 ปี และมอบเงินระดมทุนประมาณ 1.5 ล้านบาทให้แก่หน่วยงานด้านสาธารณสุขและสวัสดิการสังคมจำนวน 6 แห่งในจังหวัดชลบุรี",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YNWcwYzZsbVRCX1RnVkZQeGM1OUxFenkydG45Ul9IZ0MybGp6ZER1X0tnU0p2WWM0dWRQRzYtSXhHbkVhaFFMVzBYdC1odklQMEw2SlozN3lXdTBD?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-06T02:48:00Z",
+      "category": "other",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 35,
+      "why": "กิจกรรม CSR ของเอกชน ไม่ใช่นโยบายรัฐ"
+    }
+  ]
+}
