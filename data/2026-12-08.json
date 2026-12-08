@@ -1,0 +1,688 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T11:40:38Z",
+  "window": {
+    "from": "2026-12-07T09:39:32Z",
+    "to": "2026-12-08T11:39:32Z"
+  },
+  "stats": {
+    "fetched": 226,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 20072,
+    "ai_output_tokens": 16073,
+    "cost_thb": 0.37,
+    "runs": 1,
+    "kept": 44,
+    "eastern": 0,
+    "national": 44,
+    "new": 42,
+    "followups": 2,
+    "sources": 27
+  },
+  "items": [
+    {
+      "id": "ca748589",
+      "title": "ปภ.-ออมสิน โอนเยียวยาน้ำท่วมเพิ่ม 13 จังหวัด กว่า 74.77 ล้านบาท คืบหน้าแล้ว 88.22%",
+      "summary": "ปภ. และธนาคารออมสิน โอนเงินเยียวยาผู้ประสบอุทกภัยเพิ่มเติมใน 13 จังหวัด รวมกว่า 74.77 ล้านบาท ปัจจุบันการดำเนินการคืบหน้าแล้ว 88.22 เปอร์เซ็นต์ ประชาชนผู้ได้รับผลกระทบสามารถตรวจสอบสิทธิและรับเงินช่วยเหลือตามขั้นตอนที่กำหนด",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2X203RU1HQmIzdEIzc2hDVHZfM1h5NkNPUjY3SVpOSUM5dG14Nld6Yi1QUW03c3ppNm5ndmJXTGpIUGk3dk9Cd3gzVDBnOEJxbmNBWUphdFU?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-08T07:10:33Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินเยียวยาถึงมือประชาชนจริงจำนวนมาก"
+    },
+    {
+      "id": "98f7e681",
+      "title": "เงินเยียวยาน้ำท่วมล่าสุด 8 ธ.ค.69 ปภ.โอนเพิ่ม 12,340 ครัวเรือน",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) โอนเงินเยียวยาอุทกภัยเพิ่มเติมเมื่อวันที่ 8 ธันวาคม 2569 ให้แก่ 12,340 ครัวเรือนที่ได้รับผลกระทบจากน้ำท่วม",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tWjE5SGJCU21LRWFNd2hCQmJJSWt1bDI1bDFlNVo2VlljSDVJSG0ySElWWk5ObVo3RU5zWXF1UmNIQ3I3NnRXM3NSeHlFanduNnJQc2VrMDFOV1dU?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-08T06:58:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินเยียวยาโอนถึงครัวเรือนจริง"
+    },
+    {
+      "id": "c8b7f2b9",
+      "title": "เคาะจ่ายเงิน 3 กลุ่มเปราะบาง ธ.ค.69 โอนไวขึ้น 1,000 บาท เข้าพร้อมกัน",
+      "summary": "มีการกำหนดการจ่ายเงินให้กลุ่มเปราะบางสามกลุ่มในเดือนธันวาคม 2569 โดยเงินจะถูกโอนเร็วขึ้นและเข้าบัญชีพร้อมกัน ในจำนวนเงินกลุ่มละ 1,000 บาท",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4wbUFhVjBTd0xDeW9KcUkzZEhzYjJXSVN2NG1JVUR3LWlDUmRtWGJpTUw3VFBwU29EUEsxUU80VHY4Nnpsc1FCUFI5bzFjSnEtNkhpZzBzX2JyS090UnZNZzNIeFRhQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T06:43:37Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "การโอนเงินช่วยเหลือกลุ่มเปราะบางโดยตรงพร้อมวันที่และจำนวนเงิน",
+      "first_seen": "2026-12-03"
+    },
+    {
+      "id": "693b2646",
+      "title": "เช็ก 13 จังหวัด รับเงินเยียวยาน้ำท่วม 2569 เข้าบัญชี 8 ธ.ค. 69 ครอบคลุม 12,340 ครัวเรือน",
+      "summary": "มีการโอนเงินเยียวยาอุทกภัยปี 2569 เข้าบัญชีผู้ได้รับผลกระทบ 13 จังหวัด เมื่อวันที่ 8 ธันวาคม 2569 ครอบคลุม 12,340 ครัวเรือน ผู้ที่ได้รับผลกระทบสามารถตรวจสอบรายชื่อและสิทธิ์ของตนได้จากข่าวที่เผยแพร่",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1fS2Z4Q3lpajB4a3Y0YlpFYnJhMGZnSXRZRlZkUFZXM3JZTUxMcEw5OFl4a3lQWmpkSWZNdzgzcTc1cGx5ZFY3ZjIyU0k?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-08T06:23:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินเข้าบัญชีจริงแก่ครัวเรือนที่ประสบภัย"
+    },
+    {
+      "id": "4b2f241d",
+      "title": "ข่าวดี! เช็กวันโอนเงิน 3 กลุ่มเปราะบาง เดือนธันวาคม 2569 เงินเข้าเร็วกว่าเดิม",
+      "summary": "มีการเผยแพร่กำหนดวันโอนเงินให้กลุ่มเปราะบางสามกลุ่มในเดือนธันวาคม 2569 โดยระบุว่าเงินจะเข้าเร็วกว่าเดิม ข่าวสั้นไม่ระบุจำนวนเงินและวันที่โอนเฉพาะ ควรตรวจสอบรายละเอียดจากหน่วยงานที่เกี่ยวข้องก่อนเผยแพร่",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mMWhtY29VbFktWHNUaUI0UDBiUTBXSjdBTGxDTGxldGF4bFdBeGp1S1JEQi0zNGhzRlFXSktqSi1FcE9Gcnd3U0o2c1o?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-07T23:30:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินโอนช่วยเหลือกลุ่มเปราะบางพร้อมกำหนดเวลา"
+    },
+    {
+      "id": "123c7fdf",
+      "title": "พาณิชย์แจงปมค่าครองชีพ-สินค้าเกษตร จ่อของบฯธงฟ้าเฟส 2 ตั้งเป้าลดรายจ่ายประชาชน 2,160 ล้าน",
+      "summary": "กระทรวงพาณิชย์ชี้แจงมาตรการดูแลค่าครองชีพและราคาสินค้าเกษตร โดยยืนยันตรึงราคาสินค้าและควบคุมปริมาณ ไม่ให้มีการฉวยโอกาสขึ้นราคา พร้อมเสนอของบประมาณดำเนินโครงการธงฟ้าลดค่าครองชีพระยะที่ 2 ช่วงกุมภาพันธ์ถึงกันยายน 2570 ตั้งเป้าลดภาระรายจ่ายประชาชนรวม 2,160 ล้านบาท",
+      "url": "https://www.prachachat.net/economic/news-2108323",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-08T07:48:05Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการรัฐลดรายจ่ายประชาชนมีเป้าหมายและงบชัดเจน"
+    },
+    {
+      "id": "bfc31e4f",
+      "title": "สาววัยทำงานเฮ! ‘จุลพันธ์’ ชงบอร์ดประกันสังคมชุดใหม่ อนุมัติฉีดวัคซีน HPV ให้ผู้ประกันตนฟรี",
+      "summary": "นายจุลพันธ์ เสนอให้บอร์ดประกันสังคมชุดใหม่พิจารณาอนุมัติการฉีดวัคซีน HPV ให้แก่ผู้ประกันตนโดยไม่เสียค่าใช้จ่าย โดยมุ่งเน้นกลุ่มสตรีวัยทำงาน",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YRHNmMjVUNkw1SkJ2UTQtWC1kaTFsN25peXlJTnpEWmRLWWFzbkEwMzZQZmZvY1hiN0NfblBUZ1drZ2FDb0lsOS1SVFA4ODN5THhYWm5FUHNhRFhGUUREanJtMVlrMHd2dFE?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-08T06:38:19Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการสุขภาพให้ผู้ประกันตนฟรี ยังเป็นข้อเสนอ"
+    },
+    {
+      "id": "a5b97daf",
+      "title": "ราชกิจจาฯ ประกาศ สูตร CARE ประกันสังคมใหม่ เริ่ม 1 ก.ย. 2570",
+      "summary": "ราชกิจจานุเบกษาประกาศสูตรการคำนวณ CARE สำหรับระบบประกันสังคมใหม่ มีผลบังคับใช้ตั้งแต่วันที่ 1 กันยายน 2570 ข่าวสั้นไม่ระบุรายละเอียดของอัตราเงินสมทบหรือสิทธิประโยชน์ที่เปลี่ยนแปลง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vLWJLRlhmc3ZaR2U2bVhUaE5LRHZFdWRqbjVKMEw1V0piYWs4TEFPU0szdHlIcnJYNDBiTVZBR1llX3pGWDVKWnItbFBzUUdvYUtHSjhR?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-07T11:35:53Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการประกันสังคมระดับชาติพร้อมวันมีผลบังคับใช้"
+    },
+    {
+      "id": "635e205d",
+      "title": "ษัษฐรัมย์เผยบอร์ดประกันสังคมถ่ายทอดสด 22 ธ.ค.นี้ คุมงบไม่เกิน 3% โต้จุลพันธ์ ไม่เอาผู้ประกันตนเป็นตัวประกัน",
+      "summary": "รัฐมนตรีเผยว่าคณะกรรมการประกันสังคมจะถ่ายทอดสดการประชุมในวันที่ 22 ธันวาคมนี้ และจะควบคุมงบประมาณไม่เกินร้อยละ 3 พร้อมยืนยันว่าจะไม่นำผู้ประกันตนมาเป็นตัวประกันในการตัดสินใจ โดยเป็นการตอบโต้ข้อกล่าวหาของนายจุลพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SdnMtaWNDVlNpd1FmZWd2Tm5JZUFNeEU1Z0xPZUhlYjdJbnMyajBmMzVqQnVmclNSYThtOUNPNHFfaW4wVjVIN1NaQm5MNlNxQzhzRmJZaWlYY1ZXdkdaZzcxMjJzZjlvd2xTTlRLVXFyU0dlNlE?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-08T09:21:23Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "กำหนดการประชุมและกรอบงบประมาณของระบบประกันสังคม"
+    },
+    {
+      "id": "41205536",
+      "title": "คาด ‘โซลาร์ภาคประชาชน’ เข้า ครม.ครั้งหน้า เหตุรอฟังความเห็น ผ่านลงทะเบียนแล้ว 9 หมื่น",
+      "summary": "รัฐมนตรีช่วยว่าการกระทรวงพลังงานเผยว่าโครงการโซลาร์ภาคประชาชนคาดว่าจะเสนอเข้าคณะรัฐมนตรีในสัปดาห์หน้า หลังรับฟังความเห็นหน่วยงานต่าง ๆ เพิ่มเงินอุดหนุนเป็น 75,000 บาท คาดช่วยได้ 666,000 ครัวเรือน จากเป้าหมาย 1 ล้านครัวเรือน ปัจจุบันมีผู้ลงทะเบียนแล้ว 90,000 ราย",
+      "url": "https://www.prachachat.net/politics/news-2108474",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-08T09:09:01Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการอุดหนุนเงินโดยตรงถึงครัวเรือนพร้อมกำหนดเวลาเสนอ ครม."
+    },
+    {
+      "id": "e1d44c46",
+      "title": "บอร์ดค่าจ้างถก 4 ชั่วโมงไร้ข้อยุติขึ้นค่าแรงขั้นต่ำ โยนไตรภาคีชุดใหม่เคาะ เผย 45 จังหวัดเสนอปรับขึ้น อีก 32 จังหวัดคงเดิม",
+      "summary": "บอร์ดค่าจ้างประชุมนาน 4 ชั่วโมงแต่ไม่มีข้อยุติเรื่องการขึ้นค่าแรงขั้นต่ำ จึงส่งเรื่องให้คณะไตรภาคีชุดใหม่พิจารณา โดยมี 45 จังหวัดเสนอให้ปรับขึ้น และอีก 32 จังหวัดเสนอให้คงอัตราเดิม",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsUk9wNWFjdERWYi1qQVctdkJSSWIzVnU4dFM5NWhqbkJVcVVlSVBabU5zd0t5RDgxZmU2aUN4NEdHaGhCUXVFMFV6V3Brd3hIU29XY2h5Zk9WTUQza0ZPVkxLc1dYbTR4LU0w?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-08T08:41:48Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีผลโดยตรงต่อรายได้แรงงานรายได้น้อยทั่วประเทศ",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "c6b453e9",
+      "title": "น้ำท่วม พัทลุง ยะลา นราธิวาส เร่งสำรวจช่วยเหลือจ่ายเงินเยียวยา",
+      "summary": "หน่วยงานที่เกี่ยวข้องเร่งสำรวจความเสียหายและให้ความช่วยเหลือแก่ผู้ประสบอุทกภัยในจังหวัดพัทลุง ยะลา และนราธิวาส พร้อมดำเนินการจ่ายเงินเยียวยาให้ผู้ได้รับผลกระทบ โดยรายละเอียดจำนวนเงินและระยะเวลาไม่ปรากฏในเนื้อหาข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5OQUwzejZIclUtbF8tVjQzTDZkVC1sNEt3d2dWUUhielk3WFI0OEJUSE9QNVF1VllrRlZsSWZOcEIySWZJTXU5ZEh4LVNzcXpkRW9CWWZYeXYyOTJGSW96dkd3VmZDUQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T05:15:00Z",
+      "category": "disaster",
+      "provinces": [
+        "พัทลุง",
+        "ยะลา",
+        "นราธิวาส"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการเยียวยาภัยพิบัติในหลายจังหวัด"
+    },
+    {
+      "id": "f95df64b",
+      "title": "บิ๊กพาณิชย์ แท็กทีมแจงยิบ ชี้ ธงฟ้าช่วยลดค่าครองชีพ 2 พันล้าน รับ สุขกายสบายกระเป๋า ยังมีข้อจำกัด",
+      "summary": "ผู้บริหารกระทรวงพาณิชย์ชี้แจงผลงานมาตรการธงฟ้าที่ช่วยลดค่าครองชีพประมาณ 2,000 ล้านบาท และยอมรับว่าโครงการสุขกายสบายกระเป๋ายังมีข้อจำกัด โดยข่าวไม่ได้ระบุรายละเอียดกลุ่มเป้าหมายหรือระยะเวลาดำเนินการ",
+      "url": "https://www.matichon.co.th/politics/news_6007118",
+      "source": "มติชน",
+      "published_at": "2026-12-08T09:39:18Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "มาตรการลดค่าครองชีพพร้อมตัวเลขงบประมาณชัดเจน"
+    },
+    {
+      "id": "c5df1cda",
+      "title": "พาณิชย์ ยกทัพโต้กลับศึกซักฟอก กางผลงานลดค่าครองชีพ 2.16 พันล้าน-ปั้น SME 2 แสนล้าน",
+      "summary": "กระทรวงพาณิชย์โต้กลับการอภิปรายไม่ไว้วางใจโดยนำเสนอผลงานลดค่าครองชีพมูลค่า 2,160 ล้านบาท และการส่งเสริม SME มูลค่า 200,000 ล้านบาท ข่าวระบุเพียงตัวเลขดังกล่าว ยังไม่มีรายละเอียดมาตรการในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JU1VnbzFiR3FYUTRSZjUxWm43c2I1aG1pNTN0dEMtZWRnQW13UDlfem8zQXhXVGNlYk9JVWlKTU1CN0xKRlNuN3lOanFLS1FEU0pZ?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-08T10:36:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ตัวเลขงบมาตรการลดค่าครองชีพ แต่มีบริบททางการเมือง"
+    },
+    {
+      "id": "38b085f8",
+      "title": "“นิกร” นำทีม พม. จัดคาราวานจิตอาสาพระราชทาน ช่วยกลุ่มเปราะบาง 17 ชุมชน กทม. ถวาย ร.9",
+      "summary": "นายนิกร นำทีมกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ จัดคาราวานจิตอาสาพระราชทาน เพื่อช่วยเหลือกลุ่มเปราะบางใน 17 ชุมชนของกรุงเทพมหานคร โดยจัดขึ้นเพื่อถวายเป็นพระราชกุศลแด่พระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช รัชกาลที่ 9 ข่าวไม่ระบุมูลค่าความช่วยเหลือ",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE8xZHJJeFdhcFZaQmJ0TjN6SDlwbjZmc0FkTWx5aG1idk1ONlBEMWV4YkVZclpad0pzUEZwb3VaTW1KOVpwTmZEZW45SlZkNXly?oc=5",
+      "source": "ไทยแทบลอยด์",
+      "published_at": "2026-12-08T09:57:47Z",
+      "category": "other",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการช่วยเหลือกลุ่มเปราะบางโดยตรงในพื้นที่"
+    },
+    {
+      "id": "30105e3d",
+      "title": "การเคหะแห่งชาติ ร่วมคาราวานจิตอาสาพระราชทาน กระทรวง พม. มอบถุงยังชีพและอุปกรณ์จำเป็น ช่วยเหลือกลุ่มเปราะบาง",
+      "summary": "การเคหะแห่งชาติร่วมกับกระทรวง พม. ในโครงการคาราวานจิตอาสาพระราชทาน มอบถุงยังชีพและอุปกรณ์จำเป็นแก่กลุ่มเปราะบาง รายละเอียดจำนวนผู้รับและพื้นที่ดำเนินการไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOOG15TF9fbFhURVN4MGMyTC12aVZ4OEtXTzJ0aXhfV0pFVWNoZF9ybnFCc1lZd3duN1Q0bDBITmNiMUhBd0FZa0RYX0h5VUVKY2JMLVdOZVpOVzRaRHRsRXVfUnFJUQ?oc=5",
+      "source": "ไทยโพสต์",
+      "published_at": "2026-12-08T09:24:29Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เป็นการช่วยเหลือกลุ่มเปราะบารางโดยหน่วยงานรัฐ"
+    },
+    {
+      "id": "b146c028",
+      "title": "'พาณิชย์'โต้ฝ่ายค้านซักฟอก กางผลงานลดค่าครองชีพ-ปั้น SME 1.15 แสนราย",
+      "summary": "กระทรวงพาณิชย์ชี้แจงโต้ฝ่ายค้านในการอภิปรายไม่ไว้วางใจ โดยนำเสนอผลงานด้านการลดค่าครองชีพและการส่งเสริมวิสาหกิจขนาดกลางและขนาดย่อม (SME) จำนวน 115,000 ราย ข่าวระบุเพียงตัวเลขจำนวนรายดังกล่าว ยังไม่มีรายละเอียดมาตรการประกอบในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tM2toNjRKOU4xWDJqNFhTNnlNQW5DdklzaWRDVVc2eHRzTW81X1RYelJTd3BtWlpLbGR0SGJjR1BvYmFnYmx1WDZEdUZDeEJWQVFGNHhrTmNZb2Jk?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T09:02:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ผลงานลดค่าครองชีพระดับประเทศ แต่เป็นการโต้ตอบทางการเมือง"
+    },
+    {
+      "id": "93488196",
+      "title": "นับร้อยฮือบุกทวงเงินฌาปนกิจฯ ค้างจ่าย 107 รายกว่า 16 ล้าน ทายาทเดือดร้อนกู้หนี้จัดงานศพ",
+      "summary": "ทายาทและสมาชิกสมาคมฌาปนกิจสงเคราะห์กองทุนหมู่บ้านในอำเภอลำปลายมาศหลายร้อยคนรวมตัวทวงเงินสงเคราะห์ศพที่ค้างจ่ายแก่ผู้เสียชีวิต 107 ราย รวมกว่า 16 ล้านบาท เมื่อวันที่ 8 ธันวาคม 2569 นายอำเภอชี้แจงว่าสมาคมก่อตั้งโดยสมาชิกกันเอง ไม่เกี่ยวข้องกับกองทุนหมู่บ้านหรือระเบียบราชการ แต่พร้อมช่วยหาทางออก",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10497373",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-08T10:21:33Z",
+      "category": "debt",
+      "provinces": [
+        "บุรีรัมย์"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ผลกระทบต่อครอบครัวผู้มีรายได้น้อยในพื้นที่ชนบท"
+    },
+    {
+      "id": "b85dfe20",
+      "title": "วัยรุ่นไทยติด HIV เกือบ 4,000 คน ชูความหวังยาป้องกันแบบฉีดทุก 6 เดือน ดันเข้าบัตรทองปี 70",
+      "summary": "สสส. สภากาชาดไทย และกรุงเทพมหานครร่วมภาคีเครือข่ายรณรงค์ลดการติดเชื้อเอชไอวีในวัยรุ่น ซึ่งมีผู้ติดเชื้อรายใหม่เกือบ 4,000 คนในปี 2567 โดยชี้ประสิทธิภาพของยาเพร็พที่ลดการติดเชื้อได้เกือบ 100 เปอร์เซ็นต์ และยาเป็ปสำหรับป้องกันหลังมีความเสี่ยง ส่วนยาเพร็พชนิดฉีดอยู่ในโครงการวิจัย หากได้ผลดีมีแนวทางบรรจุในชุดสิทธิประโยชน์บัตรทองปี 2570",
+      "url": "https://www.hfocus.org/content/2026/12/40549",
+      "source": "Hfocus",
+      "published_at": "2026-12-08T10:13:09Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีแผนบรรจุสิทธิบัตรทองในปี 2570 แต่ยังอยู่ระหว่างวิจัย"
+    },
+    {
+      "id": "fb8c73fb",
+      "title": "“กรณ์” ฉะ “อนุทิน-เอกนิติ” ดีเซลแพง-แก้ค่าครองชีพล้มเหลว กู้ 4 แสนล้านแก้ไม่ตรงจุด ปูด 3 ธุรกรรมตลาดทุนเอี่ยวทุนเทา",
+      "summary": "นายกรณ์ จาติกวณิช วิพากษ์รัฐบาลในประเด็นราคาน้ำมันดีเซลและการแก้ไขค่าครองชีพ โดยระบุว่าการกู้เงิน 400,000 ล้านบาทไม่ตรงจุด พร้อมกล่าวหาว่ามีธุรกรรมในตลาดทุนที่เกี่ยวข้องกับทุนเทาจำนวน 3 รายการ ข่าวนี้เป็นการวิจารณ์ทางการเมืองเป็นหลัก",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vZWZVVWJnczRyVkV5Q3RsbzloQmVqaW1jODU4SzdfYVNJYkdBM0VNTjRuSFQtMy1ZWk5heEUwaEpfWHhuTFptY1JhSFVneVhEaGxuSGNSQ2g4b0x4eGNrNg?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-08T09:25:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ประเด็นค่าครองชีพแต่เป็นการวิพากษ์ทางการเมือง"
+    },
+    {
+      "id": "04fc1b30",
+      "title": "ประชุมบอร์ดประกันสังคม นัดแรก! ทีมก้าวหน้าไม่เข้าฟังนโยบาย \"จุลพันธ์\"",
+      "summary": "คณะกรรมการประกันสังคมชุดที่ 15 จัดการประชุมนัดแรก เมื่อวันที่ 8 ธันวาคม 2569 ที่สำนักงานประกันสังคม สำนักงานใหญ่ ท่ามกลางความขัดแย้งทางการเมือง ทีมงานฝ่ายก้าวหน้าไม่เข้าร่วมการรับฟังนโยบายจากรัฐมนตรีว่าการกระทรวงแรงงาน ซึ่งชี้แจงเรื่องอำนาจของคณะกรรมการชุดใหม่",
+      "url": "https://www.hfocus.org/content/2026/12/40544",
+      "source": "Hfocus",
+      "published_at": "2026-12-08T07:40:12Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวกับผู้ประกันตน แต่เป็นประเด็นการเมืองเชิงกระบวนการ"
+    },
+    {
+      "id": "47f3bdd5",
+      "title": "‘จุลพันธ์’ ซัดทีมประกันสังคมก้าวหน้า ปมไม่เข้าร่วมประชุม แจงทำตามกฎหมาย ม.9",
+      "summary": "นายจุลพันธ์ ตอบโต้ทีมประกันสังคมก้าวหน้าที่ไม่เข้าร่วมการประชุมบอร์ดประกันสังคม โดยชี้แจงว่าการดำเนินการเป็นไปตามมาตรา 9 ของกฎหมาย ซึ่งเป็นประเด็นเกี่ยวกับการบริหารกองทุนประกันสังคมที่เกี่ยวข้องกับผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA2RmFLT2dXU1F0WGktMWlJZ0dJb2NLMEZ3X3lwQ0Z5S19sRzFSUFZHWEZISzFpcFdrWU9PemVTeXNXemdMSlc3bExjS1BBM0JzU05tMk9zQ3dncElwTjNMUkVhV3BhZGNqNHlFMG44Z2kxQQ?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-08T05:17:20Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "ประเด็นการบริหารประกันสังคม แต่เป็นความขัดแย้งทางการเมือง"
+    },
+    {
+      "id": "7f50ad61",
+      "title": "คลังเช็กผลงานสกัดหนี้นอกระบบ ประเมินเวอร์ชวลแบงก์-พิโคไฟแนนซ์",
+      "summary": "กระทรวงการคลังประเมินผลการดำเนินงานสกัดหนี้นอกระบบ โดยพิจารณาบทบาทของเวอร์ชวลแบงก์และพิโคไฟแนนซ์ รายละเอียดผลการประเมินไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBXWmIzTkN0Wmx0Wjhhb0dhMk1mRjlqNmt2Y21yM3RCN1kzWXVId1M1ZzI0aUtvbHFPT0haTUJIU1lmT1dEd0E?oc=5",
+      "source": "Thunhoon",
+      "published_at": "2026-12-08T01:00:51Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวข้องกับหนี้นอกระบบของประชาชน แต่มีเพียงหัวข้อ"
+    },
+    {
+      "id": "72535da4",
+      "title": "​​​​​​​เปิดทิศทางการใช้เงินปี 2570 เมื่อภาระหนี้และค่าครองชีพเปลี่ยนพฤติกรรมผู้บริโภค",
+      "summary": "บทความวิเคราะห์ทิศทางการใช้จ่ายของผู้บริโภคในปี 2570 โดยระบุว่าภาระหนี้สินและค่าครองชีพกำลังเปลี่ยนพฤติกรรมการใช้เงินของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tQTBDaTZnRV9VblZKcXpSbFVhVzRXd3RLZnQwY2J6djN2M2gtcDB4TnMzNUlFYUNJS0ZBVTVFeW1uc3hSRjB0blJobG1LVUpSWkZWQk1rUXFQUDA?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-08T06:20:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "วิเคราะห์ภาพรวมค่าครองชีพ ไม่ใช่มาตรการ"
+    },
+    {
+      "id": "d3ca7ed2",
+      "title": "บอร์ดประกันสังคมนัดแรกวุ่น ทีมก้าวหน้าค้านฟังนโยบาย \"จุลพันธ์\"",
+      "summary": "การประชุมคณะกรรมการประกันสังคมนัดแรกเกิดความขัดแย้ง โดยกลุ่มก้าวหน้าคัดค้านการรับฟังนโยบายของนายจุลพันธ์ ข่าวไม่ระบุรายละเอียดของนโยบายหรือผลกระทบต่อผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yTGk2bEFqcW9kQVp0dFZsdUpBanRfM3JBbUpTYkhjZzVUd0Fvc29VUUp5YWJSTFlzS3l3OVloVEtvclZHV1hUNXRvVUpQY0trdFFxa0JSQV8?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-08T05:09:27Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเคลื่อนไหวในคณะกรรมการประกันสังคม แต่ยังไม่มีมาตรการชัดเจน"
+    },
+    {
+      "id": "ce1e4321",
+      "title": "“กำนันมะโน” ซัดรัฐบาลล้มเหลวคุมราคาน้ำมัน จี้ทำตามสัญญาเคาะค่าการกลั่น-ปราบผู้กักตุน ชี้กระทบค่าครองชีพประชาชน",
+      "summary": "กำนันมะโนวิจารณ์ว่ารัฐบาลล้มเหลวในการควบคุมราคาน้ำมัน และเรียกร้องให้รัฐบาลดำเนินการตามสัญญาในการกำหนดค่าการกลั่นและปราบปรามผู้กักตุน โดยชี้ว่าเรื่องนี้กระทบค่าครองชีพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ERDJoQUZDREI1NlRaM2xHX0NYb3dKZ0RELW9ndVZINm9UR2hGYnlwQThjcGRVcC1wUXlMOUU0cFVoTnBZM19OU0pHWm5TU2Nr?oc=5",
+      "source": "ไทยแทบลอยด์",
+      "published_at": "2026-12-07T16:30:05Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับค่าครองชีพ แต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "af709c3b",
+      "title": "จุลพันธ์ ฝากบอร์ดประกันสังคม ยึดประโยชน์ผู้ประกันตน เร่งระบบสูตรบำนาญ CARE",
+      "summary": "นายจุลพันธ์ ให้ความเห็นต่อบอร์ดประกันสังคมให้ยึดประโยชน์ของผู้ประกันตนเป็นหลัก และเร่งรัดระบบการคำนวณสูตรบำนาญ CARE ซึ่งเป็นแนวทางการจ่ายบำนาญแก่ผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5kZ2xvNVcxMUZGdW1QN0VVd2RvVHg1X1g0aXBSUGhwTmVrTVIzYkp2cEN1Z0VKQzdkZjYwbWNnY2VyN0lwd09mc0doMENScnYxclNacmdXVWdEMUN5bVJLVXh3?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-08T07:27:06Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "เกี่ยวกับบำนาญผู้ประกันตน แต่เป็นการกำชับทั่วไป"
+    },
+    {
+      "id": "f4d82f8d",
+      "title": "คลังรื้อแผนคุมหนี้นอกระบบ | Thairath Money",
+      "summary": "กระทรวงการคลังทบทวนแผนควบคุมหนี้นอกระบบ รายละเอียดมาตรการและกรอบเวลาไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vMk9aRm1UYUJGbjdjeUFNMVJ6dnpkUVc5a0dNY1lQYjk3V0xmYlJhSUliSUdCZ3VKTDZ1elpLaGFqcm1ZclktWjQ2bFVTTTV0RmgwaGpB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-07T23:16:21Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "เกี่ยวข้องกับหนี้ครัวเรือน แต่มีเพียงหัวข้อ"
+    },
+    {
+      "id": "a55cf373",
+      "title": "ทีมพาณิชย์โต้ฝ่ายค้าน ยันดูแลสินค้า ลดภาระค่าครองชีพ คุมเข้มปุ๋ย ช่วย SME ค้าขาย",
+      "summary": "ทีมกระทรวงพาณิชย์ชี้แจงตอบโต้ข้อวิพากษ์ของฝ่ายค้าน โดยยืนยันการดูแลสินค้าเพื่อลดภาระค่าครองชีพของประชาชน การควบคุมราคาปุ๋ย และการช่วยเหลือผู้ประกอบการ SME ด้านการค้า ไม่มีตัวเลขหรือกำหนดเวลาเพิ่มเติมในข่าวสั้นนี้",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkU2U0dkxlcU40ZW5XRndKUjVtbGs0Z0tsUldvOXFtRjZUM3prYWVyWUpSVE1PQmJ0dWdhUUpvNmU4TFBUUWFIZlBUd1lpZzlKUTB5bmNfWUFxMFE2UjJTdw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-08T10:41:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับค่าครองชีพ แต่ข้อมูลจำกัดและเป็นการโต้ตอบทางการเมือง"
+    },
+    {
+      "id": "6cad6dfd",
+      "title": "จุกกลางสภา! หมอวรงค์ฟาด นักการเมืองรวยเอาๆ แต่ประชาชนถูกตัดสวัสดิการ ลั่นปัญหาไม่มีเงินเพราะพวกท่านโกง! นพ.วรงค์ เดชกิจวิกรม หัวหน้าพรรคไทยภักดี กล่าวช่วงท้ายของการอภิปรายไม่ไว้วางใจรัฐบาล เมื่อวันที่ 7 ธันวาคม 2569 ภายหลังเปิดประเด็นข้อกล่าวหาล็อกสเปกโครงการ TH-AI Passport โดยสะท้อนถึงปัญหาการทุจริตที่ส่งผลกระทบต่อคุณภาพชีวิตและสวัสดิการของประชาชน หมอวรงค์กล่าวด้วยน้ำเสียงเข้มข้นว่า ทุกครั้งที่เห็นพฤติการณ์ทุจริตของนักการเมือง ตนรู้สึกสงสารประชาชน เพราะในขณะที่นักการเมืองร่ำรวยขึ้นเรื่อยๆ ประชาชนจำนวนมากกลับต้องเผชิญกับความยากลำบาก แม้แต่สวัสดิการขั้นพื้นฐานก็ยังถูกตัดสิทธิ พร้อมหยิบยกกรณีประชาชนผู้มีรายได้น้อยถูกตัดสิทธิบัตรสวัสดิการแห่งรัฐ และผู้สูงอายุที่ไม่ได้รับเบี้ยยังชีพ ขึ้นมาสะท้อนให้เห็นถึงความเดือดร้อนของประชาชน ก่อนกล่าวหาว่า สาเหตุที่ประเทศไม่มีเงินเพียงพอสำหรับดูแลประชาชน ก็เพราะการทุจริตของนักการเมือง การอภิปรายครั้งนี้จึงไม่ได้จำกัดอยู่เพียงข้อกล่าวหาเกี่ยวกับความผิดปกติของโครงการจัดซื้อจัดจ้างภาครัฐ แต่ยังเชื่อมโยงไปถึงการสูญเสียโอกาสของประชาชนในการได้รับสวัสดิการ",
+      "summary": "นพ.วรงค์ เดชกิจวิกรม หัวหน้าพรรคไทยภักดี อภิปรายไม่ไว้วางใจรัฐบาลเมื่อวันที่ 7 ธันวาคม 2569 กล่าวหาว่าการทุจริตของนักการเมืองทำให้รัฐไม่มีเงินเพียงพอดูแลประชาชน และกล่าวถึงกรณีผู้มีรายได้น้อยถูกตัดสิทธิบัตรสวัสดิการแห่งรัฐและผู้สูงอายุไม่ได้รับเบี้ยยังชีพ โดยเชื่อมโยงกับข้อกล่าวหาล็อกสเปกโครงการ TH-AI Passport",
+      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxPU1MxR0tFa19jZWpMRjVXczA2VXVPNjVvazN2Y25HRmpPTngxdVBvaTVXMVhaQmJvODdDNmFEUkVTb3cxWGw4NXdaZU11ZzhHYlFONVA0b05ab3lUMVVkSG9TVUE5NmIxQzdvLURaalZqcFpCQkZWYV93Vi1NdFJFcXFUU3MxalM0c2lmM3pha0h3QWt5eGZ1cTRWeF9QSXhhTHc1bG5kQ05GZkdZNXBUVnN3Q1VORUZaZHRxR3ljMHFYbHFYSF93OFhSNXRqa1p5dWladWlCcDRLcDk2ZWhTV3ZrQmIwbFRodFUxcXFTNzJvbUtNQ3I1LU5rcjg4MVBmSXEtT1c1Wk1HOUE4d29aWG5qOVAwTkI1S000dHFkeUVQVDZ0SS0yN2dUeG5uQm9EeDhhNFlTRko0czlJd3dzTHlKbjA2b0kwd0xPV1d3YWdVbnJqUTEtN0tveElFRlJWSHZnaWNKOHFoQWtyanJidG83TUhwTWltTnlHWEdWOF9rQ3lCMVlPOTdVcjZZVlpoeDBjOHFTdmVsUmhGSjJwZXVCc2l1SzBISlYydy1hVW9ZSDhpeF9ubS1SaEx0N1ZSUHczSUtvZTdldm5XR3VSQWhEcXc3OGFUcVh5emV5cUpaN0VTeElGeG5nX1RQSHYyWXFIY1NMZGI4N1A5cDVoTU5fU1ZXbDlITmpYd2dIaEd2cURLN0dDTUdacFdQaTFIdFlpN2x0Rzkwem15c3hWSUFSMXFyLWlfRlpDLWd1ZzFjRk5McTBKaWpvRWpSSWJBTGRsZW5DWWNwTnJNZ29SUXJJaHVuWk9QczItbHRmaC03XzlhQzhPWWgtRTQxSWk3UFJoMncxd1I3SEVzWHJ5NVlFS3MzWnB0cmRYSC1RMUgxSHlsVm5YM09WLVgyTGVqcTdHeEhUREVYeXpCbVNMR0VaZzlqTE9ScHZOWkE5T3dXS3FaN09VN2lsc1ZaVHlCNWZteVFMYUNCVk1LMTZLWHNLcm9oeWJ3YXM4VkV0M243TGRnd3JyN2YtYk1XdmxsQjJXNnc4dkRlZnpHdC1Nb0xlMWdEbm9RWEdRa0tpcWdFd0MyN2VUUEs4UVZhYlRTMmFVdUx4d1hCNmtsTlBfNzRFek9iZC1WRVZvVTY4WEtuZnZXRlJ6U0N4QzFkVGpJcUQ4U3FSM1hxWHpmOEhHYTdoekVhTkpzRjhqSUFpTEVQeWdRWlByLXBGUXNSMkwybmJBZ185QUJISGMwekhDU3VDMzRSeWpwWVR6SHpGR0htM3hmLU83TFlmQjZYWVBuUW1IcWdRc0NfSTVuS09FU05JYzlUMVV4aFh2VU5YX1JkQW5pd3RudzZRa0J5dnc?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-08T08:15:05Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นข้อกล่าวหาทางการเมือง เกี่ยวข้องกับสวัสดิการ"
+    },
+    {
+      "id": "f6fa60c1",
+      "title": "พม. รุดเยี่ยมบ้าน \"แฝด 3 ขวบ\" ไลฟ์สดขายของ TikTok ผู้ปกครองรับปากปรับเวลาไม่กระทบเวลานอน-ยึดประโยชน์เด็กสูงสุด",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) ลงพื้นที่เยี่ยมครอบครัวเด็กฝาแฝดอายุ 3 ขวบที่ผู้ปกครองนำมาไลฟ์สดขายของทาง TikTok ผู้ปกครองรับปากปรับเวลาไลฟ์ไม่ให้กระทบเวลานอนของเด็ก โดยยึดประโยชน์ของเด็กเป็นสำคัญ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4xbndYRE0zbFA3YU5odi03MDJTU3Nsc2FoVDVzOVBxTE41bDZNcURBTzRnOS1ERWZFclVNZ2wxR3hiT1VVTVZaWVBFdklYSjA?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-08T07:39:26Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "การคุ้มครองเด็ก ไม่ใช่มาตรการสวัสดิการโดยตรง"
+    },
+    {
+      "id": "b9730a63",
+      "title": "ตั้งสติ...อย่าตั้งแง่! จุลพันธ์ จวก ทีมประกันสังคมก้าวหน้า ชี้อย่าเอาการเมืองนำ ทำเสียเวลาผู้ประกันตน",
+      "summary": "นายจุลพันธ์ วิพากษ์ทีมประกันสังคมก้าวหน้า และเรียกร้องให้ไม่นำการเมืองมาก่อนการบริหารงานประกันสังคม เพราะจะทำให้เสียเวลาในการดำเนินงานเพื่อผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE51OTBVMS1CeC13LWNGQzhIRUM2YWtJSTBCQ1BiT2xhMk9jWG11TmlndzhpSHVlV2NHeDlVM1ktbnl3UzJFYi1oWWtCWG9rWm5jQVNpN2xNaw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-08T05:52:04Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นความเห็นและความขัดแย้งทางการเมือง ไม่ใช่มาตรการ"
+    },
+    {
+      "id": "d4fdde8b",
+      "title": "CAAT ผนึก 5 สายการบิน มอบของขวัญปีใหม่ 2570 ลดภาระค่าครองชีพประชาชน ตามนโยบายกระทรวงคมนาคม",
+      "summary": "กรมการขนส่งทางอากาศ (CAAT) ร่วมกับสายการบิน 5 แห่งมอบของขวัญปีใหม่ 2570 เพื่อลดภาระค่าครองชีพของประชาชนตามนโยบายกระทรวงคมนาคม รายละเอียดโปรโมชันและจำนวนที่นั่งไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0wdTJKdGVfX3JrMVdQY3BOb2p2ZVhrX1RqV3JuWTVzUTgtSzNkR0h5N3VocldBZ3VtR2h6dGw4T2NEV1hLYWRNb3ZnYkRNb0FYOHQw?oc=5",
+      "source": "สวพ.FM91",
+      "published_at": "2026-12-08T05:45:52Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "มีผลต่อค่าครองชีพ แต่ขอบเขตและจำนวนผู้ได้รับประโยชน์ไม่ชัด"
+    },
+    {
+      "id": "e56363fc",
+      "title": "‘สุชาติ’ เสนอปฏิรูปประกันสังคมทั้งองค์กร ใช้โมเดล ธปท. เพิ่มอิสระควบคู่การตรวจสอบ",
+      "summary": "นายสุชาติเสนอให้ปฏิรูปสำนักงานประกันสังคมทั้งองค์กร โดยนำรูปแบบการบริหารของธนาคารแห่งประเทศไทยมาใช้ เพื่อเพิ่มความเป็นอิสระควบคู่กับการตรวจสอบ ข่าวเป็นข้อเสนอเชิงนโยบาย ยังไม่มีการตัดสินใจหรือกำหนดเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0tNUMyLWh1VXV6X1NSYS1jcVM3SktXalJPVF9mS2F6ZGJ4dTJ0U2VQXzdpbThwMjBsYldiMGl0XzFGN3VUZFozdnFkQlV3SnlCclJwV1VDQkZJUQ?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-07T11:45:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อเสนอปฏิรูปประกันสังคม ยังไม่เป็นมาตรการที่มีผลจริง"
+    },
+    {
+      "id": "97ada383",
+      "title": "พม. ลงพื้นที่คุยครอบครัว “โซล-โมเน่” ฝาแฝด 3 ขวบไลฟ์ขายของ",
+      "summary": "พม. ลงพื้นที่พูดคุยกับครอบครัวของฝาแฝดอายุ 3 ขวบที่ถูกนำมาไลฟ์ขายของ เพื่อติดตามสถานการณ์และดูแลสวัสดิภาพของเด็ก รายละเอียดผลการพูดคุยไม่ปรากฏในเนื้อหาข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLR2xpRkJmcVBGMlBOMVhEMDhfT3VKRGRyeE5pSDJmLXlBakhQbldaTWRXcmJBa2huUXM5UDFpYXdUTWJDMEZTT0hndFV6RVdJV1ZVV0lB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-08T09:56:23Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "การติดตามคุ้มครองเด็ก ไม่ใช่มาตรการสวัสดิการโดยตรง"
+    },
+    {
+      "id": "65845553",
+      "title": "ประชุมบอร์ด สปส. นัดแรกวุ่น ทีมประกันสังคมก้าวหน้าไม่ขอเข้าร่วมฟัง 'จุลพันธ์' มอบนโยบาย",
+      "summary": "การประชุมบอร์ดประกันสังคมนัดแรกมีความขัดแย้ง เมื่อทีมประกันสังคมก้าวหน้าไม่เข้าร่วมฟังการมอบนโยบายของนายจุลพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9JeTBaazVYcVlDVEdEV0JzdjFBa1B4eUowTWVNZ3NDNEdLclRCYk4tMjdqaS1hT1NCQW1UTHFvYzJLYzlKcWxNVmVhOUNOWjhzQmZ6ZkJmSQ?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-12-08T08:46:51Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ความขัดแย้งในการประชุมบอร์ด ไม่มีมาตรการ"
+    },
+    {
+      "id": "08eb1c40",
+      "title": "“จุลพันธ์” ฟาดทีมประกันสังคมก้าวหน้า “เด็กมาก” จี้ศึกษากฎหมายก่อนขวาง รมต. นั่งบอร์ด ลั่นอย่าเผาบ้านตัวเอง",
+      "summary": "นายจุลพันธ์ วิจารณ์ทีมประกันสังคมก้าวหน้าที่ขัดขวางรัฐมนตรีเข้าร่วมเป็นกรรมการบอร์ด และให้ศึกษากฎหมายก่อนดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfNXB1TGNHMlJoZTlpNXhhU0pzU0lTdzExTUNaQnVHNnA2QzMyNTROWVZIM1Y0Ykd3dy02VEl5NGpTWWpObVJ0V0V4b0tSclBiWGZaYUlB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-08T08:16:24Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ความขัดแย้งทางการเมือง ไม่ใช่มาตรการ"
+    },
+    {
+      "id": "9ddd56c4",
+      "title": "เปิดผลสรุป พม. ลงพื้นตรวจครอบครัวเม พรีมายา ปมไลฟ์สดหวั่นกระทบวัยเยาว์ | News In Thailand",
+      "summary": "พม. ลงพื้นที่ตรวจสอบครอบครัวของเม พรีมายา กรณีนำเด็กเล็กไลฟ์สดขายของ และเปิดเผยผลสรุปเบื้องต้นเกี่ยวกับความกังวลว่าจะกระทบต่อวัยเยาว์ รายละเอียดมาตรการเพิ่มเติมไม่ปรากฏในเนื้อหาข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SkZBSnBpelp6a0YyYUZyNzlIenNrSzRlaUpRTWJWRjc1MlFBSnMxcXVZeDdUUi1MOVJ4WUJ1QXI2STNJVHlnSXZ1TDlkZzVUUW9UWkF3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-08T07:48:36Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "การติดตามคุ้มครองเด็ก เป็นข่าวต่อเนื่องเรื่องสิทธิเด็ก"
+    },
+    {
+      "id": "c8005fb6",
+      "title": "'จุลพันธ์' สอนมวยบอร์ดประกันสังคมก้าวหน้า เลิกเล่นการเมืองแบบเด็กๆ ชนะเลือกตั้งไม่ได้แปลว่าเป็นเจ้าของ!",
+      "summary": "นายจุลพันธ์ กล่าวตอบโต้ทีมประกันสังคมก้าวหน้า ระบุว่าการชนะการเลือกตั้งไม่ได้หมายความว่าเป็นเจ้าของบอร์ดประกันสังคม และเรียกร้องให้เลิกการเมืองแบบไม่เป็นผู้ใหญ่",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzV3JGYVprNV9Ma3Y1WkhMeUNlQzJBOWFNcXJoQkV5OVNxNFZzUXFmeUxqYXhlckxaUlR1RVpGQlJ2UTY0V2xkeVhxdWg3WTEyV3V3czRZdHQ?oc=5",
+      "source": "ไทยโพสต์",
+      "published_at": "2026-12-08T06:08:41Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ความเห็นทางการเมือง ไม่มีมาตรการโดยตรง"
+    },
+    {
+      "id": "6384fc3d",
+      "title": "สปสช. แนะ อปท. ใช้งบ กปท. หนุน “ครูนางฟ้า” ดูแลสุขภาพใจเยาวชนในพื้นที่",
+      "summary": "สปสช. แนะนำให้องค์กรปกครองส่วนท้องถิ่นใช้งบประมาณกองทุนหลักประกันสุขภาพระดับท้องถิ่น สนับสนุนโครงการ “ครูนางฟ้า” เพื่อดูแลสุขภาพจิตของเยาวชนในพื้นที่ ข่าวนี้เป็นข้อเสนอแนะเชิงนโยบายโดยยังไม่มีตัวเลขงบประมาณที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByVzlHZzYtNzE2Q0dfVG9mN1N1bm5wU1laXzVJMTVYeE9PYzBFbTFYV2dEXzd4OHJHazhPOTllZElXY1h3MHdrOFV4a3Vyek9fM2NQamxLRQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-08T03:15:33Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ข้อเสนอแนะ มีความเกี่ยวข้องกับเด็กและเยาวชน"
+    },
+    {
+      "id": "7998570d",
+      "title": "พม. เยี่ยมครอบครัว ‘เม พรีมายา’ แล้ว! แนะจัดสรรเวลาไลฟ์ | The Bangkok Insight",
+      "summary": "พม. เข้าเยี่ยมครอบครัวของเม พรีมายา และแนะนำให้จัดสรรเวลาการไลฟ์สดของผู้ปกครองที่มีบุตรเล็ก เพื่อไม่ให้กระทบต่อการพักผ่อนของเด็ก",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85Z1dFeXZfeVJkb2VBSm1BOW1qSFN1M3JUbHFEY2dhZFVROXZ2TFA5RUFacS1HemRGbWtMN01NVEtpMkptcE1sNURNYXpESEhyVWJoSGF3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-08T08:46:23Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 48,
+      "why": "ข่าวต่อเนื่องด้านการคุ้มครองเด็ก ไม่ใช่มาตรการสวัสดิการ"
+    },
+    {
+      "id": "d7711b20",
+      "title": "พม. เยี่ยมครอบครัว \"เม พรีมายา\" แนะจัดสรรเวลานำลูกเล็กไลฟ์ขายของ ไม่ให้กระทบเวลาพักผ่อน",
+      "summary": "พม. เยี่ยมครอบครัวของเม พรีมายา และแนะนำให้จัดสรรเวลาในการนำเด็กเล็กไลฟ์ขายของ โดยไม่ให้กระทบเวลาพักผ่อนของเด็ก",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0ZUE2MnNTRjllalFYUDFhZ3lIMGV6WTAzYU5iZm5xSGk5R0dDUURXQy1KX1IwWE5abEZNY3RiNHdkM3pkcWdmN1NDeEdDM0o4ZWZBSkpjMDFCZw?oc=5",
+      "source": "CH3Plus.com",
+      "published_at": "2026-12-08T07:55:10Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 48,
+      "why": "ข่าวต่อเนื่องด้านการคุ้มครองเด็ก มีคำแนะนำ ไม่มีมาตรการสวัสดิการ"
+    },
+    {
+      "id": "2d5642c9",
+      "title": "'ประกันสังคมก้าวหน้า' โชว์จุดยืน ไม่เข้าฟังนโยบาย รมว.แรงงาน",
+      "summary": "กลุ่มประกันสังคมก้าวหน้าแสดงจุดยืนไม่เข้าฟังนโยบายของรัฐมนตรีว่าการกระทรวงแรงงาน รายละเอียดเหตุผลและนโยบายที่เกี่ยวข้องไม่ปรากฏในข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE01T3VaMEV5WE9qNktiUWxmeExEOXZvRWh1blBBNVg2VXpWODR2ZHB5RHZ0Nkl4dzdydnFNeXllZS1RRU5McWpvSVFjZlVfaVlianRVUXFvQy03UXM?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T05:16:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับประกันสังคมและแรงงาน แต่เป็นเรื่องท่าทีทางการเมืองและมีข้อมูลจำกัด"
+    },
+    {
+      "id": "eff0d097",
+      "title": "สปสช.รับโล่ภาคีป้องกันการตั้งครรภ์วัยรุ่น อัตราท้องลด50%ในรอบทศวรรษ-จี้ลดตีตรา",
+      "summary": "สปสช. รับโล่จากภาคีเครือข่ายป้องกันการตั้งครรภ์ในวัยรุ่น ซึ่งรายงานว่าอัตราการตั้งครรภ์ในวัยรุ่นลดลงกว่าร้อยละ 50 ในรอบทศวรรษ พร้อมเรียกร้องให้ลดการตีตราวัยรุ่นที่ตั้งครรภ์ ข่าวนี้เป็นการยกย่องผลงานเป็นหลัก",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ydVpiWHdhNmViR3NRUlJUWGdTRmZQeGZiQ2xwV1ppOTBrRGRsUlliVWJTUlhGTWtjaEtnZE9qOXlLRE5MRjU4QWNpcU42U1M3RUt4N09BWldwQjE3cThLeXZNRmRFc0stRGc?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-07T10:16:36Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ความก้าวหน้าสาธารณสุข แต่ไม่มีมาตรการใหม่"
+    }
+  ]
+}
