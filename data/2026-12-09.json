@@ -1,0 +1,707 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T12:22:32Z",
+  "window": {
+    "from": "2026-12-08T10:21:33Z",
+    "to": "2026-12-09T12:21:33Z"
+  },
+  "stats": {
+    "fetched": 235,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 22299,
+    "ai_output_tokens": 14751,
+    "cost_thb": 0.35,
+    "runs": 1,
+    "kept": 45,
+    "eastern": 0,
+    "national": 45,
+    "new": 41,
+    "followups": 4,
+    "sources": 30
+  },
+  "items": [
+    {
+      "id": "4ab3f7cf",
+      "title": "เงินอุดหนุนบุตร เดือนธันวาคม 2569 พม. โอนเงิน 600 บาท เข้าบัญชีผู้มีสิทธิแล้ว",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) โอนเงินอุดหนุนบุตรประจำเดือนธันวาคม 2569 จำนวน 600 บาท เข้าบัญชีของผู้มีสิทธิแล้ว ตามรายงานของสื่อ Thairath",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWbFBTeEhmSm0zVFF1bWhYRE1PdDRxbm9iNHhEZlltTzVld3EzOEFicGNFSnBQNU9ITXVaRE52ZGpwU3ZKTGlLNWRESlhDWmZXNDFKSEpyOGRQUTg?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินสวัสดิการเด็กโอนถึงผู้รับแล้ว"
+    },
+    {
+      "id": "856a3e8e",
+      "title": "ตรวจสอบเงินผู้สูงอายุ 1,000 บาท เดือนธันวาคม 2569 เข้าบัญชีแล้ว 9 ธ.ค. 69",
+      "summary": "กรมบัญชีกลางหรือหน่วยงานที่เกี่ยวข้องจ่ายเงินเบี้ยยังชีพผู้สูงอายุ เดือนละ 1,000 บาท สำหรับเดือนธันวาคม 2569 โดยเงินเข้าบัญชีผู้รับแล้วเมื่อวันที่ 9 ธันวาคม 2569 ประชาชนสามารถตรวจสอบสิทธิ์และยอดเงินได้ตามช่องทางที่กำหนด",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBZNjhxNkwzM2w3N0h0bk91eDB3M3liS1o0alN3anFweHB2WVIyWl9pU3AyR1V6OGN3OVlabTZ2aW55clVBbF94eENyOFA?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-09T00:00:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินช่วยเหลือผู้สูงอายุถึงมือประชาชนจริง"
+    },
+    {
+      "id": "15fa8f45",
+      "title": "เบี้ยยังชีพคนพิการ ธ.ค. 69 โอนแล้ววันนี้ 9 ธ.ค. รับ 800–1,000 บาท",
+      "summary": "เบี้ยยังชีพคนพิการประจำเดือนธันวาคม 2569 โอนเข้าบัญชีแล้วในวันที่ 9 ธันวาคม 2569 โดยผู้รับจะได้รับเงินระหว่าง 800 ถึง 1,000 บาท ตามรายงานของ ททบ. 5",
+      "url": "https://news.google.com/rss/articles/CBMi1wRBVV95cUxQaFhJaHlyX2x3UnB2eDFRUVo2Z2FhaW53WVVkNVVQX0dJd1hiRGVXV2NMNndzSXJlQmVuMWhMaWJ1djFXRk9rVlEtUzNQblZ6bjdObEYxT3JGSUdUV1E2SnBOaElWMkM0Rl9SbzdCX3hxeGh3UUVuTjdNNzlNLVhIOTFoNExPZkxSSjE3clJvRS1WZm1OTzRtNkdKbi10WU1rc1l5Yl9BeHFsOXZxU1ZaRkVoM0ZHZHpidDY5cldIRHI1Y1g4eVFFWmJ2SE1vTXZKYlZxY0VsVDhFRVBJMnZXZzY1cF9KcllrLWYyUE9UTmxWNFJ0Wkh0dVlJN1I5NVVaaXJJWVMwR3hKQ0k5WHpKeGZMNlQ5RlM3ZERfTkpDOUIxeVFqZzlxeUQyTGtsdUROTkc2Rm1nczM1bnlkRTNIYmtSczZCUXZ5WDY3bE8td3piWDJoMWFib28tWmVpYmszVmlJQlJoS1oyNkxDc1J6VFZBNmVpNHJJM2Y0NVJuQXpwYWtqbG1pQTRPRzR5WmlUQUhLR0JkRTRUXzBhLV9DTENGaWR0TVJvb3djeExLYloyTnBzRzVySmVQVXU4S2FsZUF1QUJEYjE5WWZfaVdsWFhWWGNiTVJ6VnhiUmROVS1GVHFyLWNmeEZ3Nnd5a1FyRU1Pa0lZOExDYnJfajgzWmZBam9FVTBLemIzSDdRNUo3YXdwZi15eGVlNS0tbEF2ZzUyYlpFZmQtdDRPdmVFcnZ0and5TDVucmlaby13eWhVZENsT3ZnYlJ2QjdXWFVoUTJUTmZ0QQ?oc=5",
+      "source": "ททบ. 5",
+      "published_at": "2026-12-09T03:11:00Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เงินสวัสดิการผู้พิการโอนจริงพร้อมระบุจำนวน"
+    },
+    {
+      "id": "d379dc31",
+      "title": "เบี้ยยังชีพผู้พิการ เงินคนพิการ เดือนธันวาคม 2569 เข้าบัญชี 9 ธ.ค. 69",
+      "summary": "เบี้ยยังชีพผู้พิการประจำเดือนธันวาคม 2569 กำหนดเข้าบัญชีผู้มีสิทธิในวันที่ 9 ธันวาคม 2569 ตามรายงานของสื่อ Sanook",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ibU1lNkRMOG1TWGs4T2lxTXl1NENiQS1rOWNLQWctSTJwX3d2M20xMmtnamxvdk5WRk9Va0NiYTNjMzhXOTA0eW9DOXQ?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-09T01:00:00Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เงินสวัสดิการผู้พิการโอนจริงตามกำหนด"
+    },
+    {
+      "id": "e55e4b8d",
+      "title": "\"เงินเยียวยาน้ำท่วม 2569\" อัปเดตวันนี้ ปภ.-ออมสิน โอนเพิ่มอีก 12,340 ครัวเรือน",
+      "summary": "ปภ. และธนาคารออมสิน โอนเงินเยียวยาอุทกภัย ปี 2569 เพิ่มเติมอีก 12,340 ครัวเรือน ตามข่าวที่อัปเดตในวันนี้ ข้อความไม่ระบุจำนวนเงินต่อครัวเรือนและรายละเอียดเกณฑ์การได้รับสิทธิ์",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjQVJER0xrUkZmWjQ0czZabXdoUGdyeXJGdVVDOEl6X01rOEQzQ3hYR3FvbTRYSjVmMFE1bld5ckFNOUNIRk1QQldTNm5ZVUNmUEwwWDh5Smk?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-08T12:23:50Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เงินเยียวยาถึงมือประชาชนจริงในวงกว้าง"
+    },
+    {
+      "id": "fd661aa8",
+      "title": "เยียวยาน้ำท่วมคืบหน้า 88.67% วันนี้โอนเพิ่ม 4,062 ครัวเรือน 28 ล้านบาท",
+      "summary": "การเยียวยาอุทกภัยมีความคืบหน้าร้อยละ 88.67 โดยในวันนี้มีการโอนเงินเพิ่มเติมให้ 4,062 ครัวเรือน รวมเป็นเงินประมาณ 28 ล้านบาท",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OTURSSU9ackx5ZlZ1SHBuZllGOFc0UGYwVWFlZk9HVHlocGpMMnlwemFwVVlnRWdXbF9Rc2wzbnNXNlpGRDEzMTFXb0J0NndNZHNkVTk5RW4?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-09T08:33:31Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาถึงมือครัวเรือนผู้ประสบภัยจริง"
+    },
+    {
+      "id": "f70fbdee",
+      "title": "ปภ. เผยเยียวยาน้ำท่วมคืบหน้า 88.67% ส่งข้อมูลโอนเพิ่ม 4,062 ครัวเรือน กว่า 28 ล้านบาท",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัย (ปภ.) เผยความคืบหน้าการเยียวยาอุทกภัย อยู่ที่ร้อยละ 88.67 โดยส่งข้อมูลโอนเงินเพิ่มเติมให้ 4,062 ครัวเรือน เป็นจำนวนเงินกว่า 28 ล้านบาท",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Cc2Rxa1lqR3lvYnRJTm9raXhRaTdTWW9Vc3ZVX1VrZk5SRDFPSzBlM2VRN0h4SkdXNG5mWUhwVm9IZlVOVXJidi1qUFFXN1lnc2UzMkhaV0o?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-09T08:25:58Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาถึงมือครัวเรือนผู้ประสบภัยจริง"
+    },
+    {
+      "id": "dc48be0f",
+      "title": "ผู้ผ่านเกณฑ์บัตรสวัสดิการแห่งรัฐ อย่าลืมยืนยันตัวตน e-KYC ก่อนหมดเขต 12 ม.ค. 70",
+      "summary": "ผู้ที่ผ่านเกณฑ์บัตรสวัสดิการแห่งรัฐ ควรยืนยันตัวตนด้วยระบบ e-KYC ก่อนถึงวันหมดเขตในวันที่ 12 ม.ค. 70 เพื่อไม่ให้พลาดสิทธิ",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxORE1WVGhkSVU2VWhBYlFQSUk5Z0JjaFJBcWt4bVQwOUFBOFVsTmVsTnpwSW50cnNEbW85dkczZ1k0THpPMHZ2dzZYU3dCanB0TGRpZ3lWM3ZnUXlGZl8zZUZaZWVVTjNwdUlfdk9JaGI3cXpYUzBFbnBOeG5JT205TS1xaHVMZDVPcUxHYVN6VTZyd2QzWTRlSy1FR01wRzV4SVphMGhDM1ZGbzFXalZkallDSF9zb05ycFRGY25BVTRGdkwwblFhcnRKdWVyM0IwTXBKcS1GM0tvZ01FdXZLMTA1Rm9pQXJMbk9XS0x4by1IdnFhWGZXWnprWDVjVHVUa01kdEpHdDhuM3ZNQmR6ODRuRC02NGhudmV3NWdBYTFxbVlHVVRWNGdreUxnX0lvVU5SdmkxYkd3eWg1SlVsbUl0VE55WGxrdlhXb25SN3BqWXI3cEI3RG5PVHdlc3lyU01TNldIcw?oc=5",
+      "source": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-12-09T06:30:05Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "มีกำหนดเวลาและการดำเนินการที่ประชาชนต้องทำ"
+    },
+    {
+      "id": "e663cb68",
+      "title": "เงินเยียวยาน้ำท่วม 2569 วันนี้ 9 ธ.ค. 69 โอนเพิ่ม 4,062 ครัวเรือน เช็กเลย 7 จังหวัด",
+      "summary": "มีรายงานการโอนเงินเยียวยาอุทกภัยในวันที่ 9 ธันวาคม 2569 จำนวน 4,062 ครัวเรือน ใน 7 จังหวัด บทความให้ประชาชนตรวจสอบรายชื่อผู้มีสิทธิ ทั้งนี้ บทความไม่ได้ระบุยอดเงินรวมหรือรายชื่อจังหวัดทั้งหมดอย่างชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wTmFJME5PZVE1THduLUhlUGR4SGE1Mk1xZUtTV094OHhydXFtNU52OXZ6R21RS2Jvd2dvUWdscDRDV1ZiREZNYmtpeEk?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-09T09:06:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 86,
+      "why": "เงินเยียวยาถึงมือครัวเรือนผู้ประสบภัยจริง"
+    },
+    {
+      "id": "caf8e567",
+      "title": "บัตรสวัสดิการแห่งรัฐ 2569 ยืนยันตัวตนไม่ผ่าน แก้ไขได้ เช็ก 2 ช่องทางก่อนหมดเขต",
+      "summary": "ผู้ที่ยืนยันตัวตนบัตรสวัสดิการแห่งรัฐ 2569 ไม่ผ่าน สามารถแก้ไขได้ โดยมีสองช่องทางให้ตรวจสอบและดำเนินการก่อนถึงวันหมดเขต รายละเอียดช่องทางและวันหมดเขตไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzTERkYk9wakh1dGRPQlZ3bk95ajRHaUs5UWtuVWJxeEJNRm5kcy1TUGJqbmt4Z2FiZXFKZDlNRVBja3dnNWFhSUxXZ2Y?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-09T09:19:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดเวลาและแนวทางแก้ไขสำหรับผู้ได้รับผลกระทบ"
+    },
+    {
+      "id": "163edd7f",
+      "title": "เช็คเงินอุดหนุนบุตร เดือนธันวาคม 2569 เงินเข้าบัญชีพ่อแม่วันนี้",
+      "summary": "มีรายงานเกี่ยวกับการตรวจสอบการโอนเงินอุดหนุนบุตรประจำเดือนธันวาคม 2569 ซึ่งระบุว่าเงินจะเข้าบัญชีของบิดามารดาในวันนี้ บทความไม่ได้ระบุจำนวนเงินหรือรายละเอียดเงื่อนไขเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE85QXNVOG9LRjczdDRneFMwOXNXcWlnaFpjTUZ3VzJiWmx4M1B4ZUo5cENlaHlGOWRLYUlFZEo4SlJqbzlsakd3SnVfVXE?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-09T02:35:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินช่วยเหลือเด็กถึงมือประชาชนโดยตรง"
+    },
+    {
+      "id": "50661b76",
+      "title": "คลังพลิกฐานข้อมูล ‘บัตรสวัสดิการแห่งรัฐ’ เร่งพาคนพ้นความยากจน-ไล่จับสวมสิทธิ",
+      "summary": "กระทรวงการคลังเร่งพัฒนาฐานข้อมูลบัตรสวัสดิการแห่งรัฐ เพื่อช่วยให้ประชาชนพ้นจากความยากจน และป้องกันการสวมสิทธิ รายละเอียดมาตรการเพิ่มเติมไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zOG1KY3hmdzJtNWtVeC1Ydld2eFFRbHBKZnBVNlFDOEVJRXhGMmdVQWNyVEZrZ1BKSGk1UG9YQS1KT2xnOXU4eS1QTFZmWkQ2QURDVTVwQnlLNWR5Y1dITUNqNW5tUQ?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-08T13:30:54Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "นโยบายสวัสดิการแห่งรัฐระดับชาติ",
+      "first_seen": "2026-11-30"
+    },
+    {
+      "id": "5ab8cbd5",
+      "title": "เช็กสิทธิ์เยียวยาน้ำท่วม 5,000 บ. ผู้เลี้ยงสัตว์น้ำ 8 จว.ตะวันออก",
+      "summary": "มีการเผยแพร่ข่าวให้ตรวจสอบสิทธิ์การเยียวยาอุทกภัย จำนวน 5,000 บาท สำหรับผู้เลี้ยงสัตว์น้ำในพื้นที่ 8 จังหวัดภาคตะวันออก โดยข่าวระบุให้ประชาชนเช็กสิทธิ์ผ่านแหล่งข้อมูลที่เกี่ยวข้อง รายละเอียดขั้นตอนการยื่นและวันสุดท้ายไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oTUttMHB3eHp2TEZ6cmJ6V0N4Qm5BdUdtdW9KNWtYVlJQQkd1OFpJdDh1dnhWek5VOS1INXRpTEp2aV93MXhkOGNDWDBFbmZFeUhfanEtdFR6Yzg1azlTMVotUll0QQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T12:23:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "เยียวยาเป็นเงินสดแก่ผู้ได้รับผลกระทบโดยตรง"
+    },
+    {
+      "id": "a65f9c1f",
+      "title": "พม. เดินหน้ายกระดับสวัสดิการชุมชน 26 จังหวัด ชู “กองทุนสวัสดิการชุมชน” เปลี่ยนการสงเคราะห์เป็นการสร้างโอกาส เสริมพลังชุมชนแก้ปัญหาด้วยตนเอง",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) ดำเนินการยกระดับสวัสดิการชุมชนใน 26 จังหวัด โดยใช้กองทุนสวัสดิการชุมชนเป็นกลไกเสริมพลังให้ชุมชนแก้ปัญหาด้วยตนเอง ตามรายงานของ banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5xaEdvQzNld1dHTVhoSHdrQnl0MTdUbVhjQXhSSGxCaEpDcU5YcHBuNjhzS3NRMGhrc2d1YUExYkNwQU4xbHZORGNsdEd6RUtmQTNfNkF4U19SUQ?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-09T08:17:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "โครงการสวัสดิการชุมชนระดับจังหวัดที่เป็นรูปธรรม"
+    },
+    {
+      "id": "91a54e90",
+      "title": "เงินอุดหนุนบุตร เบี้ยยังชีพผู้สูงอายุ เงินเยียวยากลุ่มเปราะบาง โอนวันนี้ 9 ธ.ค.",
+      "summary": "รายงานข่าวระบุว่า เงินอุดหนุนบุตร เบี้ยยังชีพผู้สูงอายุ และเงินเยียวยากลุ่มเปราะบาง จะโอนในวันที่ 9 ธ.ค. รายละเอียดจำนวนเงินและจำนวนผู้ได้รับไม่ปรากฏในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zem5HRlppb1NOdV9iTlEyNjlHd0ZocEhFaXBQYUpvOVRycnVabmRocVJTQTBtLU1RTjZQRG4zVDV1RDVWRWp5cm9rOFhickVzajRKWnZ6elpSelpL?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-08T19:00:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "เงินช่วยเหลือโอนถึงประชาชนโดยตรงในวันที่ระบุ"
+    },
+    {
+      "id": "4326f775",
+      "title": "คปภ. ดันประกันหลักสิบรับปีใหม่ คุ้มครองอุบัติเหตุ-ไฟไหม้-โจรกรรม",
+      "summary": "คปภ. ขานรับมติ ครม. เห็นชอบหลักการร่างพระราชกฤษฎีกายกเว้นอากรแสตมป์ประกันภัยรายย่อย 3 ประเภท เพื่อเพิ่มโอกาสให้ผู้มีรายได้น้อยเข้าถึงความคุ้มครอง พร้อมส่งเสริมประกันภัยรับเทศกาลปีใหม่ 2570 เบี้ยประกันประมาณ 10-20 บาท คุ้มครอง 30 วัน ครอบคลุมอุบัติเหตุ ไฟไหม้ และโจรกรรม",
+      "url": "https://www.prachachat.net/finance/news-2109067",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-09T09:22:43Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการลดภาระค่าใช้จ่ายและเพิ่มการเข้าถึงประกันของผู้มีรายได้น้อย"
+    },
+    {
+      "id": "4a5a59cb",
+      "title": "ผู้ประกันตน ม.33 และ ม.39 เปลี่ยนสถานพยาบาลปี 2570 ยื่นผ่าน 4 ช่องทางออนไลน์ 16 ธ.ค. นี้",
+      "summary": "สำนักงานประกันสังคมเชิญชวนผู้ประกันตนมาตรา 33 และมาตรา 39 ที่ประสงค์เปลี่ยนสถานพยาบาลตามสิทธิประกันสังคมประจำปี 2570 ซึ่งเปลี่ยนได้ปีละ 1 ครั้ง โดยเปิดให้ยื่นคำขอตั้งแต่วันที่ 16 ธันวาคม 2569 ถึงวันที่ 31 มีนาคม 2570 ผ่านช่องทางออนไลน์ 4 ช่องทาง",
+      "url": "https://www.khaosod.co.th/update-news/news_10498562",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-09T09:11:37Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "กำหนดเวลายื่นคำขอและผลต่อสิทธิการรักษาโดยตรง"
+    },
+    {
+      "id": "e1d44c46",
+      "title": "บอร์ดค่าจ้างถก 4 ชั่วโมงไร้ข้อยุติขึ้นค่าแรงขั้นต่ำ โยนไตรภาคีชุดใหม่เคาะ เผย 45 จังหวัดเสนอปรับขึ้น อีก 32 จังหวัดคงเดิม",
+      "summary": "คณะกรรมการค่าจ้างประชุมเรื่องการปรับขึ้นค่าจ้างขั้นต่ำเป็นเวลา 4 ชั่วโมงแต่ยังไม่ได้ข้อยุติ และได้ส่งเรื่องให้คณะกรรมการไตรภาคีชุดใหม่พิจารณา มีรายงานว่า 45 จังหวัดเสนอให้ปรับขึ้น ส่วนอีก 32 จังหวัดเสนอให้คงอัตราเดิม",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBsUk9wNWFjdERWYi1qQVctdkJSSWIzVnU4dFM5NWhqbkJVcVVlSVBabU5zd0t5RDgxZmU2aUN4NEdHaGhCUXVFMFV6V3Brd3hIU29XY2h5Zk9WTUQza0ZPVkxLc1dYbTR4LU0w?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-09T03:49:33Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวข้องกับรายได้แรงงานระดับกว้าง",
+      "first_seen": "2026-12-05"
+    },
+    {
+      "id": "cea36401",
+      "title": "9 ธ.ค. 69 เงินกลุ่มเปราะบางประจำเดือนเข้าแล้ว! เช็กได้ง่ายๆ บนแอปฯ ทางรัฐ . สำหรับใครที่ได้รับสิทธิจากภาครัฐ และต้องการตรวจสอบ แอปทางรัฐรวมไว้ให้แล้ว ไม่ต้องกังวลว่าจะพลาดวันรับสิทธิ เช็กวันโอนเงินช่วยเหลือได้ตลอดทั้งปี . 👶 ตรวจสอบสิทธิสวัสดิการเงินอุดหนุนเด็ก 🧑‍🦽 ตรวจสอบเบี้ยความพิการ 👵 ตรวจสอบสิทธิสวัสดิการเบี้ยผู้สูงอายุ . ตรวจสอบสถานะการรับเงินของคุณได้ ทุกที่ทุกเวลา ตลอด 24 ชั่วโมง . ใช้งานได้ทั้งแอปบนมือถือ และ เว็บไซต์ www.thangrath.go.th . ทางรัฐ ทางลัดถึงรัฐ ครบ จบ ในแอปเดียว . #ทางรัฐ #เงินอุดหนุนเด็กเกิด #เบี้ยความพิการ #เบี้ยยังชีพผู้สูงอายุ #เบี้ยคนชรา #DGA #สำนักงานพัฒนารัฐบาลดิจิทัล #รัฐบาลดิจิทัล",
+      "summary": "แอปพลิเคชัน \"ทางรัฐ\" และเว็บไซต์ www.thangrath.go.th ให้ประชาชนตรวจสอบสถานะการรับเงินช่วยเหลือกลุ่มเปราะบาง ได้แก่ เงินอุดหนุนเด็ก เบี้ยความพิการ และเบี้ยยังชีพผู้สูงอายุ ได้ตลอด 24 ชั่วโมง พร้อมตรวจสอบวันโอนเงินช่วยเหลือได้ตลอดทั้งปี เนื้อหาระบุว่าเงินกลุ่มเปราะบางประจำเดือนเข้าแล้วในวันที่ 9 ธ.ค. 69",
+      "url": "https://news.google.com/rss/articles/CBMiwwdBVV95cUxOaXdmU3dRUWF6elQyNno2SS0tc1hlekhuM3VrZFUwYUJ3R1FMR2NUMmpaMTBtUGlyMC02Y0JBQVFNaDM2RTdUQ09MNWVpNVZTTVJMNVlsNGhpbzJpUmpxakFIeGRCN2ZZWHdpNzFaRlhDLXYwaVJHUjZxX0tKUTdUcGVuMklRc1pWcXMtY3YzT0pwUmdMWUk4VnpxRE5yc3VIVGtPRDFwS0tBbWRkb1lTWEFVZlRmR3puWm92TF8yYTFMZDhMLXdrQ3l2bWxnZXUycEZKdVBCdG9ZVF9IODctNFd2TWhlUVJGeEs4WGdFTWdnQWs1dW9mX3lEb20xR1BFUlhrdjQ3MF9SM2l3TVgxWTQxai0zNEY5MmthYjBRY25FZm9BVWlLbWMycFZ6cnY0UTBBUElWamFycERuRzY0Nm50eEtOTVdPUk1MU2tEQUdXandOZkkwMjhnR29Ca1BLWGpSOEhUOWhidXg3WFpDeGtCUnJLZFVoMlZhWEtQVDdTbHBqclpLZ2Q3UXdfUDlfNVE3bm5mc1RMbzJJZnRNR1lhRlR0bUM2c0NacXJsUmpya3ZjQnJFN3pJQUhFcm9uVWdKY3pwOVByN2UxVWViUS1nUkNjYmlGWVF5aGdfVW9mbEtsQncwX013T3pyZFpVSzU5ZFlxMFJCUzZobXZ4dThRaHpWRzhXLTJMdFkxaFhVYlNIVzY1Uk1PbHpRMzdwWk5iZVVMNHhOWlgwWUVuWGFLQnUwNFY1Z2Z1WEFXcXJITVpDSU9iUjNFSFFuZW9jODdlc3ZteDlJYzctWV85b1dwNmh2TUJ5SXN1ajZxVXVuVHk3dTlRNUVnQ25VM0ljR2VnYlZCdWJPajNXbjRkWnRXUGFYSmlBb1o3WEI5R3NCTmVYQTVHOWxvMEJFRklkMTBaaExheUQyeWh5cGZaSTB3NURxdHFjOVkwUnpxZjhMWkg4X0RsaFBoM05SMjJxOERYaXVKVHYtdUJoeEp2VnZkNUhYNlVLQWJfb0RmT1VIYUdwX1ZJRURkV2hKR3JLQjhPeVV6RkFpRFMzS2N1RjJFclNFTThUZXg0NnVIRExzYkRndzdJc2xkQWprUDNxVmV2c3JnWXdzd3d6ZzUweUp4SVF1OEFlX2JaQ3VpaTc0WlZhOWxiekNXZGVjOFcyNDc5MFA3QURneFJmMUxUNzFaLVh4MnlWdWV6ejFaak1BeTNPTEZBYWctTEdpQWpqa19KREhnTGVZX3BxV2xoX1pMU3R0NTBBZ0p5UHRuOXFCaUE?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-09T03:28:59Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "บริการตรวจสอบสิทธิเงินช่วยเหลือที่มีผลต่อประชาชนโดยตรง แต่เป็นประกาศเชิงประชาสัมพันธ์"
+    },
+    {
+      "id": "7eb305d5",
+      "title": "‘คลัง’ เร่งเครื่องปฏิรูประบบสวัสดิการรัฐ คาดปี70ลุยเก็บข้อมูลรายได้เข้าระบบNIT",
+      "summary": "กระทรวงการคลังเร่งปฏิรูประบบสวัสดิการรัฐ โดยคาดว่าในปี 2570 จะเริ่มจัดเก็บข้อมูลรายได้เข้าสู่ระบบ NIT รายละเอียดเพิ่มเติมไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oaEx6cDBCdUNBYVhjbkRfek40blprZGNaWnBSMll0V0pSQTBaeXNRbUpBaGhZWEhUaTY2UlFST092aGpJZkFxX3k2dFpHYV96Ymc5WF9ETE44UQ?oc=5",
+      "source": "ไทยโพสต์",
+      "published_at": "2026-12-09T09:13:34Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "แผนปฏิรูปสวัสดิการระดับชาติที่มีกำหนดเวลาโดยประมาณ"
+    },
+    {
+      "id": "29f24d0b",
+      "title": "เปิดใจบอร์ดประกันสังคมชุดใหม่ ‘ษัษฐรัมย์-กฤษฎา’ เล็งจัดกองลงทุนใหม่-ขยายสิทธิขึ้น",
+      "summary": "บอร์ดประกันสังคมชุดใหม่ ได้แก่ ษัษฐรัมย์ และกฤษฎา เปิดเผยแนวทางที่เล็งจัดตั้งกองทุนการลงทุนใหม่ และขยายสิทธิประโยชน์ของผู้ประกันตน บทความยังไม่ระบุรายละเอียดเชิงตัวเลขหรือกำหนดเวลา",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tbVEwMmlnRWlkS3U2UTV5cHRpVFpMWEhwNjQ0dVlIR0NuQ0F6OERFbFhtdG1jY2NOQzRfMGxmWVl2WlQ2RTdBX280RW5SRkVPM1BudEdnNTlPS3BTQ1ZpVzJKZWRtRGR1WXc?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-09T03:10:27Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เกี่ยวข้องกับสิทธิสวัสดิการผู้ประกันตน"
+    },
+    {
+      "id": "0f3a1811",
+      "title": "ธ.ก.ส. จัดเงินช่วยเหลือชาวนา ชาวไร่ สินเชื่อเพื่อเกษตรกร ดอกเบี้ยต่ำ",
+      "summary": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) จัดเงินช่วยเหลือและสินเชื่อดอกเบี้ยต่ำสำหรับชาวนาและชาวไร่ ตามรายงานของ bangkokbiznews ทั้งนี้ข่าวไม่ระบุจำนวนเงินหรือรายละเอียดเงื่อนไขการเข้าถึง",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1KUnZMMTVWVWsyX2ZzZ0VVYmkzVFRGZ0dUd0w3aUhvVS1ES1NmdDA2a2pUZmFndDlHZmd0dGdFdFo3dGVhYU51V3JURzVENDRzamlmNTBMYl85R0swVDZ1ZmFKRFpfZw?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-09T02:41:00Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการช่วยเกษตรกรที่ยังขาดรายละเอียด"
+    },
+    {
+      "id": "b53a2196",
+      "title": "พม.ลงพื้นที่เร่งคุ้มครอง 'ฝาแฝด 3 ขวบ' ไลฟ์ขายของ",
+      "summary": "พม. ลงพื้นที่เร่งคุ้มครองเด็กฝาแฝดอายุ 3 ขวบ หลังปรากฏการไลฟ์ขายของ ข้อความเป็นรายงานข่าวฉบับย่อ ไม่ระบุรายละเอียดมาตรการที่ดำเนินการหรือจังหวัดที่เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TVFBQYlFfNU5uWmk1N3E4cTVsbUo2QzNBak5kLVlzVmZ0TXlCZmE2YzRzRFg4cmZ1OHdHLXN0Z04zcFdwRGlEdk9NcGRpelFiMkx6Nm9TYTZQQQ?oc=5",
+      "source": "ไทยโพสต์",
+      "published_at": "2026-12-09T01:45:05Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "การคุ้มครองสวัสดิภาพเด็กโดยหน่วยงานรัฐ (ข่าวติดตามประเด็นเดียวกัน)"
+    },
+    {
+      "id": "babe6079",
+      "title": "พม. ลงพื้นที่เยี่ยมครอบครัวฝาแฝดวัย 3 ขวบ หลังไลฟ์สดขายสินค้ากลางคืน",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ ลงพื้นที่เยี่ยมครอบครัวฝาแฝดอายุ 3 ขวบ หลังมีการไลฟ์สดขายสินค้าในเวลากลางคืน เพื่อตรวจสอบและคุ้มครองสวัสดิภาพเด็ก ข้อความไม่ระบุจังหวัดที่เกิดเหตุ",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84ZjdhM09TMFJPZ2l4NlNMSTRMeFRndG1uc2pDalgyajBEcGFGUmltdENyZTFqUGJWQUZSaWtMemFmSjJtNnVqenllbEViZ0ktenp3THdMQjUtMGppVFQ3NThRNkJieGppV3FhZkZn?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-12-09T01:29:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "การคุ้มครองสวัสดิภาพเด็กโดยหน่วยงานรัฐ"
+    },
+    {
+      "id": "edffb391",
+      "title": "ถกบอร์ดประกันสังคมนัดแรก ไฟเขียวหั่นงบฯ บริหาร เหลือใช้ไม่เกิน 3% จากเดิม 10% ของเงินสมทบรายปี",
+      "summary": "คณะกรรมการประกันสังคมชุดใหม่ประชุมนัดแรกและมีมติลดงบประมาณการบริหารให้ไม่เกินร้อยละ 3 จากเดิมร้อยละ 10 ของเงินสมทบรายปี",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBNb2ZETHpzQUpLYl9vc09BaVI4cHMzYmczTVNSRUNpNzlydDZHcWFIcmRpNUhaWnR2STdZWEU2YjF3TDdZWUxXQnRpZm43NHVzV0U2REQzSDVla3E0eVR0OG1HQQ?oc=5",
+      "source": "The Active",
+      "published_at": "2026-12-08T10:27:01Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มติเกี่ยวกับเงินสมทบและการบริหารกองทุนประกันสังคม"
+    },
+    {
+      "id": "a16cf4fc",
+      "title": "ม.กีฬา เพชรบูรณ์ รับ พิษเศรษฐกิจ ทำนักศึกษาออกกลางคัน ทั้งถูกระงับสิทธิกยศ. เร่งประสานปลดล็อก",
+      "summary": "มหาวิทยาลัยการกีฬาแห่งประเทศไทย วิทยาเขตเพชรบูรณ์ รายงานว่านักศึกษาบางส่วนลาออกกลางคันเนื่องจากภาวะเศรษฐกิจ และถูกระงับสิทธิ์กองทุน กยศ. ทางมหาวิทยาลัยกำลังประสานเพื่อปลดล็อกสิทธิ์ ข้อความไม่ระบุจำนวนนักศึกษาที่ได้รับผลกระทบ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxN0RqZ0pRU0hMdXhhTkpIWEM0VFdCWDhRZGNXN19BakpCMU9oQzc3b3RPcUstak40TjA1OFkwOTVKNGdFOE95b2pUTjdNVTRvR0Z5R3hndTVrcGozazd1YzV4RE54QQ?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-09T08:25:17Z",
+      "category": "education",
+      "provinces": [
+        "เพชรบูรณ์"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ผลกระทบต่อการศึกษาของนักศึกษาที่มีรายได้จำกัด"
+    },
+    {
+      "id": "cb000e67",
+      "title": "”นิกร โสมกลาง“ นำคณะผู้บริหาร - บุคลากร พม. น้อมรำลึกในพระมหากรุณาธิคุณ \"ในหลวง ร.9\" พร้อมปล่อยขบวนคาราวานจิตอาสาพระราชทาน ช่วยกลุ่มเปราะบาง 17 ชุมชน กทม.",
+      "summary": "นายนิกร โสมกลาง นำคณะผู้บริหารและบุคลากร พม. น้อมรำลึกในพระมหากรุณาธิคุณพระบาทสมเด็จพระปรมินทรมหาภูมิพลอดุลยเดช และปล่อยขบวนคาราวานจิตอาสาพระราชทาน เพื่อช่วยเหลือกลุ่มเปราะบางใน 17 ชุมชน กรุงเทพมหานคร",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83VDBoc0ktdUNtSlZPYXZBcmpuTE82RlAyNEYzSVMzb09weXE1V3V1NHFMYjgzQTZVenFOc01BYUhhNVMyN2MwQnU0SUluX2c?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-12-09T06:41:25Z",
+      "category": "other",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีการช่วยเหลือกลุ่มเปราะบางในพื้นที่เฉพาะ"
+    },
+    {
+      "id": "e1febb78",
+      "title": "เปิดมติแรก ‘บอร์ดประกันสังคม’ ชุดใหม่ หั่นงบบริหาร-เปิดประชุมสด ให้ผู้ประกันตนร่วมตรวจสอบ",
+      "summary": "บอร์ดประกันสังคมชุดใหม่มีมติแรก โดยลดงบประมาณบริหารและเปิดให้มีการถ่ายทอดสดการประชุม เพื่อให้ผู้ประกันตนสามารถร่วมตรวจสอบการดำเนินงานได้",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DN1FhaVFHZzZ4Y0QyWHp1OUlVaWtwb3ZGV2ZLV0FhYjFvbGh0U24tMGY1Y3U0b0U3YU1BbmhNek1kWTBIOHB1VDNjdTNwU3NwT3NLaTF0S3htS0k?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-09T03:57:45Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวข้องกับสิทธิผู้ประกันตนและการบริหารกองทุน"
+    },
+    {
+      "id": "68ee82aa",
+      "title": "บอร์ดประกันสังคมชุดใหม่ ประเดิมนัดแรก เคาะถ่ายทอดสดประชุม-หั่นงบบริหารเหลือ 3%",
+      "summary": "บอร์ดประกันสังคมชุดที่ 15 ประชุมนัดแรกและมีมติถ่ายทอดสดการประชุมตั้งแต่วันที่ 15 ธันวาคม 2569 พร้อมลดงบประมาณบริหารให้เหลือไม่เกินร้อยละ 3 จากเดิมร้อยละ 10 ของเงินสมทบ สำนักงานประกันสังคมจัดประชุมเมื่อวันที่ 8 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40553",
+      "source": "Hfocus",
+      "published_at": "2026-12-08T12:22:22Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มติด้านการบริหารและความโปร่งใสของกองทุนประกันสังคม"
+    },
+    {
+      "id": "e2b4279b",
+      "title": "เปลี่ยนโรงพยาบาลประกันสังคม 2570 ได้เมื่อไหร่ เช็ก 4 ช่องทางออนไลน์ ย้ายสิทธิเองได้ที่บ้าน",
+      "summary": "มีการเผยแพร่แนวทางการเปลี่ยนโรงพยาบาลตามสิทธิประกันสังคมสำหรับปี 2570 พร้อมช่องทางออนไลน์ 4 ช่องทาง ที่ผู้ประกันตนสามารถย้ายสิทธิได้ด้วยตนเองที่บ้าน บทความไม่ได้ระบุวันที่เริ่มใช้สิทธิอย่างชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5KTXViTjFRUFdPYXJudHY2VDk1aktkVExyX0pydV82UFM1cHo0RlNCM2FjZUhZYnZGcXJHbjlNaURFT2ZseUlnSlNCMWxUQQ?oc=5",
+      "source": "kapook.com",
+      "published_at": "2026-12-09T08:40:13Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เป็นข้อมูลการใช้สิทธิประกันสังคมด้านสุขภาพ"
+    },
+    {
+      "id": "2081bfb5",
+      "title": "โจทย์การศึกษาที่มากกว่าพาเข้าห้องเรียน ‘เด็กหลุดนอกระบบ’ ลดเหลือกว่า 6 แสนคน ขาดทุน กู้กยศ.ไม่ได้ เหลื่อมล้ำกระทบแรงงานไทย . กรณีที่มีกระแสข่าวว่ามีนักเรียน นักศึกษาไม่สามารถเรียนต่อในระบบการศึกษาได้ เนื่องจากไม่มีทุนการศึกษา และไม่สามารถกู้ยืมกองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.)ได้ ทั้งที่เหลืออีกหนึ่งภาคเรียนก็จะได้เป็น first jobber นั้น . ข้อมูลจาก กระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) รายงานว่า ภายในปีการศึกษา 2569 เป็นเวลาเพียงปีเดียว นักศึกษาในรั้วมหาวิทยาลัยทั่วประเทศหลุดจากระบบถึง 226,000 คน ทำให้นักศึกษาลดลงจาก 2.06 ล้านคน เหลือ 1.83 ล้านคน หรือหายไป 11% ซึ่งในจำนวนนี้เป็นเด็กปี 1 ที่สมัครเข้าเรียนใหม่ลดลงประมาณ 67,000 คน รวมถึงข้อมูลจากทาง UNESCO และ OECD คาดการณ์ว่า ในปี 2583 นักศึกษาจะลดลง 25% และจะมีผู้สูงอายุ 58 คน ต่อประชากรวัยทำงาน 100 คน . นอกจากนั้น หลังจบการยืนยันสิทธิ์รอบที่ 4 ของ TCAS69 มีผู้มีสิทธิ์เข้าศึกษา 242,043 คน ใน 84 สถาบันที่เข้าร่วมระบบ เพิ่มขึ้น 7,528 คน หรือประมาณ 3.21% จาก TCAS68 ซึ่งมี 234,515 คน ตัวเลขนี้จึงไม่สนับสนุนข้อกล่าวอ้",
+      "summary": "ข้อมูลจากกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม (อว.) ระบุว่าในปีการศึกษา 2569 นักศึกษาในมหาวิทยาลัยหลุดจากระบบ 226,000 คน ลดลงเหลือ 1.83 ล้านคน และเด็กปี 1 สมัครใหม่ลดลงราว 67,000 คน ข่าวกล่าวถึงปัญหาการไม่มีทุนการศึกษาและการเข้าไม่ถึง กยศ. ของนักเรียนบางส่วน",
+      "url": "https://news.google.com/rss/articles/CBMi8gdBVV95cUxNbWpydDdIMU5lUkhBZDMxbF8zTklKcG85NGdrY2VYbExlYUR5MW1nREE1X3hCbzRmNFZLdm1HeG1TaUgwSUd1U000ZGpZVEd0Vl9uT2xsM1hvVFp4Vmo2R0tGeVRuU1BNOXctd0tmb1duWUpCa1FXQ1c2MEhmd3FlcGFMU2ZQa3N6X2NqQ2ZJUm1qS192cFo1Q2hmVS1rdEVrQzJYM3hhZzlsUTZoX0xVSnE0OEppQVhJVmNCSDEzSjVKTmJUUF9lRmE2SlB5NjdXQjB5Y1o1R21OT0gxRGxYV2JUUjBpRGxvQ1VMZ0NiSWJGMDZWWHpQUnNXZDBZRmtXS0tWejBYYVNTY0dyeGlmLUJhRUx6Z2NTN2FfeGNzeU1CMmo3ZUNDYmlNWjFWT0l6U1dQM3gwSlRhZUVabER1c2hNRVBWRGNEcllaLUZQRldrSDJlT25ZbFllWnA1NHdnd0hWQWhSazhVYm42bFUwQTlsYmJZcm5iY2ZWNGRZVHd0cVROa1JqeTN2NVJxOGFGNTVyVUpTNnhfU3NnaUJSZTlWM0JEVVhEb25JNVlmNjViUUZMci1pd3dSRW5DVUZJX0V3ODNNTTN0Zk9aeWc2eXl6TDBhbnJUNjQ2SVNNdGNkWVFlSVJzOVRxa0NOTEt2TS1DcXJmRGE1SDU4ei1mQXNZQTlOYlgzeWlUTjN3SG9oVENteHhROExyb1YtQk5ldldIZkxBMWNSbGdVQmRQc2pCZmh3ZFJPZ2VDNlF5cFZIYzNvSXVvMjJvbFA1UVhabUxIRi1Wdk0yZF9WNW42ekQ5dlBGVXlYLU1HWGdwUDdyYVlfQ09ZeWRPMHJyRXV1Z29xU3pScWs0cy1EY2VGTU9kUW9ua2hDQVpnd0dTVjJ5anFZUnZFM3FuWTY4eTJjTVVOdFkyX1AyR3FYbjF0aWo0X2RWcWtWTnlZbVB2UGlQMDktNUdjMjEzYi16dldhQlU0R2ZiRGdhZ3FLMWZVenl6WnI2VHRERjJ6R3Nndlc1NzFMVHZZNllsbFdiMnV1THhuazNrUTd5UU04eGxGcy1HUVV1U2kxUm50b09GMDZYR3pBWnh4LUJpUXg5ek1tMlNrNUtmcTJEUzlvNjJDcVU3U3d1cnJ1OWg0cmc2c1E2OWY3RlFVYVh1VUpPdW1JR2VQS2UwR2hLUzFQcF9JOF9yVEdJQXBDdUt5RGJXcE9uQlZGeXJ3bTZRdUdwWlliRG9qdms1OWpQZkE1MEhtRWliYml5SDVkNmtXZEV1RGpWMGtLVUxVbzJLWkRBSl84SVYwREF5ZnZ2am9ncEt2RENEOXF0a1FhYzh0Ym13Y2haUQ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-09T03:01:02Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "ประเด็นการศึกษาและการเข้าถึงทุนของกลุ่มรายได้น้อย แต่เป็นบทวิเคราะห์เชิงความเห็น"
+    },
+    {
+      "id": "ca6efe59",
+      "title": "“ศุภจี” โต้ฝ่ายค้านบิดเบือนข้อมูล ยันพาณิชย์ทำมากกว่าพูด ลุยลดค่าครองชีพ- ปกป้องสินค้าไทย",
+      "summary": "นางศุภจี รองนายกรัฐมนตรี โต้ข้อกล่าวหาของฝ่ายค้านว่าบิดเบือนข้อมูล และยืนยันว่ากระทรวงพาณิชย์ดำเนินการมากกว่าการพูด ทั้งในการลดค่าครองชีพและการปกป้องสินค้าไทย โดยระบุว่ามีงบประมาณ 7.2 พันล้านบาทดูแลทั้งห่วงโซ่",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBVeThmMEZhay15Mm5od211ZXQtdjYyWk80ZVdSZ2V1dUM1dWE5WC1JRlVad2FJYkxJV3ZTVjhOb0g5UVIwUWpES0kzR2NhMFBwQlc1aGlvOUhqbjY4?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-08T15:33:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "ประเด็นค่าครองชีพ แต่เป็นการโต้ตอบทางการเมือง"
+    },
+    {
+      "id": "3a59e0fb",
+      "title": "พม. บุกเยี่ยมบ้าน \"ฝาแฝด 3 ขวบ\" พูดคุยครอบครัว ปมไลฟ์ขายของกลางคืน",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) เข้าเยี่ยมบ้านครอบครัวที่มีฝาแฝดอายุ 3 ขวบ เพื่อพูดคุยเกี่ยวกับกรณีการไลฟ์ขายของในช่วงกลางคืน ซึ่งเป็นการติดตามดูแลความเป็นอยู่ของเด็กและครอบครัว",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hNjlCOVh6ZHlIandIdUo2YnhSenA1djJua0Q4YzRwMTlDcmRWeE1ocjR6TXpXTEdPQUxONGxFZjJDNEpGQ3UtNmY1TGUwbnNi?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-09T03:11:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "การติดตามดูแลเด็กและครอบครัวของหน่วยงานรัฐ"
+    },
+    {
+      "id": "2edc38a0",
+      "title": "DSI ผนึกกำลังหน่วยงานภาคี ช่วยชายไร้สถานะทางทะเบียนพิสูจน์สายเลือด จนได้รับสัญชาติไทย มีบัตรประชาชน เข้าถึงสิทธิและสวัสดิการรัฐ",
+      "summary": "กรมสอบสวนคดีพิเศษ (DSI) ร่วมกับหน่วยงานภาคี ช่วยเหลือชายที่ไม่มีสถานะทางทะเบียนให้พิสูจน์สายเลือดจนได้รับสัญชาติไทยและบัตรประชาชน ทำให้เข้าถึงสิทธิและสวัสดิการของรัฐได้",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rZXk5SUx5dklvd1RvNUdQb3JlVnl1X2lpSnRfdlppS3ZELXB1OUhnZ2NXbEdyUlIyTFBGcUd4ZHhId0hnT3FGZkE2MEs4Z1ZCaGVzN0h6Y1ZYcXhxbm84UUhONWs0OVF4Q0VnQ1NYbU9OZw?oc=5",
+      "source": "กรมสอบสวนคดีพิเศษ",
+      "published_at": "2026-12-09T01:45:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ผลกระทบต่อการเข้าถึงสวัสดิการของบุคคลไร้สถานะ"
+    },
+    {
+      "id": "c1573a7c",
+      "title": "“ศุภจี” แจงยิบปมค่าครองชีพ งบพาณิชย์ 7.2 พันล้านดูแลทั้งห่วงโซ่",
+      "summary": "นางศุภจี รองนายกรัฐมนตรี ชี้แจงเกี่ยวกับปัญหาค่าครองชีพ โดยระบุว่างบประมาณของกระทรวงพาณิชย์ 7.2 พันล้านบาทครอบคลุมการดูแลตลอดห่วงโซ่การผลิตและการจำหน่ายสินค้า",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rRl9ZZHp3MWxCRkdtS0xDaTY5bmR2dHlLc0lDMEc3bFhEaV84MDJUTWczdUVYaVB1bWVmdk5wcVBFNU1MNnNPV1A5Wng5dzBjM29N?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-09T00:41:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อมูลงบประมาณดูแลค่าครองชีพ แต่ไม่มีมาตรการเฉพาะ"
+    },
+    {
+      "id": "93129634",
+      "title": "\"รองนายกฯ ศุภจี\" แจงสภาฯ ย้ำแนวทางแก้เศรษฐกิจเชิงบูรณาการ ดูแลค่าครองชีพสมดุลทั้งระบบ พร้อมเร่งเดินหน้า FTA อาเซียน - พรรคภูมิใจไทย : พูดแล้วทำ",
+      "summary": "นางศุภจี รองนายกรัฐมนตรี ชี้แจงต่อสภาผู้แทนราษฎรถึงแนวทางแก้ไขเศรษฐกิจเชิงบูรณาการ ที่ดูแลค่าครองชีพอย่างสมดุลทั้งระบบ และระบุว่าจะเร่งเดินหน้าการเจรจาเขตการค้าเสรี (FTA) กับอาเซียน",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOTFJ3b3dRNTVvYmExVjl4dm5SSERsWmNUOUl2cjdBNUxpbUZodW9lV2F0MTdhV21sNXZPOUZoaFNzSGktTmdQaVhNMA?oc=5",
+      "source": "ภูมิใจ ไทย",
+      "published_at": "2026-12-08T17:57:32Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "แนวทางรัฐเกี่ยวกับค่าครองชีพ แต่เป็นการชี้แจงทั่วไป"
+    },
+    {
+      "id": "8f87dd56",
+      "title": "แรงงานไทย เก็บเบอร์รี่สวีเดน-ฟินแลนด์ ร้องพรรคส้มช่วย ปมถูกเบี้ยวค่าจ้าง",
+      "summary": "แรงงานไทยที่ไปทำงานเก็บเบอร์รี่ในสวีเดนและฟินแลนด์ ยื่นหนังสือต่อพรรคประชาชนในรัฐสภา ร้องเรียนว่าไม่ได้รับค่าจ้างตามที่ตกลง ทั้งที่ต้องกู้เงินไปทำงานวันละ 12-18 ชั่วโมง ประเด็นนี้เกี่ยวข้องกับการคุ้มครองแรงงานไทยที่ไปทำงานต่างประเทศตามโควตาที่รัฐบาลลงนาม",
+      "url": "https://www.khaosod.co.th/politics/news_10498380",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-09T09:34:32Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ปัญหาค่าจ้างแรงงานรายได้น้อย เป็นประเด็นรอติดตาม"
+    },
+    {
+      "id": "15e8bb94",
+      "title": "เท้ง รับเรื่องแรงงานเบอร์รี่สวีเดน-ฟินแลนด์ถูกเบี้ยวค่าจ้าง ไร้เงินเยียวยา ยัน ปชน.เดินหน้าทวงสิทธิ",
+      "summary": "นายเท้ง รับหนังสือจากแรงงานเบอร์รี่ที่สวีเดนและฟินแลนด์ ซึ่งถูกเบี้ยวค่าจ้างและไม่ได้รับเงินเยียวยา และยืนยันว่าพรรคประชาชนจะเดินหน้าทวงสิทธิให้แรงงานกลุ่มนี้",
+      "url": "https://www.matichon.co.th/politics/news_6008487",
+      "source": "มติชน",
+      "published_at": "2026-12-09T09:28:54Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ประเด็นสิทธิแรงงานรายได้น้อย แต่เป็นการรับเรื่องทางการเมือง"
+    },
+    {
+      "id": "be432496",
+      "title": "“พาณิชย์” ดาหน้าโต้ฝ่ายค้าน ยันผลงานช่วยผู้ประกอบการเพียบ ลั่นไม่จริงลด “ค่าครองชีพ” ไม่ได้ผล",
+      "summary": "กระทรวงพาณิชย์ชี้แจงตอบโต้ฝ่ายค้าน โดยยืนยันว่ามีผลงานช่วยเหลือผู้ประกอบการหลายด้าน และปฏิเสธข้อกล่าวอ้างว่ามาตรการลดค่าครองชีพไม่ได้ผล",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xcGlEU0x4ODZJdEJmWWNXblpLQ0hoLVNXcGNRRFEtcGdGMEtZSmZQbkdEUXBDc2taeGtOTTVYSE9JV1ZjYnNMbGtNenFDUXk4NDdldFlkdnBEczBNQndtbVh5emFHVVNvV1lCZEhxQkdGVzA?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-09T02:50:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นโต้ตอบเรื่องค่าครองชีพ"
+    },
+    {
+      "id": "436f98f1",
+      "title": "ปชน.สวน \"ศุภจี\" ไม่เข้าใจบทบาทสภาฯ จี้เจรจาจีนแก้ปมลำไย ย้ำมาตรการลดค่าครองชีพแค่ผักชีโรยหน้า",
+      "summary": "พรรคประชาชนโต้นางศุภจี ว่าไม่เข้าใจบทบาทของสภาผู้แทนราษฎร และเรียกร้องให้เจรจากับจีนเพื่อแก้ปัญหาลำไย พร้อมระบุว่ามาตรการลดค่าครองชีพที่ออกมาเป็นเพียงการแก้ปัญหาเล็กน้อย ไม่ได้แก้ที่ต้นเหตุ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0UHNMSG5pUzNBamM2VFdZcnZKTVB6eTdZdV9aeHFTUVctdmN6MlBpSk52UDJPQVNSLUUtNi1uLTJGWGs4UnoyYUdtRjN3VlZocWQ5R1lQT1ZSWndLQWc4cw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-08T16:27:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นฝ่ายค้านเกี่ยวกับค่าครองชีพ"
+    },
+    {
+      "id": "c5df1cda",
+      "title": "พาณิชย์ ยกทัพโต้กลับศึกซักฟอก กางผลงานลดค่าครองชีพ 2.16 พันล้าน-ปั้น SME 2 แสนล้าน",
+      "summary": "กระทรวงพาณิชย์ชี้แจงผลงานการลดค่าครองชีพ ระบุมูลค่ารวมกว่า 2,160 ล้านบาท และการสนับสนุนผู้ประกอบการ SME วงเงินกว่า 2 แสนล้านบาท ท่ามกลางการอภิปรายไม่ไว้วางใจ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1JU1VnbzFiR3FYUTRSZjUxWm43c2I1aG1pNTN0dEMtZWRnQW13UDlfem8zQXhXVGNlYk9JVWlKTU1CN0xKRlNuN3lOanFLS1FEU0pZ?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-08T10:36:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ผลงานลดค่าครองชีพเป็นประเด็นต่อเนื่อง แต่เป็นการชี้แจงทางการเมือง",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "91b109ce",
+      "title": "101 PUB หนุนบอร์ดประกันสังคมชุดใหม่เปิดข้อมูลให้โปร่งใส ขยายสิทธิประโยชน์ผู้ประกันตนควบคู่ความยั่งยืนของกองทุน",
+      "summary": "101 PUB สนับสนุนให้บอร์ดประกันสังคมชุดใหม่เปิดเผยข้อมูลอย่างโปร่งใส และขยายสิทธิประโยชน์ของผู้ประกันตนควบคู่กับการรักษาความยั่งยืนของกองทุน พร้อมตั้งข้อสังเกตถึงความจำเป็นในการหาสมดุลระหว่างสวัสดิการรัฐและประกันสังคม",
+      "url": "https://thaipublica.org/2026/12/101-pub-supports-new-social-security-board-transparency/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-09T12:17:20Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับสวัสดิการผู้ประกันตน แต่เป็นความเห็นเชิงวิเคราะห์"
+    },
+    {
+      "id": "7e8309db",
+      "title": "‘ชนก จันทาทอง’ ผู้ช่วย รมว.พม. ประชุมเร่งขยายผลโครงการ \"ชุมชนนำ จังหวัดหนุนเพื่อคุณภาพชีวิต-คุ้มครองเด็กและเยาวชน 5 จังหวัดชายแดนใต้ . นางสาวชนก จันทาทอง ผู้ช่วยรัฐมนตรีประจำกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เข้าร่วมการประชุม เพื่อหารือ ผลการดำเนินงานที่ผ่านมารวมทั้งแนวทางการขยายผล ของโครงการ“ชุมชนนํา จังหวัดหนุนเพื่อคุณภาพชีวิตเด็กทุกคน” อย่างเป็นรูปธรรม โดยสามารถพัฒนา “ต้นแบบระบบการดูแลคุ้มครองเด็กและเยาวชนแบบไร้รอยต่อ” ในพื้นที่ 5 จังหวัดชายแดนใต้ ควบคู่ไปกับการเสริมสร้างศักยภาพแกนนําและอาสาสมัครในพื้นที่ โดยมีผู้แทนหน่วยงานที่เกี่ยวข้อง ได้แก่ กรมกิจการเด็กและเยาวชน และคณะรัฐศาสตร์ มหาวิทยาลัยสงขลานครินทร์ วิทยาเขตปัตตานี ณ ห้องประชุมคณะที่ปรึกษาติดตามและเร่งรัดการขับเคลื่อนนโยบายรัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ . #พรรคเพื่อไทย #กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ #นิกรโสมกลาง #ชนกจันทาทอง",
+      "summary": "นางสาวชนก จันทาทอง ผู้ช่วยรัฐมนตรีประจำกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เข้าร่วมประชุมหารือการขยายผลโครงการ \"ชุมชนนำ จังหวัดหนุนเพื่อคุณภาพชีวิตเด็กทุกคน\" ในพื้นที่ 5 จังหวัดชายแดนใต้ โดยพัฒนาต้นแบบระบบดูแลคุ้มครองเด็กและเยาวชนแบบไร้รอยต่อ",
+      "url": "https://news.google.com/rss/articles/CBMi8AdBVV95cUxQa1NPX0s5RXhJV0lNVXRzcWVMUG5xRlQ3c19NbFVUdWY0em95OEx1MEczaHkyU0UtMHU3c1RJVmJ3bjhJM3RqdmJHekZ0UWNiY2Y4NE5HZkFCOHM0MVlZNVFVWFdXRGRkUkVPSlhQaXZYVlpncDFqSjBKWklocW5TeXZsajc1bm5fb3FxbzFXZ1o0Qml6M3RUWW9Lc1AyWDdqdGtXQzdOSnY4MW93X2hCam5ha1Z2UnF1QnhMeGhqYjROUkxEMXFsaW1pZmVtMEdHcFhDa3lCdFFZM2VSYS1sV3ZXSU42bEItLXcwSUtURjIwLVNkQVNVdDJXUEZqX3REby0yNGRUTkJvOHE3VlBzYUZUeURHbHoteXZyWG94S2FtVTh2T0JLTmhCYkVteHpFWVdUaVB0Rm5WOG80YlgzUUFzM25TazVCOVpQcUtGamVMSlFqaGVZQXdTVXpIMzNLM0RCa3ZWZmljR3RfbWVXM3pNVEZwUTB6V2M0enpOdUtIX1lET3I0WEwzMEhuTkhGalVQcW0wbUo2aVF2OEhRRTd0MXk5NWROMDFuYV82eGFIeXNyOV9NY0cxOUttNWk5djBtSjh0WXlVOHdlay1yWFNweTh3SzI4b2dteTZ6cFg4VndSaUJlcnkybjljWXVoSnVpZGR0NjRuaVhJZVBQZDIxZFNEZGJlU1dzbTBLd24taE55N2JLWWlfNVNyZGJoSFlJVml6akhyWE5iSUZIcC1nd3dzcmgzY0ZlOGllajg2UTdEYnZGQ3Z4Y2ZNSVNwb25Xakk3cXFzaFpUQm1WVTZSMUhBQm9KOER1dnZBRmpGVDJkZGdJSVB6TmstN1J2a25idHRGQ2laZGhJUTBqQ3FxeFRBSEMzaENzY29FOTBLR19lZ2x4Y0RMM1o1anp6STQ2U3diaFpqQ2NVbXRsWkdOTnpVWS1sZkRJN2QxY0FoU0dGM3pDaGd5Z3FaRExmTFdHV29kdXAwLWo0T0hKNXFiTTg0OEltOTNmanRVYW4wRUJlTWYyMEdJTzZkNllfbDJadHdPb25id0FTT3JEYWY5ZGRsMFBUal8tVUFqOUZZSVRBYmZwczZxN3VPVjNBRTVUR2xpVm9lTEhHN2tNVWdwVVJFVHhpeGhFWHQzS3BfcUtlNHlDbDN1UGhVRXBoQThiXzVwMHNXLUlLR3NvUFdfTEg4bnQ0QklpdkhuOXE5Tk5kY1Z3djN0VXd2bDR1YVI0ZkgxS1hOY21vUE90N0t0ckRvRmRNdDdiQzUxdUhTQlpCNHhUdkJWTll5Z19HV2pkaUctUWNzdUpKa1Joa1BlNFVzWVUyS0tNY0NKTzg?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-09T04:09:41Z",
+      "category": "children",
+      "provinces": [
+        "ยะลา",
+        "ปัตตานี",
+        "นราธิวาส",
+        "สงขลา",
+        "สตูล"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "โครงการคุ้มครองเด็กในพื้นที่ชายแดนใต้ แต่เป็นการประชุมติดตามผล"
+    },
+    {
+      "id": "25cf66ee",
+      "title": "ศุภจี แจงปมราคาสินค้า ย้ำเร่งแก้ค่าครองชีพควบคู่ปรับโครงสร้าง",
+      "summary": "รัฐมนตรีช่วยว่าการกระทรวงพาณิชย์ชี้แจงกรณีราคาสินค้า โดยย้ำความจำเป็นในการเร่งแก้ปัญหาค่าครองชีพควบคู่กับการปรับโครงสร้าง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9DcmRvcm1idENDaGRWeWJoRmdFSU4yM21ieVNxVmVtY2Z0SU1NQ3VyZmJjQ0psNDA5Qi1FM1NOM2gtYktPQnp5dzhma0N0OWFQQjRsWlBibw?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-12-08T13:02:25Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ประเด็นค่าครองชีพ แต่เป็นคำชี้แจงทั่วไปไม่มีมาตรการหรือตัวเลขชัดเจน"
+    },
+    {
+      "id": "a55cf373",
+      "title": "ทีมพาณิชย์โต้ฝ่ายค้าน ยันดูแลสินค้า ลดภาระค่าครองชีพ คุมเข้มปุ๋ย ช่วย SME ค้าขาย",
+      "summary": "กระทรวงพาณิชย์ชี้แจงตอบโต้ฝ่ายค้าน ยืนยันการดูแลราคาสินค้าเพื่อลดภาระค่าครองชีพ การควบคุมการจำหน่ายปุ๋ย และการช่วยเหลือผู้ประกอบการ SME ตามรายงานของผู้จัดการออนไลน์",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkU2U0dkxlcU40ZW5XRndKUjVtbGs0Z0tsUldvOXFtRjZUM3prYWVyWUpSVE1PQmJ0dWdhUUpvNmU4TFBUUWFIZlBUd1lpZzlKUTB5bmNfWUFxMFE2UjJTdw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-08T10:41:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เป็นการตอบโต้ทางการเมืองที่เกี่ยวกับค่าครองชีพ",
+      "first_seen": "2026-12-08"
+    }
+  ]
+}

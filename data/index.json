@@ -1,21 +1,30 @@
 {
-  "generated_at": "2026-12-08T11:40:38Z",
+  "generated_at": "2026-12-09T12:22:32Z",
   "totals": {
-    "fetched": 21336,
-    "kept": 3630,
+    "fetched": 21571,
+    "kept": 3675,
     "eastern": 218,
-    "runs": 92,
-    "ai_input_tokens": 1464275,
-    "ai_output_tokens": 1079430,
-    "cost_thb": 106.81,
+    "runs": 93,
+    "ai_input_tokens": 1486574,
+    "ai_output_tokens": 1094181,
+    "cost_thb": 107.16,
     "since": "2026-09-10",
-    "days": 89,
-    "unique_items": 3310,
-    "last_success": "2026-12-08",
-    "success_streak_days": 7,
+    "days": 90,
+    "unique_items": 3351,
+    "last_success": "2026-12-09",
+    "success_streak_days": 8,
     "last_failure": null
   },
   "days": [
+    {
+      "date": "2026-12-09",
+      "total": 45,
+      "eastern": 0,
+      "runs": 1,
+      "fetched": 235,
+      "new": 41,
+      "followups": 4
+    },
     {
       "date": "2026-12-08",
       "total": 44,
