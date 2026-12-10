@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T15:03:06Z",
+  "window": {
+    "from": "2026-12-09T13:02:27Z",
+    "to": "2026-12-10T15:02:27Z"
+  },
+  "stats": {
+    "fetched": 180,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 11881,
+    "ai_output_tokens": 7301,
+    "cost_thb": 0.18,
+    "runs": 1,
+    "kept": 20,
+    "eastern": 5,
+    "national": 15,
+    "new": 18,
+    "followups": 2,
+    "sources": 10
+  },
+  "items": [
+    {
+      "id": "5be52404",
+      "title": "ทำให้ทัน ลงทะเบียนบัตรสวัสดิการแห่งรัฐ 2569 ยืนยันตัวตน- ตรวจสอบผล",
+      "summary": "ประชาชนที่ต้องการลงทะเบียนบัตรสวัสดิการแห่งรัฐ ปี 2569 สามารถตรวจสอบสิทธิและยืนยันตัวตนเพื่อรับสิทธิได้ ข่าวแจ้งให้รีบดำเนินการให้ทันกำหนดเวลา โดยสามารถตรวจสอบผลการลงทะเบียนและดำเนินการยืนยันตัวตนผ่านช่องทางที่กำหนด รายละเอียดขั้นตอนและกำหนดเวลาปรากฏในเนื้อหาข่าวต้นฉบับ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LNEVNNnVfc25RTzBKaWZCWVltclR1WmdrNzdXRVRJRG1EdjZJcXcybGI1OWVtc1BoX1lPMmVlRFEtM3U4ZWNwOXZNaU9hM05KVnRsc1RlOGN3VjdCSVZWN0diYjFaQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-10T02:25:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "นโยบายสวัสดิการแห่งรัฐระดับชาติ มีผลต่อสิทธิโดยตรง"
+    },
+    {
+      "id": "ef464083",
+      "title": "ออมสินแบงก์แรก ขานรับนโยบายคลัง เดินหน้าโครงการ “ปิดหนี้ไว ไปต่อได้” โอนหนี้เสียกว่า 1 แสนบัญชี มูลค่ากว่า 2,000 ล้านบาท | The Better",
+      "summary": "ธนาคารออมสินเข้าร่วมโครงการ “ปิดหนี้ไว ไปต่อได้” ตามนโยบายกระทรวงการคลัง โดยโอนหนี้เสียแล้วกว่า 100,000 บัญชี มูลค่ากว่า 2,000 ล้านบาท",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9icGlkTDJjYmk2ZGxQbXdmR2UtNmdkNHVEYmlwTVlwc1lmNVFvTnRxR1pKdUpPSXp3SFJDb0lidTRaZ2ZFb2tITVhJZE5KWHhxMjk1WGR3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-10T01:05:13Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "นโยบายแก้หนี้ตามนโยบายรัฐที่มีการดำเนินการแล้วจริง"
+    },
+    {
+      "id": "c9178716",
+      "title": "วิธีแก้ ผู้ผ่านเกณฑ์บัตรสวัสดิการแห่งรัฐ 2569 ยืนยันตัวตนไม่สำเร็จ รีบทำใหม่ภายใน 12 ม.ค.70",
+      "summary": "ผู้ที่ผ่านเกณฑ์บัตรสวัสดิการแห่งรัฐ ปี 2569 แต่ยืนยันตัวตนไม่สำเร็จ ต้องดำเนินการยืนยันตัวตนใหม่ภายในวันที่ 12 ม.ค. 2570 ข่าวเผยแพร่แนวทางการแก้ไขสำหรับผู้ที่ยังไม่สำเร็จ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9tVHBsWU9EeTd4OElZRFBuekphdHg3bzd6SmxDMjFaaTJ1Z2tzNXRSX3hwbXM0UDVXLTlKQkMwWHlMZkdUS1ZtVzJiZ3ZUWlBCWm5vMURZNDM4THM?oc=5",
+      "source": "www.thairath.co.th",
+      "published_at": "2026-12-10T01:00:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดเวลาสุดท้ายและกระทบสิทธิผู้ผ่านเกณฑ์โดยตรง"
+    },
+    {
+      "id": "798555f3",
+      "title": "จุกกลางสภา! หมอวรงค์ชี้ ผู้สูงอายุอยู่ด้วยเงินวันละ 20 บาท นักการเมืองกินข้าววันละพัน จี้เพิ่มเบี้ยยังชีพ! นพ.วรงค์ เดชกิจวิกรม อภิปรายในสภาผู้แทนราษฎร ถึงการจัดสรรงบประมาณแผ่นดิน โดยสะท้อนปัญหาความเหลื่อมล้ำระหว่างผู้สูงอายุที่ได้รับเบี้ยยังชีพเดือนละ 600–800 บาท ซึ่งไม่ได้ปรับเพิ่มมานานหลายปี คิดเป็นเงินขั้นต่ำเฉลี่ยเพียงวันละ 20 บาท ขณะที่นักการเมืองมีค่าอาหารวันละ 1,000 บาท หมอวรงค์ตั้งคำถามต่อคณะกรรมาธิการว่า เคยหารือกันหรือไม่ว่าถึงเวลาแล้วที่ประเทศไทยควรเพิ่มเบี้ยยังชีพให้ผู้สูงอายุอย่างน้อยเดือนละ 1,000 บาทต่อคน พร้อมเปิดเผยตัวเลขว่า ปัจจุบันประเทศไทยมีผู้สูงอายุประมาณ 13.5 ล้านคน โดยในปีงบประมาณ 2569 ใช้งบประมาณเบี้ยยังชีพผู้สูงอายุประมาณ 107,000 ล้านบาท หากปรับเพิ่มเป็นเดือนละ 1,000 บาททุกคน จะใช้งบประมาณ 162,000 ล้านบาท หรือเพิ่มขึ้นจากเดิมเพียง 55,000 ล้านบาทต่อปี หมอวรงค์ยังยืนยันว่า แม้ตนจะเสนอให้ตัดงบประมาณภาพรวมลง 10% แต่จะไม่ตัดงบช่วยเหลือคนจน โดยเฉพาะเงินเบี้ยยังชีพผู้สูงอายุ ซึ่งควรได้รับการจัดสรรเพิ่มขึ้นด้วยซ้ำ พร้อมฝากข้อเสนอนี้ไปยังคณะกรรมาธิการ และขอให้บันท",
+      "summary": "นพ.วรงค์ เดชกิจวิกรม อภิปรายในสภาผู้แทนราษฎรเรื่องเบี้ยยังชีพผู้สูงอายุที่ได้รับเดือนละ 600–800 บาท และยังไม่ได้ปรับเพิ่มมานานหลายปี พร้อมเสนอให้เพิ่มเป็นอย่างน้อยเดือนละ 1,000 บาทต่อคน ระบุผู้สูงอายุประมาณ 13.5 ล้านคน และงบเบี้ยยังชีพปีงบประมาณ 2569 ประมาณ 107,000 ล้านบาท หากปรับตามข้อเสนอจะใช้งบประมาณ 162,000 ล้านบาท เพิ่มขึ้น 55,000 ล้านบาทต่อปี",
+      "url": "https://news.google.com/rss/articles/CBMi3wdBVV95cUxPc3Fza1VQbk9rTjBYNElwbHB6Q3pNbWoxR3lkUWtkaHNvRXp5SlV2SzdWMFRMY1VoN0g2RlFzUHktSEp5NVpMdUFTQno1MmhjaVB5aDRVd1h0c21lTWtJNUphajN1Q1p4U0hmZXg0YzNkQ0tpX2hiMUIzeVVLa2dYZmRMLXkzMXhSQ01kNGdEZ2RiRmZlTTBmQVdaa3JUZTVueGFMUjEwNm5yRGIzeUdpYWF3N0UxZVhCZ0lfcnhoV3hfbVl1N2MtaXdsT244VFJGNW5XUXlQRTNscHRMYkQxTjRCMEdoUUF1ekFoUHZULW9uRjB4NlhrR19vcjFJRTRhdUpjdU1hSEtwaFQ4RU90aG91ZzhIV3FFOXUza2NXU2g3d2N2amM3Q2F1bmtQeEtQcXlXLWxTRTVvSUkzVnowbXRnaFJDRF9jb0hCejVId2FsNXdwRldPUU1hSG1XZzVveTlVWnFOejBkWDVFSUx5UUZLT2gydUNzN0Zidlh1cDllVnVGQk9PMjN5WVhVRS1vamxVRk5nTjVnWnNmQ1FzVlNnWGVHWHA4ckxUdGZrNEpwYllVZUlubXFPX21PaV9JR0o5ZTVKQUFxZ0lLUnotbmV2bHB3N1VWa3prSml5bUxNd3U1VUV1N1JvRHJMeXVnZFdUd3NnSjhfcDI1N0VhSnJHSklJaXRJb1J3V29QYUVJb0xfSzVyUWw4SnRtVnp2SjRWbnRONGd3MllJLVZNU3dRbExEbnY1eTlnU282R2xCRlFRd2FfUVE5SDY5TXpaZlM1N3pvMGE1YVlaeklQb1JmZEZVNUZycmR6a2JiX2ZZM2JCaGJPS1BNVlA3aFNtTm9FdFRmMktNS2xfd0J0bDF3VnlQZlFhODNaczg5bml5dmZnZ09HY1BtX080RzZFc0dYekp2LTdObUNfQWhJVkxaWnhPM2Nrc25XankxUUlOdGV4ZWwtZG8xYkVfRFRMaXFDcGN0ZWpoNUo5cFhJVWtZdHZfTjdha3EzRERYNFhsRHRRZU5WS1hNMVZfUHFjR1c4TWM2ZExMR0RGcXJzeFR0UjhqX0lMZXN2S0NQcEhWaXFXQThlUV9WeGNMVUlPdmpHdkJRSHM5c1dLOEVjQXYxWXhEeFBxWU5JMXNpWlREVnJVbGlMbVVXNWNWS1Q1c04yTzdmaWU4em5OWTZlMmJ6c2V1aDJYSUpDNUhqVUJ2WXk2ejdSYklyeTREZ1hOUW5PcTh5Nk5UTDdLeXJMQ2N4MWthd28yWERSZlRuT2RRdnlNV3poc1VuOHl0b1pfRnBpOHlGYlJ4NFA4bXA4?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-10T11:30:41Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ข้อเสนอเพิ่มเบี้ยยังชีพผู้สูงอายุทั่วประเทศพร้อมตัวเลขงบประมาณ"
+    },
+    {
+      "id": "6a852303",
+      "title": "News1. . เงื่อนไขประหลาด | คนเคาะข่าว กยศ. ออกเงื่อนไขใหม่ในการให้เด็กกู้ยืมเงินทางการศึกษา แต่ผลที่ตามมาคือเด็กบางส่วนต้องเสียโอกาสทางการศึกษา #คนเคาะข่าว #news1 #สุชัชวีร์สุวรรณสวัสดิ์ #ปริญญาวงษ์เชิดขวัญ #พลาธิปพิมพ์สุวรรณ์ #ค่าเทอมแพง #นักศึกษา #มหาวิทยาลัย #นักศึกษาลาออก #เด็กหลุดนอกระบบ #เด็กเกิดน้อย #นักศึกษาลาออกกลางคัน",
+      "summary": "มีรายงานว่า กยศ. ออกเงื่อนไขใหม่ในการให้นักศึกษากู้ยืมเงินเพื่อการศึกษา ซึ่งส่งผลให้นักศึกษาบางส่วนต้องเสียโอกาสทางการศึกษา เนื้อหาเป็นการนำเสนอโดยสื่อสังคมออนไลน์ ไม่มีรายละเอียดเงื่อนไขหรือจำนวนผู้ได้รับผลกระทบ",
+      "url": "https://news.google.com/rss/articles/CBMi_wdBVV95cUxQc21QOEJmOXd6UGUwc1FtemVQb2pCdzdjQ05VUjZVNDVYTG0tTHNobW95U1VxNTNjaDJxMHptNlFRZGFVZ3hYYVNXVjdtb2pldGlzYlVwV1Vod2VGUUZ5a3JTRGN0dXpEMno4VUpsZTJ4VWNJYnFvemdtZlVUYmQtWDFIUzRKMWd3U3JUeDV1cUEwZm5kd2hSVmRweWdRNlBkRXA4THJzNTJVX0FDV0t4dFVxQ205NW1waTZNUnVIVEdGdFZ5bmpKTmZ3a0ZIWEM0ak4zYjFXMnlsSmdndExHYWM2OWdvb29ncElRVnlYTzNQbFVXbktkbnp6X09ScGVFZlBYWkdhSU43Rk1xOWU1d0k5T1BQYlJacmhsTkViNlMwOTdsLXNTLVNyX2NKblZNZ2lRcE9STllsdG94WHRNTi16VGtScEtoRWRsZ2M5bGFfZHlxVnlfZkY0WnJ5MjNxWVlmLU1odEVIQ04xaU0xdUlkZjRYY0V0aEN0MTlvamlBTGhwWWJEdVRkM25RZkw5RkQzdUY2V2xfXzlUX19xLTJVTlJkOE5MbW9Ob1VoQnJuTjBOWXBqUjJYNVg1TE9ESEowM2t0LXRFa3BlVXQ5VWd5a1dYUlZMSkt6YU5XSGw2bnIwc0k3NXA5ai00LThPMU5jZUs4M0pNNmhhY1luZWFmZGpCVVU2MnBEMW9ycHY2bU1sZE1WVWlxeDRMcVFmaGR1SnhESGhlNlRZdE1CcVV0eWFzclNRTFFZazExQXdHWE9oN2RWdWM5RWF4Y1hrVTJOUUhoUGxFNEhFbHRCck02U2twdndrdXhlNFF5UTZRY1NrdmNTQVg0REFqUFNXRml4NWJkRDNma3JURnBOUFh6YzNUamJ6eTU5OEtmbzIxZGROcTVRYXhraXZ5dTNIVEw1SHA1eVJPNDlib2hNWFRiOVZSRGtDSWZiWlFtT3Vja2NhU1RudnNXZkFZRG5Sbml4Wm9zZ1c5TXhMNVVyN1JLUHdvNnVzYzllNzNDNjBHbnZteTB6RzhrdjBZSjltUUNlaFZqSHJfVENUOTN4TjRWZVMzZDJwMUlWRWVpRzluS1p6WER1bTEyYWR0ekhncG00NXFRbU96NVh1YUVSZFh4ay1tTkU2VFFXTlBQRUVGTko5ejY4SXBJNU1UVHJiRld0Ym1PLWVVNXFFM1gzY29iU2JzQjJnaEZoWDQ2ZXlnR0F0RV8zQk9xLXE3R1dSVUFmSW5OUHZOSjR0ZGtCZVRua1RGNk02d0IydmIzYUhpREstQUxuN1d5NHB1VGJ4ZjBXMmhxcjA2UXBNa1BlRlduN0c2SlhySVM1dmxOei05Q2ZpRDZFX2NWYVcwc1E?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-10T10:10:47Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "นโยบายกู้ยืมการศึกษาส่งผลต่อนักเรียนนักศึกษาโดยตรง"
+    },
+    {
+      "id": "7fcc3b6d",
+      "title": "รมว.กลาโหม แจงสภา โครงการ ‘บัตรทองฮีโร่’ ดูแลครอบครัวทหารที่เสียชีวิต",
+      "summary": "รัฐมนตรีว่าการกระทรวงกลาโหม ชี้แจงต่อสภาเกี่ยวกับโครงการ 'บัตรทองฮีโร่' ร่วมกับ สปสช. เพื่อดูแลครอบครัวทหารที่เสียชีวิตจากการปะทะชายแดนไทย-กัมพูชา โดยให้สิทธิรักษาพยาบาลเทียบเท่าสวัสดิการข้าราชการ ชี้แจงเมื่อวันที่ 10 ธ.ค. 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40568",
+      "source": "Hfocus",
+      "published_at": "2026-12-10T09:25:23Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการช่วยเหลือครอบครัวผู้เสียชีวิตที่มีสิทธิรักษาพยาบาลชัดเจน"
+    },
+    {
+      "id": "1f5a5dd8",
+      "title": "ชู “คลองขลุงโมเดล” ชะลอไตเสื่อม ขยายผลดึง รพ.สต.–ท้องถิ่น ติดตามผู้ป่วยไตเรื้อรัง",
+      "summary": "สถาบันโรคไตภูมิราชนครินทร์จัดประชุมวิชาการป้องกันโรคไตในชุมชน ถอดบทเรียน “คลองขลุงพลัสโมเดล” ให้โรงพยาบาลส่งเสริมสุขภาพตำบล (รพ.สต.) และท้องถิ่นค้นหาและติดตามผู้ป่วยไตเรื้อรังระยะที่ 1–3 กรมควบคุมโรครายงานว่ามี 536 อำเภอร่วมขับเคลื่อน และ สปสช. เตรียมถ่ายทอดต้นแบบสู่ท้องถิ่น",
+      "url": "https://www.hfocus.org/content/2026/12/40561",
+      "source": "Hfocus",
+      "published_at": "2026-12-10T03:33:27Z",
+      "category": "health",
+      "provinces": [
+        "จันทบุรี"
+      ],
+      "eastern": true,
+      "score": 78,
+      "why": "มาตรการดูแลสุขภาพชุมชนที่มีผลต่อประชาชนในพื้นที่"
+    },
+    {
+      "id": "faa3257d",
+      "title": "‘พล.ท.อดุลย์’ แจง ‘บัตรทองฮีโร่’ ดูแลครอบครัวทหารกล้า สิทธิรักษาเท่าข้าราชการ | The Bangkok Insight",
+      "summary": "พล.ท.อดุลย์ บุญธรรมเจริญ แจงโครงการ 'บัตรทองฮีโร่' ดูแลครอบครัวทหารกล้า โดยให้สิทธิการรักษาพยาบาลเทียบเท่าข้าราชการ ตามที่กระทรวงกลาโหมและ สปสช. ร่วมดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxeWlOdGxvMjJkdUpmalBkRWdhcGVoWkpDXzEzVm5lOG9qMGRwWjRCMEsxeHVWX0U5bEZwSUdLYXU4QnYzQlhycHV0bGhtNjJ3VmU3dHhR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-10T13:15:25Z",
+      "category": "disability",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "ยืนยันสิทธิรักษาพยาบาลให้ครอบครัวทหารโดยตรง"
+    },
+    {
+      "id": "1f192229",
+      "title": "\"ชาวสระแก้วร้อง! หนีน้ำท่วมกลับมาเจอค่าน้ำพุ่ง 5 พัน\"",
+      "summary": "ประชาชนในจังหวัดสระแก้วร้องเรียนว่า หลังประสบอุทกภัยและอพยพกลับเข้าพื้นที่ พบว่าค่าน้ำประปาปรับสูงขึ้นถึงประมาณ 5,000 บาท ซึ่งเพิ่มภาระค่าใช้จ่ายให้แก่ครัวเรือนที่เพิ่งได้รับผลกระทบจากน้ำท่วม รายละเอียดของอัตราและหน่วยงานผู้รับผิดชอบยังไม่ปรากฏในเนื้อข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54TkFOV3A1d2UzdUpGWHhCZlVDSERleGVjM01KLWhDcVByZGdEeTNZRXY3TU1JOWw4U19RdVRvQllwTlRSd1Z1b1BkVHhxQUtqOTVR?oc=5",
+      "source": "thainewsonline",
+      "published_at": "2026-12-10T01:15:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "สระแก้ว"
+      ],
+      "eastern": true,
+      "score": 72,
+      "why": "ภาระค่าครองชีพหลังน้ำท่วมในพื้นที่เฉพาะ"
+    },
+    {
+      "id": "eba839cd",
+      "title": "ม็อบน.ศ.ชู 5ข้อเรียกร้อง ยกเลิก รธน.60-เรียนฟรีถึงป.ตรี-จี้สส.โหวตไม่ไว้วางใจ ‘อนุทิน’ ก่อนยุติชุมนุม",
+      "summary": "กลุ่มนักศึกษาชุมนุมเรียกร้องห้าข้อ ได้แก่ ยกเลิกรัฐธรรมนูญ 2560 ให้เรียนฟรีถึงระดับปริญญาตรี และล้างหนี้ กยศ. รวมถึงเรียกร้องให้สมาชิกสภาผู้แทนราษฎรลงมติไม่ไว้วางใจนายอนุทิน ก่อนยุติการชุมนุม",
+      "url": "https://www.matichon.co.th/politics/news_6010079",
+      "source": "มติชน",
+      "published_at": "2026-12-10T13:43:03Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ข้อเรียกร้องด้านการศึกษาและหนี้ กยศ. ที่เกี่ยวข้องกับผู้มีรายได้น้อย"
+    },
+    {
+      "id": "cda3617b",
+      "title": "✨ กทม. ผนึกกำลัง พม. ลงพื้นที่เกาะรัตนโกสินทร์ ดูแลคนไร้บ้าน มุ่งช่วยเหลือตรงความต้องการและทั่วถึง (9 ธ.ค. 69) นายศานนท์ หวังสร้างบุญ รองผู้ว่าราชการกรุงเทพมหานคร นายธีรวีร์ วีรวรรณ ผู้อำนวยการสำนักพัฒนาสังคม พร้อมด้วย ดร.เอนกชัย เรืองรัตนากร ที่ปรึกษารัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ ผู้บริหารกรมพัฒนาสังคมและสวัสดิการ และหน่วยงานที่เกี่ยวข้อง ร่วมบูรณาการลงพื้นที่บริเวณถนนราชดำเนิน ตรอกสาเก และถนนอัษฎางค์ เขตพระนคร เพื่อพบปะพูดคุยกับคนไร้บ้าน สำรวจสภาพความเป็นอยู่ รับฟังปัญหาและความต้องการ ตลอดจนคัดกรองและจัดทำข้อมูลเบื้องต้นสำหรับวางแผนให้ความช่วยเหลือเป็นรายบุคคล การดำเนินงานมุ่งให้ความช่วยเหลืออย่างเหมาะสมกับสภาพปัญหาของแต่ละคน โดยเจ้าหน้าที่ได้ประเมินสุขภาพกายและสุขภาพจิต ให้คำแนะนำเกี่ยวกับสิทธิและสวัสดิการ รวมถึงบริการทางการแพทย์และช่องทางเข้ารับการคุ้มครองช่วยเหลือ โดยคำนึงถึงความสมัครใจและศักดิ์ศรีความเป็นมนุษย์ เพื่อให้คนไร้บ้านสามารถเข้าถึงบริการและสวัสดิการที่จำเป็นได้อย่างทั่วถึง จากการลงพื้นที่พบคนไร้บ้านรวม 29 คน แบ่งเป็นบริเวณตรอกสาเก 21 คน ถนน",
+      "summary": "กรุงเทพมหานครร่วมกับกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ ลงพื้นที่เกาะรัตนโกสินทร์ บริเวณถนนราชดำเนิน ตรอกสาเก และถนนอัษฎางค์ เขตพระนคร เมื่อวันที่ 9 ธ.ค. 2569 พบคนไร้บ้าน 29 คน เพื่อประเมินสุขภาพกายและจิต ให้คำแนะนำเรื่องสิทธิและสวัสดิการ และคัดกรองข้อมูลเพื่อวางแผนช่วยเหลือรายบุคคลโดยคำนึงถึงความสมัครใจ",
+      "url": "https://news.google.com/rss/articles/CBMi9wdBVV95cUxOX3RGRU92WURJaXZFMWFESXo1b296Y1hyVFVyaHExY29RMng5NUNBaXp3OThybDNKWVQxcXlDSnhRRmZJckJRYUtUS0duYkZOaG9iU0VYQnlMTUF5UFlIR3haMUlQRTZlS3JzZlBsX2FnTk5oSU9PT0hLUDRHZy1La1dqYmFTdzRORElsZ1hvVlE3MzY5RDR4NVk4SzdXU091U2FlLVRpRXZBdTJia1FtRGpSb252bGR2S0tNQ19SMU5FdldYcE42WXBnY2lMblY2bG9zQXhQUERJbGFZemdBeUc4MlpDNURSYllKYXN6RUVGMnpVV2tPVVZSUGFpRUc0M0MwM0o5VHB6VktZODdOQnBNalI0NVZpaGlmcXpFTjNKYVNJWTE4aXdVY051WTNTNXNXV2JkZEFWWW05N2F1MEV2dmtyZGNuSE1VYzZHQUptd25zaWZNZUY1UWNFNm5DRjYzLTIzUHExbWR0RGdXdTVZRmo5SGpMNGVPc2Z0aVJuWlpTQkR0QlJ6MVV3MjQzb2wwUEk1ZllzWFJlM1VLc3pYN2pUbEJkYmhCODJaaGZmdnF4dTJ0MUM1MVdCZEVjbXp1a19JNGRreXlxQ0JfeWJ4Z29NWXRud1V4SllpZFItUzNIaHBVbFliSkJGOHFIRjNHRmQ1Vkh0OUJFMHMwWkUwbG5fc3BBcnFQekNncXlUUTlQQkFjUG56Ylp5UzN5Vk5JUUI3Rkk4R0phOHNTTi1rdTNIUktKcXFFWVNZY3dXYjlZM0ExLWp3ZmZlU2FiNFplbEJSVl9IVGt5cHByQnNSLU1xaDRIT2RTZl9ha1lWMm9HSjRva2lVeER5cHQ0MUJrTUR4d1E4a0x4MGV0Vmt0MWlxM0MwZ25LOWFXbmllcWViVWJEQW13ZnRhcWVrTnpQa0N4SDYxd1ZiaEh4VVV3bGZGT3lsVUVqdW1XT2NIX0c4SEJmS0hxTWtUdFFGSEV0RGtjSlVmaUFXZExYM080WF80VEpIUTlZZU5PNi0tS0MwVjNUYml6Z3hFbDItcjJNMlFWYzh4MTZJOXBCVHVncXV5VWx5alVJSktWN3dvNjlfZ2VWS3Rocl95S3p5SEhZVThJTmo3RElaSk5aMmRwVTBsdTZlVGRQLXZEbXozazdsbXFvU0czZWZtc1ltbEFGc2IzbXpFempmdkh5YkxBMlFyMEVSTnhuNEstYjgwakxUN1NEVEc1MGIxczRGV2ZpZ2V2TkYydzEwRW1NaWZQak01V0hOTEhUSTlTV09IS0lYSmhUZHRPMXUwMmEzV2NpRlc3T3ltRm1KZl9EZ3BXa0RlRzVsRl9CbTJDN2pQWERsS2Nj?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-09T19:35:25Z",
+      "category": "housing",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีการช่วยเหลือคนไร้บ้านเป็นรายบุคคลในพื้นที่เฉพาะ"
+    },
+    {
+      "id": "97ada383",
+      "title": "พม. ลงพื้นที่คุยครอบครัว “โซล-โมเน่” ฝาแฝด 3 ขวบไลฟ์ขายของ | tvpoolonline.com",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) ลงพื้นที่พูดคุยกับครอบครัวของโซลและโมเน่ ฝาแฝดอายุ 3 ขวบที่ปรากฏในการไลฟ์ขายของ เพื่อติดตามสถานการณ์และดูแลความปลอดภัยของเด็ก",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLR2xpRkJmcVBGMlBOMVhEMDhfT3VKRGRyeE5pSDJmLXlBakhQbldaTWRXcmJBa2huUXM5UDFpYXdUTWJDMEZTT0hndFV6RVdJV1ZVV0lB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-09T16:39:51Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "การคุ้มครองเด็กโดยรัฐ แต่เป็นข่าวติดตามเหตุการณ์เฉพาะราย",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "9ddd56c4",
+      "title": "เปิดผลสรุป พม. ลงพื้นตรวจครอบครัวเม พรีมายา ปมไลฟ์สดหวั่นกระทบวัยเยาว์ | News In Thailand",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) ลงพื้นที่ตรวจสอบครอบครัวของเม พรีมายาเกี่ยวกับการไลฟ์สดที่อาจกระทบต่อเด็กและเยาวชน มีการเผยแพร่ผลสรุปการตรวจสอบ โดยเนื้อหาที่ให้มาจำกัดเพียงหัวข้อ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE93SkZBSnBpelp6a0YyYUZyNzlIenNrSzRlaUpRTWJWRjc1MlFBSnMxcXVZeDdUUi1MOVJ4WUJ1QXI2STNJVHlnSXZ1TDlkZzVUUW9UWkF3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-10T11:00:05Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "การคุ้มครองเด็กและเยาวชนโดยหน่วยงานรัฐ แต่เป็นกรณีเฉพาะราย",
+      "first_seen": "2026-12-08"
+    },
+    {
+      "id": "00769bdd",
+      "title": "พม. เดินหน้ายกระดับสวัสดิการชุมชน 26 จังหวัด ชู “กองทุนสวัสดิการชุมชน” เปลี่ยนการสงเคราะห์เป็นการสร้างโอกาส เสริมพลังชุมชนแก้ปัญหาด้วยตนเอง . วันที่ 9 ธันวาคม 2569 นายนิกร โสมกลาง รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์(รมว.พม.) มอบหมายให้ นายชนินทร์ รุ่งธนเกียรติ ที่ปรึกษารัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เป็นประธานเปิดงานสัมมนาเครือข่ายสวัสดิการชุมชนระดับภาค ภายใต้หัวข้อ “สวัสดิการชุมชนก้าวใหม่ ปรับกลไก เชื่อมพลัง สร้างความยั่งยืน” ครอบคลุมพื้นที่ภาคกลางและตะวันตก กรุงเทพฯ ปริมณฑลและตะวันออก รวม 26 จังหวัด จัดโดยสถาบันพัฒนาองค์กรชุมชน (องค์การมหาชน) หรือ พอช. ณ มหาวิทยาลัยราชภัฏธนบุรี วิทยาเขตสมุทรปราการ . นายชนินทร์ กล่าวว่า รัฐบาลให้ความสำคัญกับการสนับสนุนระบบสวัสดิการผ่านกองทุนสวัสดิการชุมชน ที่สนับสนุนการสมทบงบประมาณ 3 ฝ่าย ได้แก่ ภาครัฐ องค์กรปกครองส่วนท้องถิ่น และภาคประชาชน เพราะโครงสร้างนี้สะท้อนการสร้างความเข้มแข็งจากฐานราก ให้ชุมชนมีกองทุนในการส่งเสริมให้เปลี่ยนจากการรอรับการสงเคราะห์จากรัฐ เป็นการแก้ปัญหาระดับพื้นที่ที่ชุมชนร่วมกันตัด",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ โดย พอช. จัดสัมมนาเครือข่ายสวัสดิการชุมชนระดับภาค ครอบคลุม 26 จังหวัดภาคกลาง ภาคตะวันตก กรุงเทพฯ ปริมณฑล และภาคตะวันออก เมื่อวันที่ 9 ธ.ค. 2569 ที่ปรึกษารัฐมนตรีระบุว่ารัฐบาลสนับสนุนกองทุนสวัสดิการชุมชนที่มีการสมทบงบประมาณจากภาครัฐ องค์กรปกครองส่วนท้องถิ่น และภาคประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMi2wdBVV95cUxQVnZyZlluMWRFakl0WjZ3dktkTk00YnBLYm5FakxWa0YyV1BpTEhBbnBhclhYSGlMalJpZkZ4NW5STmJrZ0QyWkgxU0pnemROZTY3aVF2Z1FFd3pIRFYyWlUwMFpmdFlGd202YUxtT1Zsd2lIUk1TcVRtRjR2RWhYcVJ4V2dENm5Fbm9RaUwwMER4V0k5NkV4Y2NFUy0zdlpIVThLSVNVaVd4Ui15YmZDZUhWVVRCYUNxelJRc21TMC0tRUtwdndWNjEwdWVDX0V2RE1VRElzUUxaVXdIZXNCR1ZHNkw1NkRkNVZLeDV4b1lSWFZnUjgzSkNZc1ExdG9ZeFRqVThCdFN4TkZZTE53OEhuQ213STNhNUxMdjFUbEJRLXlyVzFOdlRjYXJTN2I4a3NSYUNmQkhsenk2M1VSOWNXdGswTTZzV3NUR2FRRFJaN2dET3Bka254dzQ5bmNpdE1VblEtd0hfclBSMHhNMW9ubkwwdzZJMnRLNkFUb1Znc1J3aWNoV0lJamtWYVpjSFlZMTlEVTl6MzFQSFZQQy1pbzhUR24zNE5wZXVaN0dUeUxoUUFZSUpKaXpJMnc1Ujd3ME5BdzNfN2xndlJlWFphMFl5MlRzWVcyd2hEVEJ1TjUybERXYlpmeWRIaUo3empVSk01Qkg5bTFjR3pOdUNOTVdVRHY2ckllMzRNM1BNaGlselVzSjFmak9fVXkxVlFCREpjN3VCU0NwTERMWXRkZFhuSnY0SWZiTE5McDJDZ1dCamVoLXdBSWFSZGIzVTEtUGJ2Q082QW93bE9KNkI3T2RHVHNMYXZ2dUVPTkpUZFBVRWhzNmxTRFRzb0hJZ3NPZWFIbktCSmhaTzlqNGVFTGNxSzNtYzNQd1czb2NmTExpZFFpeXJpV1R4ODM0bFRPSTEweUt5M19WTXB1ZFVNbVMxQTkxTnd0aFZUR3NRRGNtWVUwXzNCbjRGN3ZhaEhaVkJVUndtdUtKdWg1emNhdS1IU0dTVzFObWx0YXFzMmZLSzR0S3FNbjZiVGZoYXhOQUJOS0RqaWJxT29JTzVkOGpyU3NILXVRUGp2aUo3N2pFT3ZYMG5YeGN4V3g3N3NtbVdjZ0UyRE1sazZuVmRJTlN6N2x4OV9IZTZCMWN5LWp5UWFpbDNaYXhnRmt0cEFaYVN1S1hVMm5rTXczaTlNSXlnSDFOM1RsUE1aWU9qV3l4VFNydExkb0xxSWpYbEJaY1FDaTN6dUlLMHNiU2wxdWdPZ2RtMUVweHU0N3Q1SVktY3ZIWS1FN1ZpdF9QdEFpVDJ4X1BVX2c?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-10T03:34:35Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": true,
+      "score": 60,
+      "why": "มาตรการระดับพื้นที่ครอบคลุมหลายจังหวัด แต่เป็นการสัมมนาและแนวนโยบาย"
+    },
+    {
+      "id": "dbdedbe2",
+      "title": "เหตุใด? ยิ่งยากจน รายได้น้อย ยิ่งเสี่ยงโรคอ้วน และ NCDs",
+      "summary": "บทความด้านสุขภาพระบุว่าผู้ที่มีรายได้น้อยมีความเสี่ยงต่อโรคอ้วนและโรคไม่ติดต่อเรื้อรัง (NCDs) มากกว่า โดยเนื้อข่าวเป็นการอธิบายความสัมพันธ์ระหว่างฐานะทางเศรษฐกิจกับสุขภาพ ไม่ปรากฏมาตรการภาครัฐหรือตัวเลขเฉพาะในข้อมูลที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1SajZadG16WDhYZVdGMlVuc0tqOEpmNnVmdE40TldadFdlZDFoUTVMRTFXOVh4alB3UXZoOXZRXzVVWDFzdzFKREFmUXR3NGs5SHA3MDg4NnRzZWQtOHMtNzVzYnVoZ00?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-10T07:36:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับกลุ่มรายได้น้อยแต่เป็นเนื้อหาเชิงความรู้"
+    },
+    {
+      "id": "d0bf8b4b",
+      "title": "UHosNet ติง 'CARE Model' บัตรทองปี 70 ใช้ KPI เดียวทุก รพ. สะท้อนคุณภาพงานได้จริงหรือ?",
+      "summary": "UHosNet แสดงความเห็นต่อเกณฑ์การจ่ายเงินของ สปสช. ปีงบประมาณ 2570 หรือ 'CARE Model' ที่ใช้ตัวชี้วัดเดียวกันกับทุกโรงพยาบาล โดยห่วงว่าการปรับโควตาโดยไม่เพิ่มเงินอาจไม่ช่วยแก้ปัญหาการเงินของโรงพยาบาลที่วิกฤต และตั้งคำถามต่อความสามารถในการสะท้อนคุณภาพงานจริง",
+      "url": "https://www.hfocus.org/content/2026/12/40563",
+      "source": "Hfocus",
+      "published_at": "2026-12-10T04:12:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นเชิงวิชาการต่อการจัดสรรงบบัตรทอง"
+    },
+    {
+      "id": "f525094c",
+      "title": "ร้อง “ประปา” สระแก้ว เก็บเงินโหดช่วงน้ำท่วมเกือบ 5 พัน ขู่ตัดน้ำหากไม่จ่าย",
+      "summary": "ประชาชนร้องเรียนการประปาในจังหวัดสระแก้วเก็บค่าน้ำในช่วงน้ำท่วมเป็นเงินเกือบ 5,000 บาท และขู่จะตัดน้ำหากไม่ชำระ เนื้อหาที่ให้มาเป็นข้อร้องเรียนจากประชาชน ยังไม่มีคำชี้แจงจากหน่วยงาน",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1PY1ZzSUtWa1FsaGRESFlNVlpJbkZsajhmdkRXVTZDVTJOX2JoS2pDUTd5R283Q1ZGQkJESjF0d3ZOekNpaXFfTFVQUkdWMkx0S20xMURQMVctb1RMSG5iTHdQYlR0Zw?oc=5",
+      "source": "77 ข่าวเด็ด",
+      "published_at": "2026-12-09T18:31:05Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "สระแก้ว"
+      ],
+      "eastern": true,
+      "score": 55,
+      "why": "ภาระค่าครองชีพและค่าน้ำประปาหลังภัยน้ำท่วมในพื้นที่"
+    },
+    {
+      "id": "8dc4c772",
+      "title": "ญาติร้องปวีณาช่วย โดนหลอกทำงานรัสเซีย ถูกส่งเข้าค่ายรบยูเครน",
+      "summary": "ญาติของผู้เสียหาย 3 ราย เข้าพบนางปวีณา หงสกุล ที่มูลนิธิปวีณาหงสกุลเพื่อเด็กและสตรี อ.ธัญบุรี จ.ปทุมธานี เพื่อขอความช่วยเหลือ หลังถูกหลอกให้ไปทำงานที่รัสเซียโดยเสนอค่าจ้างสูงถึงเดือนละ 100,000 บาท ก่อนถูกส่งเข้าค่ายฝึกทหารเพื่อไปรบกับยูเครน",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10499248",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-10T09:13:56Z",
+      "category": "employment",
+      "provinces": [
+        "ปทุมธานี"
+      ],
+      "eastern": true,
+      "score": 48,
+      "why": "ปัญหาการถูกหลอกแรงงานข้ามชาติ ไม่ใช่สวัสดิการโดยตรง"
+    },
+    {
+      "id": "7331f302",
+      "title": "CAAT ผนึก 5 สายการบิน มอบของขวัญปีใหม่ 2570 ลดภาระค่าครองชีพประชาชน ตามนโยบายกระทรวงคมนาคม | สวพ.FM91",
+      "summary": "สำนักงานการบินพลเรือนแห่งประเทศไทย (CAAT) ร่วมกับสายการบิน 5 แห่ง จัดโปรโมชันของขวัญปีใหม่ 2570 เพื่อลดภาระค่าครองชีพของประชาชน ตามนโยบายกระทรวงคมนาคม รายละเอียดส่วนลดและเงื่อนไขไม่ปรากฏในข่าวสั้น",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sMUs3dWR2VDZCcGN6MHVDMFJ6LUhkRzlDWEQxckctSEQxWWROT3FYVDFJOHNZc0h2ZVZwclNxcnFLTVBNcTF6LUR6MFI0WE1reUtreXNB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-10T09:25:11Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "มาตรการลดค่าครองชีพแต่ข้อมูลรายละเอียดจำกัด"
+    },
+    {
+      "id": "490207b2",
+      "title": "ขยายการครอบคลุมการชำระเงินดิจิทัลจากเขตเมืองสู่เขตชนบท",
+      "summary": "มีการรายงานการขยายการครอบคลุมการชำระเงินดิจิทัลจากเขตเมืองสู่เขตชนบท ทั้งนี้เนื้อหาข่าวที่ให้มามีเพียงหัวข้อ ไม่มีรายละเอียดด้านมาตรการหรือจำนวนที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE13bWJDZUdlcmtoZXVNLWw0Q2xxRzl3MXdqSkg1bHI1N3ZuVk9XWUVWcktRTnBLczlSY0VCUlRjZWxOQnQtVVFBLThxdzRwTTY4SEgwMmdYcGdLckdVLVFWTWRBWHB1T3hlWFNNVXY1OEhqYkdZaC1FTUVWcG4?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-10T05:40:21Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับการเข้าถึงบริการของประชาชนในชนบท แต่ข้อมูลจำกัด"
+    }
+  ]
+}
