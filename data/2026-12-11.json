@@ -1,0 +1,400 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T16:05:14Z",
+  "window": {
+    "from": "2026-12-10T14:04:35Z",
+    "to": "2026-12-11T16:04:35Z"
+  },
+  "stats": {
+    "fetched": 193,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 14073,
+    "ai_output_tokens": 9027,
+    "cost_thb": 0.22,
+    "runs": 1,
+    "kept": 25,
+    "eastern": 3,
+    "national": 22,
+    "new": 24,
+    "followups": 1,
+    "sources": 20
+  },
+  "items": [
+    {
+      "id": "d3ed0189",
+      "title": "กบน. แจ้งข่าวดี ลดราคา ‘ดีเซล’ ลง 70 สตางค์ มีผล 12 ธ.ค.",
+      "summary": "คณะกรรมการบริหารกองทุนน้ำมันเชื้อเพลิง (กบน.) มีมติปรับลดราคาขายปลีกน้ำมันดีเซลหมุนเร็วธรรมดาลง 70 สตางค์ต่อลิตร มีผลตั้งแต่วันที่ 12 ธันวาคม โดยสะท้อนราคาน้ำมันตลาดโลกที่ปรับตัวลดลงจากสัญญาณผ่อนคลายสถานการณ์ในตะวันออกกลาง",
+      "url": "https://www.khaosod.co.th/breaking-news/news_10500268",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-11T13:08:14Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "ลดค่าครองชีพที่ส่งถึงประชาชนโดยตรงทั่วประเทศ"
+    },
+    {
+      "id": "8fc34ad9",
+      "title": "สมุทรสงคราม เกษตรกรยิ้มได้ ผ่านเกณฑ์รับเงินเยียวยาน้ำท่วม 1,298 ราย วงเงินช่วยเหลือกว่า 13.34 ล้านบาท คาดโอนเข้าบัญชี ธกส.ปลายเดือนนี้",
+      "summary": "เกษตรกรในจังหวัดสมุทรสงครามจำนวน 1,298 ราย ผ่านเกณฑ์รับเงินช่วยเหลือน้ำท่วม วงเงินกว่า 13.34 ล้านบาท คาดว่าจะโอนเข้าบัญชี ธ.ก.ส. ภายในปลายเดือนนี้",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB2TFBiWE15YTAydTRNamUtbnZJdVEyVE5VTVlGLXBsR2cwdUxGYXZFRHc4bjVqTHNkWFVCTWRDVmdnSEswX2lKWi1LWHZyMWs?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-12-11T09:52:57Z",
+      "category": "disaster",
+      "provinces": [
+        "สมุทรสงคราม"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาถึงมือเกษตรกรโดยตรง มีกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "ad450dc7",
+      "title": "สมุทรสงคราม เกษตรกรเฮ! ผ่านเกณฑ์รับเงินเยียวยาน้ำท่วม 1,298 ราย วงเงินกว่า 13.34 ล้านบาท คาดโอนเข้าบัญชีก่อนปีใหม่",
+      "summary": "เกษตรกรในจังหวัดสมุทรสงครามจำนวน 1,298 ราย ผ่านเกณฑ์รับเงินเยียวยาน้ำท่วม วงเงินกว่า 13.34 ล้านบาท คาดว่าจะโอนเข้าบัญชีก่อนปีใหม่",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aa3VPNy05YW9FRGQ3MVpnajhQN2R3Tkd5RTBIOWxzWU9YbEcwSllfSHE4cXBFMldpcVV4TGctSk9yLWdKbzVDWFpYdTFoaGh1VjlELTlHcDlxbmdR?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-11T08:52:00Z",
+      "category": "disaster",
+      "provinces": [
+        "สมุทรสงคราม"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาถึงมือเกษตรกรโดยตรง มีกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "871b45c6",
+      "title": "\"จุลพันธ์\" สั่งตรวจสอบ! ปมโรงงานมอเตอร์ไซค์เลิกจ้าง 188 คน เร่งดูแลสิทธิแรงงาน พร้อมหางานใหม่รองรับ . จากกรณีโลกออนไลน์เผยแพร่ข่าว บริษัท จีพี มอเตอร์ (ประเทศไทย) จำกัด โรงงานผลิตรถจักรยานยนต์ในนิคมอุตสาหกรรมเกตเวย์ จ.ฉะเชิงเทรา เลิกจ้างพนักงานเมื่อวันที่ 9 ธันวาคมที่ผ่านมา . ล่าสุด นาย จุลพันธ์ อมรวิวัฒน์ เปิดเผยว่า หลังทราบเรื่องได้สั่งการให้กรมสวัสดิการและคุ้มครองแรงงาน รวมถึงสำนักงานสวัสดิการและคุ้มครองแรงงานจังหวัดฉะเชิงเทรา ลงพื้นที่ตรวจสอบข้อเท็จจริงและดูแลสิทธิของลูกจ้างทันที . เบื้องต้นพบว่า พนักงานที่ถูกเลิกจ้างมีประมาณ 188 คน ทั้งหมดเป็นลูกจ้างชั่วคราวที่บริษัทเพิ่งรับเข้ามาเมื่อเดือนกันยายนที่ผ่านมา เพื่อรองรับแผนขยายกำลังการผลิต แต่หลังจากนั้นยอดคำสั่งซื้อลดลง บริษัทจึงตัดสินใจปรับลดจำนวนพนักงาน . ส่วนเรื่องสิทธิแรงงาน แม้จะเป็นลูกจ้างชั่วคราวก็ยังได้รับความคุ้มครองตามกฎหมาย โดยรายงานเบื้องต้นระบุว่า พนักงานกลุ่มนี้มีอายุงานต่อเนื่องไม่ครบ 120 วัน จึงไม่มีสิทธิได้รับเงินค่าชดเชย แต่ยังมีสิทธิได้รับค่าจ้างแทนการบอกกล่าวล่วงหน้า . ขณะนี้บริษัทได้จ่ายค่าจ้างและค่าจ้างแทน",
+      "summary": "นายจุลพันธ์ อมรวิวัฒน์ สั่งการให้กรมสวัสดิการและคุ้มครองแรงงานและสำนักงานฯ จังหวัดฉะเชิงเทราตรวจสอบกรณีบริษัท จีพี มอเตอร์ (ประเทศไทย) เลิกจ้างลูกจ้างชั่วคราว 188 คน เมื่อ 9 ธ.ค. ที่ผ่านมา เบื้องต้นพบว่าลูกจ้างไม่มีสิทธิค่าชดเชยเพราะอายุงานไม่ครบ 120 วัน แต่ได้รับค่าจ้างแทนการบอกกล่าวล่วงหน้า และบริษัทได้จ่ายค่าจ้างแล้ว",
+      "url": "https://news.google.com/rss/articles/CBMi0AdBVV95cUxQeUhDdGtwaVp5SVpLeklBOEZfMmNYQUtldVZ3c3ZiSHc3V0tGd01qellBSDFiRXZCM2NXSkFuZGN3Y1Y2a1VBQ1VzUWpBVFY3NXI1cmM1MmhNVnVZSEdKdlEzNmZtOGtQdG44dDVGQnVIRkFvZ1g3V3JSMXJ4YUlKWXl2MEJ6ZDZIU282d1NOYTE2NEphYkdiSEFCbUJ2LVNJdWthUUxPcldXOWU2MlBpWmN5cHJCSWlVcTB5R2piNy1KNlMzYnVVbDM2V1N0RFE4Z1B5c255T3ZWRFdBRXpkbmVUcGRQY21pa2xrOUN0MjhMQ2U2TVlVUTRISEI5UGZ5YkQycDdkZUlMQ1ZadGh0Q3NhZWphcmdzR3NENTNERmxjZVBGRGlONkpMa21JcTA3OXdyaFBnekJKTy1Yb2hwSFhHeUZyWE13aFBMVml6T1BrSG5RUlAzY3BIVUlwdUVGV21QdEtERU9yTzNEQXlyU0F1ZE9JVTJjY2gxWTU2RkJjdXVLSlBoSlFTdEpFaThvT1RhYzJYdERjUzRjNF9kZ09aU2dqYmd5OGsxc2ZBa3hTTWFYMkdraUR0clhFeFR4dG5kc0hhX0tlajJwWTIyQUxYNmswaDFIcEhWdm9mc1Z5UUJqYkFLX29DR0JMRWdKZWZ2cUhvMXUyREJ5bUtCeDhwOWNoMG11c3NSbm9LcDJ3cWhwa25BUGJTNUh6MWY5MkxydFdrd1NDMzJmSU5XQUN6ZXFyVGpSMjZFUWhseGtmZ1dJQ1Qwc25adjdpRGdXeTlfNm0yOEg3MjNRMEtsWGl6VGhxNWlxVEFIRlV2ZkNqeGlOVGlGRm9jeUJtTFJlV2JzeGZKSTZOV3YzbVYwY2VkQ1k3ck5HNU8yOHpiNFlPY1hoYTFvMGxlNzI5RnY5MFdEX3k5UEM2ZmtBSUZKOTJ0SGRfMkw4aVhjVElZTERiOEcyaThrUDkxNkJCLXdIU3BoLThBc0l1WWFmZHQzTDltVXdhOEZVY2lYVmRxd3JUa2VTandWSUlUUEI3ZGp4X1FvQzByR1pXNlhSOXBMUEhXVDVDd1Z6dVRQdWlEZGJDaFlOQjFtQ2Y0LV9DZGY0TWtuaXpXc3loV2dBNE1ISUhDNFBCZHpCT2VEMFhidURiX2hoV05HNUI2U2F3WnJ1V3ZFcHBJYVhTdkw4dmtqcURVcTc1NWxjUUJXaHZRS1ljODJuSXpQZThfY0Nxb2ZCeDBMYzZkMW5SSUJER014ZElzM3p1UXpqb2VPR0tZcElpLUpDR1hIa1p1WURpZWNB?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-11T06:19:34Z",
+      "category": "employment",
+      "provinces": [
+        "ฉะเชิงเทรา"
+      ],
+      "eastern": true,
+      "score": 85,
+      "why": "มีมาตรการช่วยเหลือแรงงานที่ถูกเลิกจ้างจำนวนมาก"
+    },
+    {
+      "id": "34e670b4",
+      "title": "ราชกิจจาฯ เผยแพร่กฎกระทรวงปรับสูตรบำนาญชราภาพประกันสังคม คิดฐานค่าจ้างตลอดช่วงส่งสมทบ เริ่ม 1 ก.ย. 2570",
+      "summary": "ราชกิจจานุเบกษาเผยแพร่กฎกระทรวงปรับสูตรการคำนวณบำนาญชราภาพของประกันสังคม โดยคิดฐานค่าจ้างตลอดช่วงที่ส่งเงินสมทบ มีผลบังคับใช้ตั้งแต่วันที่ 1 ก.ย. 2570",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5uSDVnc01nYW16ekczaEE1ci1zajZIV29MWFV0Q1Y5U2FEWUtjcTVObU54ZUtOeHZjVVNhbUh1Qlg5UE9qTXoyWTJJUkRYcHNpY19OY2hKYm5CSTNJLUlROE93bjBSV3RHUUZUSng2MA?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-10T19:56:52Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "นโยบายสวัสดิการบำนาญผู้สูงอายุมีผลต่อผู้ประกันตนทั่วประเทศ",
+      "first_seen": "2026-12-07"
+    },
+    {
+      "id": "6e26397b",
+      "title": "พณ.คุมค่าครองชีพปีใหม่ สกัดฉวยโอกาสขึ้น ตั้งสายตรวจทั่วประเทศ",
+      "summary": "กระทรวงพาณิชย์จัดตั้งสายตรวจทั่วประเทศเพื่อคุมค่าครองชีพช่วงปีใหม่ และป้องกันการฉวยโอกาสปรับราคาสินค้า เป็นมาตรการคุ้มครองผู้บริโภคในระดับประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjUUVuT1VNMnBUS0FXMGx3clJVX0VyTk9OQWRUUXc4UTJXbDRwV3BqM0tCYlZlNjJhQ1RqSEZsLW93S19zamh1amVXcE4xVGc2dmJRR09sX2Q?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-11T09:21:03Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการระดับชาติที่ส่งผลต่อค่าครองชีพของประชาชน"
+    },
+    {
+      "id": "90cadf20",
+      "title": "สำนักงานพาณิชย์จังหวัดสุรินทร์ จัดกิจกรรม “ไทยช่วยไทย ลดค่าครองชีพ” รอบที่ 3 ครั้งที่ 7 จำหน่ายสินค้าอุปโภคบริโภคราคาประหยัด ช่วยลดภาระค่าใช้จ่ายให้ประชาชน",
+      "summary": "สำนักงานพาณิชย์จังหวัดสุรินทร์จัดกิจกรรม “ไทยช่วยไทย ลดค่าครองชีพ” รอบที่ 3 ครั้งที่ 7 จำหน่ายสินค้าอุปโภคบริโภคราคาประหยัด เพื่อช่วยลดภาระค่าใช้จ่ายของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0taFFLaUUyaDFVRWxHcG9qcUNTWk9JekowZnc2Nkc2WmNydHRyRDFEUXU2QU0zejBVc04zcVgzTjh5WTRxMTFiZ0h6cFRFYUVaSkhoeGI3VGY4cU9fWlp3TnY5VXdmSi1DeGZfTTFzeGF3bzdEa2xv?oc=5",
+      "source": "สำนักงานประชาสัมพันธ์จังหวัดสุรินทร์",
+      "published_at": "2026-12-11T07:15:07Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "สุรินทร์"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดค่าครองชีพระดับจังหวัดที่เข้าถึงประชาชนโดยตรง"
+    },
+    {
+      "id": "777b2e24",
+      "title": "แรงงานไม่ถูกทิ้ง! 5 เสือแรงงานฉะเชิงเทรา รุดช่วยลูกจ้าง 188 คน เตรียมงานใหม่ใน EEC กว่า 681 อัตรา",
+      "summary": "ผู้นำแรงงานจังหวัดฉะเชิงเทราช่วยเหลือลูกจ้าง 188 คนที่ถูกเลิกจ้าง และเตรียมจัดหางานใหม่ในพื้นที่ EEC กว่า 681 อัตรา",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjY0xveVBlcWcwUzNLZGFBR1paQ1JiV1dZX0JsNTJTazZvVkRXbENOeU5HcDNRQzcwc3I0VG94RlZRZFdPcGZib1ZEQXBQOXc?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-11T08:24:40Z",
+      "category": "employment",
+      "provinces": [
+        "ฉะเชิงเทรา"
+      ],
+      "eastern": true,
+      "score": 78,
+      "why": "มีการจัดหางานรองรับแรงงานที่ได้รับผลกระทบ"
+    },
+    {
+      "id": "474cead4",
+      "title": "พาณิชย์ เร่งพยุงราคาสินค้าเกษตร รับมือลำไยล้นตลาด คุมเข้มค่าครองชีพช่วงปีใหม่",
+      "summary": "กระทรวงพาณิชย์เร่งพยุงราคาสินค้าเกษตรเพื่อรับมือปัญหาลำไยล้นตลาด และคุมเข้มค่าครองชีพในช่วงปีใหม่ เพื่อไม่ให้ประชาชนต้องแบกรับภาระราคาสินค้าที่เพิ่มขึ้น รายละเอียดมาตรการเฉพาะเจาะจงไม่ปรากฏในข่าวสั้นนี้",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fSEEteFNSUXV4a1VjYkswdjNKVmxVdTFidmd4aDlPUVNLTzc2ZlVCbVRucVozY1ByR3h5aHNHMVBuS0RQSzJQNlAyVDdWUzBwc1dTZkpFbk9JU2E5?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-11T07:00:14Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการคุมราคาและช่วยเหลือเกษตรกรที่ส่งผลต่อค่าครองชีพ"
+    },
+    {
+      "id": "ea6f6f9b",
+      "title": "‘จุลพันธ์’ สั่งดูแลพนักงาน ‘จีพี มอเตอร์’ ถูกเลิกจ้าง 188 คน",
+      "summary": "รัฐมนตรีว่าการกระทรวงแรงงานสั่งการให้ดูแลพนักงานบริษัท จีพี มอเตอร์ จำนวน 188 คน ที่ถูกเลิกจ้าง",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9FTW5MdEF5aV9uUk91bzM3aGxqVE9jaS1yUDJnZ0dmSm1fTEowQkZVQTJXWUpaQV8xSDBtam91TXRaZGVlQ0JIMkR1dTlYVnVBaERRV0ljS2dvUjY3cWFhSGF5MkhiSDJXYXBaSHB3YTdwc0g4N2ttWWw5YmhFRnc?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-11T06:38:08Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีมาตรการดูแลแรงงานที่ถูกเลิกจ้างโดยตรง"
+    },
+    {
+      "id": "1de3f818",
+      "title": "รวมไทยสร้างชาติประกาศถอนตัวพรรคร่วมรัฐบาล มีผล 11 ธ.ค.69นี้ . พรรครวมไทยสร้างชาติออกแถลงการณ์ประกาศถอนตัวจากการเป็นพรรคร่วมรัฐบาล ตั้งแต่วันที่ 11 ธันวาคม 2569 เป็นต้นไป โดยให้เหตุผลว่า ไม่สามารถผลักดันนโยบายที่เคยให้คำมั่นกับประชาชนได้ตามที่ตั้งใจไว้ ทั้งเรื่องค่าครองชีพ ราคาน้ำมัน และค่าไฟฟ้า รวมถึงมีข้อกังวลเกี่ยวกับบุคคลในฝ่ายบริหารที่อาจเกี่ยวข้องกับกรณีที่มีข้อสงสัยเรื่องความชอบด้วยกฎหมายและการเอื้อประโยชน์ . โดยพรรคระบุว่า การเข้าร่วมรัฐบาลที่ผ่านมา มีเป้าหมายเพื่อผลักดันนโยบายที่ให้ไว้กับประชาชน โดยเฉพาะการแก้ปัญหาค่าครองชีพและปรับโครงสร้างราคาพลังงานให้เป็นธรรม ภายใต้หลักธรรมาภิบาลและหลักนิติธรรม โดยคำนึงถึงประโยชน์ของประชาชนและประเทศเป็นสำคัญ . อย่างไรก็ตาม ตลอดเวลาที่ผ่านมา พรรคได้เสนอแนวทางแก้ปัญหาราคาน้ำมันเชื้อเพลิงและค่าไฟฟ้าที่มองว่าไม่เป็นธรรม แต่ยังไม่ได้รับการตอบสนองมากเพียงพอ จนไม่สามารถแก้ปัญหาได้อย่างแท้จริง ส่งผลกระทบต่อทั้งค่าครองชีพของประชาชนและระบบเศรษฐกิจ ทำให้ประชาชนต้องแบกรับภาระที่หนักขึ้น . นอกจากนี้ พรรคยังระบุว่า มีข้อมูลที่ทำให้เชื่อว่าบุคคลในฝ่ายบ",
+      "summary": "พรรครวมไทยสร้างชาติประกาศถอนตัวจากการเป็นพรรคร่วมรัฐบาลมีผลตั้งแต่ 11 ธ.ค. 2569 โดยระบุว่าไม่สามารถผลักดันนโยบายแก้ปัญหาค่าครองชีพ ราคาน้ำมัน และค่าไฟฟ้าได้ตามที่ให้ไว้กับประชาชน พร้อมกล่าวถึงข้อกังวลเกี่ยวกับบุคคลในฝ่ายบริหาร",
+      "url": "https://news.google.com/rss/articles/CBMi5gdBVV95cUxNYnB3WXlGUXJ6a0d0X0RDMVBNYjk1Z09ZbGJOSGpHUFVnU0JXWmxUTVROWjFUclpUYURKYklBXzNoZzVtQ0ZwN1lMOWNMZzVDMEhNdVBYdzV0VURtMDR3MXRidEQxN1RTbEhLLU9MNDVha2VjMGd5TjluaEtkcDJKRVJHT1dZQmVVVUYwV3pTRVBNZTJ0bFlSMHhzOU55SHN1ZnVJV2pBM0VDN3ZGX21GSE9uaFRUM184Q3Y2NzhxaFhZWkhsVW9CNW5PdVFYalVjNl81U0FZZnA1bnBoT1czaFhBV3BNUXdIWlN5YWFXVWpPUTIzbHlwMDdKZ0NqYmc3dVJMd01zVmlpWGF2aWN3Y3lzT183YVJnMVBBbEZzbWRLMmVCWW5RbXljYU5ONnlfSmt6cHhyV0xkUnlmcENmZWU3bnpCbXphelF2RmUycThiNFZxandVaWJ4R1k2N0pXckFNNXRBLXBNZk4tNU9LRzZqaWx4TlZkb0oycnM2WkpBcGRsaDJwX3JaVUEwUHRZeVFZQ1hDMVI2SktnN2syMERLUnpPNUI1VzVjbnA2TGN4aG01b0pTbk5adE9aWEtWcUlFTzgzWndXVzM5UTFNcTBiWm50LXdjTjhIdWRRTmJIRm5TbUVpQlQ0cmgzV21VQ2dYTTJVX09aMFRkM2tpcWFhSU9YV2tUZDQ4YlJlZlJpR1cyYmxzaXUxU0ZWNUoxMUYwLXFNYWRfZmlzenpSM0ZSeWY5TmdmWjVfWkMxenBQck9xRUlNSmdVUXhHUjEtQUk0UWdwaWlMbGdjdzFJb1I1c0hWNDhCb0tPWmNQcmlsNEhQMVItMlVYLVhkYzZEMHFOMVlfWWJ4N2ZOcENRY3dGYlZIU1F3ZDZpNk5EYm82U25hVWlHNjRnUG5vWm1mLUk5TmxCN0pXMGVOS1JFMlhFUmxUOXAxR3hfQlZKN1JxZDQwS0E5bU1JMnE5SzVzblFYU0wxWjdDZ3FGWE1SV0hVNHJneXM3bDBfS0kyVFc4cTRfdVZhREx1clNJSzgtTkt0a2VXSy1LTGFnR0U3Nkk2OUE3dklfQWhrVkZNZzNrZENZTmVycWduaGp6YUFfaVRmMUtrZjFMLWRuQmJBNFRnSXRxakZsc29QSGpzblR5eUpSc2ZCblNQQ3RyaTB4T0M0V2V1MmJtLXpadll4dkFiWUZQU1BCd01tMUliVV9lQk8tTUxwUVhzazAtaFFmYkZrN29KZDFocUJoNXV6SkhmYkcwcHpVUGt4aGcwU3d4dllBMWpKdHREamY5UnkzbFl2cElFTlViSnJiTndHbUxQa1pNQQ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-11T03:43:31Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เกี่ยวข้องกับนโยบายค่าครองชีพซึ่งกระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "a54e1f58",
+      "title": "“สมาสภ์” ขานรับข้อสั่งการ รมว.แรงงาน ส่งจัดหางานฉะเชิงเทรา ผนึกกำลัง 5 เสือแรงงาน รุดดูแลลูกจ้างย่านเกตเวย์ฯ เตรียมตำแหน่งงานว่าง 681 อัตรารองรับทันที",
+      "summary": "สมาคมภาคแรงงานรับข้อสั่งการของรัฐมนตรีว่าการกระทรวงแรงงาน ให้จัดหางานจังหวัดฉะเชิงเทราประสานความร่วมมือ 5 ฝ่ายดูแลลูกจ้างในพื้นที่ย่านเกตเวย์ฯ โดยเตรียมตำแหน่งงานว่างไว้ 681 อัตราเพื่อรองรับทันที",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE56WU9NcWxiMnI4bjRabE9iUlhIOXJEbTYwc1dQVGlXTUJtNUd4R2tLMlIzOFQ1TUZXdE1lRm5nRDExUVliVmtlaXRiQWdwZ0I4TWpBUzJBaw?oc=5",
+      "source": "thailandplus",
+      "published_at": "2026-12-11T14:10:37Z",
+      "category": "employment",
+      "provinces": [
+        "ฉะเชิงเทรา"
+      ],
+      "eastern": true,
+      "score": 72,
+      "why": "มีตำแหน่งงานและมาตรการดูแลแรงงานในพื้นที่ชัดเจน"
+    },
+    {
+      "id": "f763d3ef",
+      "title": "ประกันสังคม ชวนคนโสด กำหนดผู้รับเงินสงเคราะห์ล่วงหน้า | The Bangkok Insight",
+      "summary": "สำนักงานประกันสังคมเปิดให้ผู้ประกันตนที่เป็นคนโสดกำหนดผู้รับเงินสงเคราะห์ล่วงหน้า เพื่อให้การจ่ายเงินสงเคราะห์กรณีเสียชีวิตเป็นไปอย่างรวดเร็วและถูกต้องตามความประสงค์ของผู้ประกันตน ข้อมูลรายละเอียดเพิ่มเติมไม่ปรากฏในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92NUk4dUpUVTRlT1M3ajY5d3laN0VIOEROVmJJRU1wZkQtbmtBNFRHT1FycHFGVm9KQXVqUlpwU1NTaFZZWC1DdTljY0JpZXVDWU0xTVNR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-11T12:31:50Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการสวัสดิการประกันสังคมระดับประเทศ"
+    },
+    {
+      "id": "849321a9",
+      "title": "เปิดโอกาสให้ประชาชนเข้าร่วมระบบประกันสังคมโดยสมัครใจมากขึ้น",
+      "summary": "รายงานข่าวระบุว่ามีการเปิดโอกาสให้ประชาชนเข้าร่วมระบบประกันสังคมโดยสมัครใจมากขึ้น ข่าวนี้มีเนื้อหาจำกัด ไม่ปรากฏรายละเอียดเรื่องเงื่อนไข อัตราเงินสมทบ หรือวันที่เริ่มดำเนินการ ข่าวต้นฉบับอ้างอิงจากสื่อเวียดนาม จึงควรตรวจสอบกับหน่วยงานไทยที่เกี่ยวข้องก่อนเผยแพร่",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNajRSay02VnZMUHh1Vy1aZzJpY0YwVll6WVdJX0FfRlk5ZmNaYnc0RjM2b21wVFlEdU5aejdGMEtsZzJBa0hhTGZNTFZtdTVpTjBZeTJuQ2dfTGJVb0dma2U4LUZZcUZsbEt5dEs5OWliMGF1MjZLVElab0RRaUZzcWJwb0hsNFRuX0JvVEVYYw?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-11T06:51:10Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการสวัสดิการสังคมที่เกี่ยวกับประชาชนทั่วไป แต่ข้อมูลไม่ครบและอาจไม่ใช่นโยบายไทย"
+    },
+    {
+      "id": "06eb9f94",
+      "title": "เปิดยอดเงินชดเชย \"จุลพันธ์\" แจงปมโรงงานดังเลิกจ้างเกือบ 200 ชีวิต - Tnews",
+      "summary": "นายจุลพันธ์ชี้แจงกรณีโรงงานแห่งหนึ่งเลิกจ้างพนักงานเกือบ 200 คน พร้อมเปิดเผยยอดเงินชดเชยที่ลูกจ้างจะได้รับ ข่าวสั้นไม่ระบุชื่อโรงงานหรือจังหวัด และจำนวนเงินชดเชยรายละเอียดอยู่ในข่าวฉบับเต็ม",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrUFZqcnRGNHBUSEh3eHNKdjZST2RnWGp0Si1Kek1RVWVvYjVyckpDN2l1eFRlbll6UEtRTG9uOFFMNUR1aU5mcjJmU2RQWXF4di1NQ1Vhc0J2RkJvc3c?oc=5",
+      "source": "Tnews - ทีนิวส์",
+      "published_at": "2026-12-11T09:31:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "กรณีแรงงานถูกเลิกจ้างและการชดเชยที่กระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "5d8db184",
+      "title": "เริ่มผ่อนตั้งแต่ของกิน! คนไทยพึ่ง BNPL มากขึ้น เหตุรายได้โตไม่ทันค่าครองชีพ SCB EIC เตือนระวังหนี้พอก",
+      "summary": "ธนาคารไทยพาณิชย์ EIC ระบุว่าคนไทยใช้บริการผ่อนชำระก่อนซื้อ (BNPL) มากขึ้น แม้กระทั่งค่าอาหาร เนื่องจากรายได้เพิ่มขึ้นไม่ทันค่าครองชีพ และเตือนให้ระวังภาวะหนี้สะสม",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNFM4QTE2bFFTdVc1bFBPQk1kS1FJSm45andNc2V6WUpPRkU4NDFVTzdzYkcydmFsb25SM1hUZ1lxRmRLUjk5OHAySEQ4U2VhaWlzVTVJMllUeTN6dGplRjZiSlo5bU80ekJCVk9TejloMk42VE1Jdm9SS2lrR2xWcWt5SUFNYjNFcG0zQzV6Y2M4RWZqdnRpWkpZRnJIekp0bzBoZ2UyUDdTV0ZqSkplazlNWWYxQQ?oc=5",
+      "source": "Forbes Thailand",
+      "published_at": "2026-12-11T04:23:44Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "สะท้อนปัญหาหนี้และค่าครองชีพของประชาชน"
+    },
+    {
+      "id": "c0a5f091",
+      "title": "พช.ขอนแก่น ปั้น “หมอหนี้ชุมชน” อ.บ้านฝาง เสริมทักษะให้คำปรึกษาแก้หนี้ครัวเรือน",
+      "summary": "พัฒนาการชุมชนจังหวัดขอนแก่นฝึกอบรมเสริมทักษะให้ผู้ที่เรียกว่า “หมอหนี้ชุมชน” ในพื้นที่อำเภอบ้านฝาง เพื่อทำหน้าที่ให้คำปรึกษาแก้ไขปัญหาหนี้สินของครัวเรือนในชุมชน ข้อมูลจำนวนผู้เข้าร่วมและระยะเวลาโครงการไม่ปรากฏในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ESDhIY0hxMmNidDBsTGJGcWprLW44TG5jTDRaQnpFdE5lSXB5NHRTUzJXTWd3S0I1Z3FRcEZmN0dBcGpCVWNvZUpwdUJTellMTGJTQndMcFk?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-11T12:35:00Z",
+      "category": "debt",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "แก้หนี้ครัวเรือนระดับชุมชน ขอบเขตพื้นที่จำกัด"
+    },
+    {
+      "id": "d7a8a0a0",
+      "title": "ป่าโมกคึกคัก! ตลาดไทยช่วยไทยรอบ 3 ลดราคาสินค้าสูงสุด 40% ช่วยประชาชนลดค่าครองชีพ",
+      "summary": "ตลาดไทยช่วยไทยรอบที่ 3 ที่ตลาดป่าโมกจังหวัดอ่างทอง มีการลดราคาสินค้าสูงสุดถึงร้อยละ 40 เพื่อช่วยลดภาระค่าครองชีพของประชาชน ข่าวไม่ระบุช่วงเวลาดำเนินการและจำนวนสินค้าที่ร่วมรายการ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE16ZVJaYnE2R1pRMkt2MVBtTDRBWlpoRnlETk1va1lGZlhvTkJIaGRteGRrdWVicE1tQWdTUVB6VnAzLUY0SWJXdmNBdTViRmM?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-11T12:16:02Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "อ่างทอง"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "โครงการช่วยลดค่าครองชีพระดับท้องถิ่น"
+    },
+    {
+      "id": "ea0b8413",
+      "title": "เปิดค่าใช้จ่ายรักษา ‘ผู้ป่วยใน’ ปี 68 ‘บัตรทอง’ เฉลี่ยครั้งละ 18,830 บาท ‘สิทธิข้าราชการ’ 34,386 บาท",
+      "summary": "ข้อมูลค่าใช้จ่ายการรักษาผู้ป่วยในปี 2568 พบว่าสิทธิบัตรทองเฉลี่ยครั้งละ 18,830 บาท และสิทธิข้าราชการเฉลี่ย 34,386 บาท",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iZWl5dExPLXBiRVoyVVRzTTVUdHlsWTl4UXdRVDYzVk1rV242YVRBUk9yOGYwTUo5bGh0N0J3WmdfUUQzaVVsX2RUS0JkZGgzZU16OTJqeUFFR0U?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-11T07:25:59Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อมูลสถิติด้านสิทธิสุขภาพ ไม่ใช่มาตรการใหม่"
+    },
+    {
+      "id": "c4cbd399",
+      "title": "สหพันธ์แรงงานนครโฮจิมินห์จะติดตามการบังคับใช้ค่าแรงขั้นต่ำระดับภูมิภาคตั้งแต่ปี 2027 เป็นต้นไป",
+      "summary": "สหพันธ์แรงงานนครโฮจิมินห์ของเวียดนามจะติดตามการบังคับใช้ค่าแรงขั้นต่ำระดับภูมิภาคตั้งแต่ปี 2027 เป็นต้นไป เนื้อหาเป็นข่าวจากต่างประเทศ ไม่เกี่ยวข้องโดยตรงกับนโยบายของไทย",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSlFuRllRMTRKQVZ2OTVaaGJJWWQwNVRfOExZT2JjYkkxR0ZCaDBycU1FUm1yV0tsVTNBNVFqTkREbVlXVS1GUy15UmNKaE5iZDdBcTctODlUSEpZS1RtTW5Xa3pUZXRnajBQd1NTUElCZ0g1bzlkVlJOYmhEMVhxQXpobkRQYzcxZlpuZUJzUHB5TDB3TjN1SXY5OTh6cjdNWUZEMWYwOXI4UQ?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-10T14:22:20Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับค่าแรงขั้นต่ำแต่เป็นข่าวต่างประเทศ"
+    },
+    {
+      "id": "e5e08032",
+      "title": "สธ.ร่วม สสส.เคลื่อนยุทธศาสตร์ส่งเสริมสุขภาพฯ กำหนดทิศทาง ตัวชี้วัดผลลัพธ์ร่วมกัน",
+      "summary": "ปลัดกระทรวงสาธารณสุขเปิดการประชุมเชิงปฏิบัติการพัฒนาข้อเสนอโครงการ เพื่อขับเคลื่อนยุทธศาสตร์ส่งเสริมสุขภาพและป้องกันโรคร่วมกับ สสส. ผ่านคณะกรรมการบูรณาการฯ ครอบคลุม 6 ประเด็น ได้แก่ เด็กปฐมวัย เยาวชน วัยทำงาน ผู้สูงอายุ เมืองท่องเที่ยว และแรงงานข้ามชาติ โดยมุ่งลดความซ้ำซ้อนและเพิ่มปีสุขภาวะของประชาชน",
+      "url": "https://www.hfocus.org/content/2026/12/40577",
+      "source": "Hfocus",
+      "published_at": "2026-12-11T08:38:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "นโยบายสุขภาพกลุ่มเปราะบาง ยังไม่มีผลเงินโดยตรง"
+    },
+    {
+      "id": "fdf2d56d",
+      "title": "ปี 2027 คลื่นลาออกปะทุ? งานไม่ก้าวหน้า เงินเดือนไล่ค่าครองชีพไม่ทัน",
+      "summary": "บทความคาดการณ์ว่าอาจเกิดคลื่นลาออกจากงานในปี 2027 เนื่องจากงานไม่ก้าวหน้าและเงินเดือนปรับขึ้นไม่ทันค่าครองชีพ เป็นการวิเคราะห์และคาดการณ์ ไม่ใช่ข้อมูลยืนยันจากหน่วยงานรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rMnc0WnBvZUhOSWdOTXo3bXBPYXF4MlFnUjVTQ0trOFhoVXhZY0tzT084bTFSVFdqeUhrMDZpSjREeEVSMzF3TW13c0ZYbGliM0J1N0tPMmJJQlcx?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-11T06:56:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ประเด็นค่าครองชีพและรายได้แรงงาน แต่เป็นการคาดการณ์"
+    },
+    {
+      "id": "d5b98af2",
+      "title": "สมาคมนายก อบต.ฯ เสนอ สปสช. เชื่อมข้อมูลอัตโนมัติ โอนย้ายหน่วยงาน สิทธิรักษาไม่สะดุด",
+      "summary": "สมาคมนายกองค์การบริหารส่วนตำบลเสนอให้ สปสช. เชื่อมข้อมูลอัตโนมัติเมื่อมีการโอนย้ายหน่วยงาน เพื่อให้สิทธิการรักษาพยาบาลไม่สะดุด",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3d1dsSUhjb015MGJWcS1nUGdBRXMxSlljNTBEbUhCT0F4ZmVOTVVJY3ZQNG9tYW85V1lDYm1COGQzUkQ4RWJrQmktdk8xYWJ5VWdoaUxaTm00WEk?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-11T03:40:19Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อเสนอด้านสิทธิบัตรทอง ยังไม่ใช่มาตรการที่บังคับใช้"
+    },
+    {
+      "id": "6bd98f5d",
+      "title": "รายงานพิเศษ – ดีลARTชี้ชะตาเศรษฐกิจไทย เดิมพันที่รัฐต้องต่อรองมากกว่าแต้มภาษี",
+      "summary": "รายงานพิเศษระบุว่าหลังศาลสูงสุดสหรัฐวินิจฉัยเมื่อ 20 ก.พ. 2569 สหรัฐใช้มาตรา 122 เรียกเก็บภาษีนำเข้า 10% จากทุกประเทศ มีผล 24 ก.พ.–24 ก.ค. 2569 และเปิดไต่สวนไทยภายใต้มาตรา 301 จำนวน 2 กรณี ซึ่งส่งผลต่อเศรษฐกิจไทย",
+      "url": "https://www.khaosod.co.th/economics/news_10500177",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-11T13:03:45Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ผลกระทบเศรษฐกิจทางอ้อม ไม่ใช่มาตรการสวัสดิการ"
+    },
+    {
+      "id": "0ef73ec3",
+      "title": "สมาคมพนักงานเทศบาลฯ แนะ สปสช. สร้างเครือข่ายท้องถิ่น รณรงค์ดูแลสุขภาพ–คัดกรองโรค",
+      "summary": "สมาคมพนักงานเทศบาลเสนอให้ สปสช. สร้างเครือข่ายระดับท้องถิ่นเพื่อรณรงค์การดูแลสุขภาพและการคัดกรองโรคให้ประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtRHoxRE5qVXNYTnZMYzNlcjY4dk1iVldTaWJqUlBod1Z0cGhseHliaG1VRFBFNll4ZUk2LVJPNW02bFhHUU5pWlJtWThCcWRHTC1IdWVhaUliZVE?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-11T08:15:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข้อเสนอเชิงนโยบายสุขภาพ ยังไม่เป็นมาตรการที่มีผลแล้ว"
+    }
+  ]
+}
