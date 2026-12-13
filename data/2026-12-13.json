@@ -1,0 +1,251 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T14:10:31Z",
+  "window": {
+    "from": "2026-12-12T12:10:00Z",
+    "to": "2026-12-13T14:10:00Z"
+  },
+  "stats": {
+    "fetched": 160,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 11210,
+    "ai_output_tokens": 6657,
+    "cost_thb": 0.16,
+    "runs": 1,
+    "kept": 15,
+    "eastern": 0,
+    "national": 15,
+    "new": 13,
+    "followups": 2,
+    "sources": 12
+  },
+  "items": [
+    {
+      "id": "140ac40b",
+      "title": "โฆษกรัฐบาลเผยแก้ พ.ร.บ.บัตรทอง ปรับโครงสร้างให้เป็นธรรม รื้อตัวแทน NGO",
+      "summary": "โฆษกรัฐบาลนพ.เอกภพ เพียรพิเศษ เผยเหตุผลที่ต้องแก้ พ.ร.บ.หลักประกันสุขภาพแห่งชาติ โดยเสนอปรับโครงสร้างการบริหารบัตรทองให้เป็นธรรมมากขึ้น ลดอำนาจการบริหารแบบเบ็ดเสร็จของ สปสช. และเปลี่ยนตัวแทนภาคประชาชนที่มาจากองค์กรพัฒนาเอกชน (NGO) ในบอร์ด โดยเสนอให้มี คณะกรรมการร่วมระหว่าง สปสช.และหน่วยบริการ",
+      "url": "https://www.hfocus.org/content/2026/12/40593",
+      "source": "Hfocus",
+      "published_at": "2026-12-13T07:19:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "การแก้กฎหมายระบบบัตรทองซึ่งส่งผลต่อผู้มีสิทธิทั่วประเทศ"
+    },
+    {
+      "id": "16733440",
+      "title": "รมว.สธ.ชูกลไกเข้าถึงยาต่อเวทีโลก สร้างความเป็นธรรมให้คนไทย พร้อมเผยแผนผลิตวัคซีนภายในปี 73",
+      "summary": "รัฐมนตรีว่าการกระทรวงสาธารณสุขชี้แจงกลไกเข้าถึงยาของไทยในเวทีโลก มีความร่วมมือกับกระทรวงพาณิชย์ เพิ่มทางเลือกให้ผู้ป่วยซื้อยานอกโรงพยาบาลจากโรงพยาบาลเอกชนกว่า 300 แห่งและร้านยา 3,400 แห่ง ลดค่าใช้จ่ายได้กว่า 3.2 หมื่นล้านบาท สปสช. เพิ่มอำนาจต่อรองราคายา วัคซีน และเวชภัณฑ์ จะเพิ่มอีก 40 รายการ ประหยัดงบ 2,600 ล้านบาทต่อปี และมีแผนผลิตวัคซีนภายในปี 2573",
+      "url": "https://www.hfocus.org/content/2026/12/40591",
+      "source": "Hfocus",
+      "published_at": "2026-12-13T04:51:21Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการลดค่าใช้จ่ายด้านยาที่มีตัวเลขการประหยัดชัดเจนและส่งผลต่อประชาชน"
+    },
+    {
+      "id": "ef464083",
+      "title": "ออมสินแบงก์แรก ขานรับนโยบายคลัง เดินหน้าโครงการ “ปิดหนี้ไว ไปต่อได้” โอนหนี้เสียกว่า 1 แสนบัญชี มูลค่ากว่า 2,000 ล้านบาท | The Better",
+      "summary": "ธนาคารออมสินเป็นแห่งแรกที่ดำเนินโครงการ “ปิดหนี้ไว ไปต่อได้” ตามนโยบายของกระทรวงการคลัง โดยโอนหนี้เสียกว่า 100,000 บัญชี มูลค่ารวมกว่า 2,000 ล้านบาท โครงการนี้มุ่งช่วยลูกหนี้ให้กลับมาดำเนินชีวิตและประกอบอาชีพได้ต่อไป",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9icGlkTDJjYmk2ZGxQbXdmR2UtNmdkNHVEYmlwTVlwc1lmNVFvTnRxR1pKdUpPSXp3SFJDb0lidTRaZ2ZFb2tITVhJZE5KWHhxMjk1WGR3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-12T16:13:31Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการแก้หนี้เสียที่มีผลต่อลูกหนี้จำนวนมาก มีตัวเลขชัดเจน",
+      "first_seen": "2026-12-10"
+    },
+    {
+      "id": "78bc7098",
+      "title": "'ไอซ์' เผย กยศ.ปี 70 จ่อขาดงบ 7,000 ล้าน หวั่นเด็กหลุดระบบการศึกษา",
+      "summary": "นายไอซ์ เผยว่ากองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) ในปี 2570 คาดว่าจะขาดงบประมาณประมาณ 7,000 ล้านบาท โดยมีความกังวลว่าเด็กอาจหลุดออกจากระบบการศึกษา",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PU3RtUl9UcXlNRXFjU1JoMHBCbTd6bnIzTF9lV0NNa0hlb1ZpZFhMVGoxVW55SkhOYzNOOUtqdmpEdXExRjcwVUxZWFNjYy1BQ1NxdGRMYlI3T0JoWEE?oc=5",
+      "source": "CH3Plus.com",
+      "published_at": "2026-12-13T08:24:00Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ผลกระทบต่อการเข้าถึงการศึกษาของนักเรียนทุนกู้ยืมทั่วประเทศ"
+    },
+    {
+      "id": "c24a9bee",
+      "title": "‘พม.–ศธ.’ ผนึกกำลังลงพื้นที่แม่สอด จ.ตาก เร่งแก้ปัญหาความเหลื่อมล้ำทางการศึกษา ชูการเชื่อมโยงฐานข้อมูลเด็กกลุ่มเปราะบาง สร้างความมั่นคงของมนุษย์อย่างยั่งยืน . วันที่ 12 ธันวาคม 2569 นายนิกร โสมกลาง รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์และคณะ พร้อมด้วย ผศ.ดร. ลิณธิภรณ์ วริณวัชรโรจน์ ผู้ช่วยรัฐมนตรีว่าการกระทรวงศึกษาธิการ ลงพื้นที่อำเภอแม่สอด จังหวัดตาก เพื่อติดตามสถานการณ์และหารือแนวทางการยกระดับคุณภาพชีวิตของประชาชนในพื้นที่ชายแดน โดยมุ่งเน้นการบูรณาการความร่วมมือระหว่างสองกระทรวง เพื่อสร้างความมั่นคงของมนุษย์และลดความเหลื่อมล้ำ โดยเฉพาะในกลุ่มเด็กและเยาวชน ผู้สูงอายุ คนพิการ และกลุ่มเปราะบาง . จังหวัดตากเป็นพื้นที่ชายแดนที่มีความซับซ้อนทั้งในมิติเศรษฐกิจ สังคม การศึกษา และสถานะบุคคล โดยข้อมูลตัวชี้วัดความมั่นคงของมนุษย์ (CHSI) ประจำปี 2569 ของกระทรวง พม. สะท้อนสถานการณ์ที่น่าห่วงใย โดยเฉพาะมิติด้านการศึกษา ซึ่งจังหวัดตากอยู่ในอันดับที่ 77 ของประเทศ ขณะเดียวกันยังเผชิญความท้าทายด้านการค้ามนุษย์ สุขภาพ และที่อยู่อาศัย ซึ่งจำเป็นต้องเร่งแก้ไขอย่างบูรณาการ . ดร.ลิณธ",
+      "summary": "รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ พร้อมผู้ช่วยรัฐมนตรีว่าการกระทรวงศึกษาธิการ ลงพื้นที่อำเภอแม่สอด จังหวัดตาก เมื่อวันที่ 12 ธันวาคม 2569 เพื่อหารือการบูรณาการสองกระทรวงในการลดความเหลื่อมล้ำทางการศึกษา เชื่อมโยงฐานข้อมูลเด็กกลุ่มเปราะบาง และยกระดับคุณภาพชีวิตกลุ่มเด็ก ผู้สูงอายุ และคนพิการ จังหวัดตากอยู่อันดับที่ 77 ของประเทศด้านการศึกษาตามดัชนี CHSI ปี 2569",
+      "url": "https://news.google.com/rss/articles/CBMihghBVV95cUxNLW5VUnNRaGZoS3V0OFNHZkRuRjBsTmhYWXFEb2locTdUcnVTMjUxVXFxenJzVjY4Tm5SMVo3Ym5uSmlEUHVoNFU2X3M2am1TUEo0WVpIdTFmVWItNU9VTlJHMDhZSWRJZEZfT3J0T3FPbTdia3V0c2RLU0JGSmRvMEtZTnkxNnA0U3FQa2NGZVZrZnNpcDNfNk1fX2huOXVqMDBVQU1hd0tqRE1ZX1hQZWJNY1RLV0FDMHZfeURtWUpQRjJoYkhQWVdEUmhOcmNDSHA3TXNaSU1GaEpBQlFpRWFzN1pCeVQ0czZWMnFBdG5QVm9yRTkyWjI4TlVtRTZvbnpORGREbHk1YldzMi1GZDVySnBuaDJKSDhocXRDWm93UVAwVkRSOWVDd1p0U3hSMzBlYlpSRTR5MGZfODhISlBJT0tMd1dzakYxSDJaZE9MY2dzWDRSRVM2Y2k3YWZ0b1p2TkdiV3pwRWw3bzJiU2NRTGJtZzlyQzNucjVwMng4Nm1lZ1VTMG9UNzgyOTc3NU9YYjhNR1lza2tIU1pjVW9tcDR0NUYyT1J4Z2dfSkU1VXpDTHdvY0FsU25qSm5fdHNHM3BMc3ExMnAxLXlWX3VVN2FPeVlNekdvdHM2ZTd0bENwaE1jMndPSzFtY1lnZU1kWjk4S1hrbDVxeEVkU1VveHNXdUJLMlZmbnJZeTBNdzZpd0JhSDJONlVKMGV2ZGhWaWFnNDBxZ09BcW92Q2dHdUtSNVk5aWdYN3pvcmNKZ0JQVE9EaTdIMmZwSXBtdE9FMHpyT3FmY1VSZUlxMkNHQkRNZmlsM0lFektHNFlST3lLazhSN2F4QU5tdWl6WjVJWWlFalROVFhyQkhWb0hyVnJqcnBWODRlSm1JV0pQYmJxcGUxeWdxVGpDMXlRTmlLLWx1QTAtcDFUTUwzSjl4UzFpQlFWcWt4YldUSWt2VWg5QnJNeURQdkVoUnRPRXBkbURpYldKQ3pGNGVZdHFIMk9udUdsb0NuM2pkQXJ3NUh0bmpFQS1FNG16aWxsVGowVC1rdDRqX1hFaUo0NXJaN2g0LWxxdnpZTl84aGdfQ3luVVd6SUVMU3YzdzRaYlk2aWNjcFU2ZENDb3E3a3NLUTlsTU1sQm9pSHNPcTBKaFNjSGNKWFM4NFpmTFk2YURFZTZkZVpMQzl3VG9qYnV5VUZhcm4tWkxzYXhFc1pHcGE2dWg1djYtUVowNUVWRUFvUFlieXdpbU9GNmd4OEVBLUFrVkpTZmtuQW03allhbXkxVHY3ZVNlbzdRNE9PbmsxMFJld1ZmOHROWHl3Z0plOEZxSzkyWE9yUThZaXk3SjNmbHhJRFRFdFlHckl6MlpIcHlR?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-13T02:51:25Z",
+      "category": "education",
+      "provinces": [
+        "ตาก"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "นโยบายบูรณาการลดความเหลื่อมล้ำในพื้นที่ชายแดนที่มีผลต่อกลุ่มเปราะบาง"
+    },
+    {
+      "id": "d4cc3299",
+      "title": "ผู้ว่าฯ แบงก์ชาติเปิด 3 ภารกิจหลักปี 2570 แก้หนี้ครัวเรือน พลิกสินเชื่อ SME ให้เป็นบวก ยกระดับกำกับ Non-Bank",
+      "summary": "ผู้ว่าการธนาคารแห่งประเทศไทยแถลงภารกิจหลัก 3 ประการสำหรับปี 2570 ได้แก่ การแก้ไขปัญหาหนี้ครัวเรือน การปรับสินเชื่อ SME ให้ขยายตัวเป็นบวก และการยกระดับการกำกับดูแลผู้ประกอบธุรกิจ Non-Bank ข่าวไม่ได้ระบุมาตรการหรือวงเงินโดยละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16VXZ0NUl4ZEVRMzRtaXJ2LUowUnpHUGhmSTBhV1pMaWQ1YmtybFF4c1ZmYnN2R2VfakJjQ0hUUFhxVi0yYkZJejFfcFBKNU84cS1wSExZME9Id1JlV0lpeFlCOElKTUk?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-12T15:12:35Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "แผนแก้หนี้ครัวเรือนที่กระทบประชาชนโดยตรง",
+      "first_seen": "2026-12-04"
+    },
+    {
+      "id": "6492d3c2",
+      "title": "การเคหะแห่งชาติ จัดโปรลดค่าเช่าที่พักอาศัย สูงสุด 50% เป็นของขวัญปีใหม่ 2570",
+      "summary": "การเคหะแห่งชาติจัดโปรโมชันลดค่าเช่าที่พักอาศัยสูงสุดร้อยละ 50 เป็นของขวัญปีใหม่ 2570 สำหรับผู้เช่าที่อยู่อาศัยของการเคหะ ข่าวไม่ระบุระยะเวลาและเงื่อนไขการสมัครโดยละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VeXg5RjBEdmt1bnpxMGp2WVUzNEhaWVltVm9ORDNkUV9RbVFYV2w2RVpkbW12WmhHSGF2WUlmNThSZmhEUjFrUHZ0NU5pNE5oOUlqbmh6MzVTcHY0dGpxcERjRy1QRVpWMWJaSktMa2t0QVk?oc=5",
+      "source": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-12-13T08:00:21Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "มาตรการลดค่าเช่าที่อยู่อาศัยสำหรับผู้มีรายได้น้อย"
+    },
+    {
+      "id": "e9f04675",
+      "title": "อนุสรณ์ ชงจัดสรรงบตามความต้องการนักเรียน-นักศึกษา เทเงินให้กยศ.เพิ่ม แก้วิกฤตเด็กหลุดจากระบบ",
+      "summary": "นายอนุสรณ์เสนอให้รัฐบาลจัดสรรงบประมาณตามความต้องการของนักเรียนและนักศึกษา และเพิ่มเงินให้กองทุนกู้ยืมเพื่อการศึกษา (กยศ.) เพื่อแก้ปัญหาเด็กหลุดจากระบบการศึกษา ข้อเสนอนี้ยังไม่ระบุวงเงินหรือระยะเวลาดำเนินการ",
+      "url": "https://www.matichon.co.th/politics/news_6012969",
+      "source": "มติชน",
+      "published_at": "2026-12-13T11:38:51Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ข้อเสนอเพิ่มงบช่วยเหลือการศึกษาของนักเรียนยากจน"
+    },
+    {
+      "id": "f4400433",
+      "title": "ผ่าเงินเฟ้อปี’70 น้ำมันขาลงสวนราคาอาหาร เอลนีโญกดดันค่าครองชีพครึ่งปีแรก",
+      "summary": "บทวิเคราะห์ภาวะเงินเฟ้อปี 2570 คาดว่าราคาน้ำมันมีแนวโน้มลดลงและสวนทางกับราคาอาหาร ขณะที่ปรากฏการณ์เอลนีโญอาจกดดันค่าครองชีพในช่วงครึ่งปีแรก ข่าวให้ภาพแนวโน้มโดยไม่มีตัวเลขการคาดการณ์ที่ยืนยันได้",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE80a180TW1ubWxGcVQyYVJmQWVHOE4tcjJaZThwZ3VDUmxWSGtrb3JENEI5dFZCZEt4d28tSnkzV2ZVRHdOQTNCMlJWYWxBSDN6VmpuaXFOX1pidW9y?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-13T06:49:05Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "แนวโน้มค่าครองชีพที่กระทบครัวเรือนรายได้น้อย"
+    },
+    {
+      "id": "c5996fa7",
+      "title": "“ปิยะรัฐชย์” เปิดงาน “Kickoff เกษตรปลอดเผา บ้านเฮาปลอดฝุ่น” หนุนเกษตรกรไถกลบ",
+      "summary": "นายปิยะรัฐชย์เปิดงาน Kickoff เกษตรปลอดเผา บ้านเฮาปลอดฝุ่น ส่งเสริมให้เกษตรกรไถกลบเศษวัสดุการเกษตรเป็นปุ๋ย เพื่อลดต้นทุนการผลิตและลดฝุ่น PM2.5 โดยมีเป้าหมายคืนอากาศสะอาดให้ประชาชน",
+      "url": "https://www.thairath.co.th/news/politic/2978111",
+      "source": "ไทยรัฐ",
+      "published_at": "2026-12-13T13:48:20Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "มาตรการส่งเสริมเกษตรกรที่เกี่ยวข้องกับต้นทุน แต่ยังไม่มีการช่วยเหลือเป็นเงินโดยตรง"
+    },
+    {
+      "id": "d992bda5",
+      "title": "สมาคมลูกจ้างประจำ อบจ. แนะสปสช.ทำงานเชิงรุกร่วม อปท. ดูแลสุขภาพบุคลากรตั้งแต่ก่อนป่วย",
+      "summary": "นายกสมาคมลูกจ้างประจำ อบจ. สนับสนุนให้ สปสช. ร่วมกับองค์กรปกครองส่วนท้องถิ่นดำเนินงานเชิงรุก ชวนข้าราชการและลูกจ้างประจำตรวจคัดกรองโรคเรื้อรังและมะเร็งตามสิทธิ พร้อมติดตามผลหลังการตรวจ เน้นการดูแลสุขภาพก่อนป่วย",
+      "url": "https://www.hfocus.org/content/2026/12/40594",
+      "source": "Hfocus",
+      "published_at": "2026-12-13T07:51:09Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "มาตรการคัดกรองสุขภาพเชิงรุก แต่กลุ่มเป้าหมายเป็นบุคลากรภาครัฐ"
+    },
+    {
+      "id": "96460a29",
+      "title": "สมาคมลูกจ้างประจำ อบจ. หนุน ‘สปสช.’ ร่วม ‘ท้องถิ่น’ ดูแลสุขภาพบุคลากรตั้งแต่ก่อนป่วย",
+      "summary": "สมาคมลูกจ้างประจำ อบจ. ให้การสนับสนุนแนวทางที่ สปสช. ร่วมกับองค์กรปกครองส่วนท้องถิ่นดูแลสุขภาพบุคลากรตั้งแต่ก่อนเจ็บป่วย โดยเน้นการป้องกันและส่งเสริมสุขภาพ ข่าวนี้ระบุเพียงท่าทีของสมาคม ไม่มีตัวเลขงบประมาณหรือกำหนดการที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DUkNpaUwzSFJTRUV6NlJodTBES0ZEMVg3REJoN0MzZmxKY2xhTVp3NWlhR0U5SUtWUC10T0FKdHlZWTB5MFJQSW1ZQ0xMMjZVbjh5aER2enFBaDQ?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-13T11:22:26Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อเสนอด้านสุขภาพระดับท้องถิ่น ยังไม่มีมาตรการเป็นรูปธรรม"
+    },
+    {
+      "id": "f9209400",
+      "title": "Ch7HD. . ประชุมวิชาการ UHC 2569 ยกระดับหลักประกันสุขภาพถ้วนหน้าผ่านการมีส่วนร่วม | หนทางพารวย . ดูรายการ หนทางพารวย ย้อนหลังได้ที่ : https://www.ch7.com/th/variety/honthangpharuai/ . ติดตามรายการ หนทางพารวย ทุกวันเสาร์-อาทิตย์ เวลา 06.45-07.00 น. ทาง #ช่อง7HD #กด35 . #CH7ON #ออนทุกที่ทุกเวลา #AlwaysON #Ch7HD #หนทางพารวย #สปสช #NHSO #สิทธิบัตรทอง #สำนักงานหลักประกันสุขภาพแห่งชาติ",
+      "summary": "รายการโทรทัศน์หนทางพารวยเผยแพร่เนื้อหาประชุมวิชาการ UHC 2569 ว่าด้วยการยกระดับหลักประกันสุขภาพถ้วนหน้าผ่านการมีส่วนร่วม โดยเป็นเนื้อหาโปรโมตรายการ ไม่ปรากฏตัวเลขหรือมาตรการเฉพาะ",
+      "url": "https://news.google.com/rss/articles/CBMisgdBVV95cUxPV3FtUXg2MWRHTW1INVNnN3JXNlhQWjlSc2wwUlNsVWVSQmdrNUFVLXhnQkR4NGZYRms3OWdUcE9PRTNzSzljZ3hDNnAzb09XcXVZRUJqVDk2dTM3dUJqSmtxQlZNcy1GSS12U0JRQWdZX1NvTnNDQ19VSkNNOTVSVHJFVzQ5b3M2dE12b2tqcXZDaThRRUVWUDdSVWlkMEdmNjhpUFRaWWdRV2lTckJWMmdBU1lxNHNncG9NM0hRTVdrR0t4bmNkMDRYd1ZpN2xSbnBVa0ZnclpoRkRnMkxyT3ZabVY4SmhCR0ZpeG5LRUpiTUdia1ZlODd5WE1GOVV3S1ZyRmx0WlhyTlRJNHBoVFY0OEoxaXNjWElrTGVrdmJOTndtdHI0c2JrS1l6cnFhWU5ibFJockVvYm9yQVNDeGlpNmZtU3lkejRRby1GR0tIenFUeHRjQ0FRYzFEMWF2SWpnMS1PblVNalREOFU3b2NDczFLcnBvX2ttd2FyMzhCeEg3Q0UtOFFhclV0Q2tCdGhfdlV4UEM2UnViSEhRclFDYU93X05aLU1OTzFFRjNCd1c4MDRBWS1fVXpkeGFfRXhydXVFYXFYZGpLc1VqNlZNZ2N2WXJKZGpjbHUtcHpraC01WGl6N2JJNlUzWHJXNTg5TFJyVHBPc0YzSkhxQUVzS0IxbUVmUGN6eTBhT2VKTjVaVk8zTFBRcmdmdHIzWVBadm9UclcybE4wT09teVNsY1VWdl80YkRRb01HTjQ0SFRIaXZNUlZZZ2NxTjJFcDhHOHBJMmFrQjFHVGNtSVhma2xnSDFrZWt1MU90aWZEemppUXg1RFB4c181eHJWRVZQTlREbDhiVE9KQXBtbm12Smk2UzZrbWRlTHFqZXpTUVJEUWtuQ3F5T2pJZVpvLTRUR3ZWVHZMbWlQR1RqYnRDTjBFM0FmM25UcDB3NkVKRGpjbF9aWnV3YUFFdE95OU0xc2t4eVg0MmhHSWlRbG5abGdrdHk5TmxRODcxRFltQjlDc0p4akp5ZVIyZEtDdkkzQlFvVGNlbHpZdDZ2XzBhN0F6QzhEWjMxbFlKSkcxWXZFX1JJMjBybkVvM3RTSFdDakd3bWtoMXJlcWdpbDlSbWduRnhPRzhGSWMwSkxZalB4NjVuWWhWN0U5N3dyQkxqc3ROV2lKSmRlbTRiU0Vwa0pxZTU1dkRHV093UDUxS3VTd1V4Zk80SnJJTGhuOEozY012VmZtRUdZOHhuWVR3?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-13T00:15:56Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับสิทธิบัตรทองแต่เป็นเนื้อหาประชาสัมพันธ์ทั่วไป"
+    },
+    {
+      "id": "269b4db8",
+      "title": "สถานการณ์แรงงานประจำสัปดาห์ 7-13 ธ.ค. 2569",
+      "summary": "ประชาไทเผยแพร่รายงานสถานการณ์แรงงานประจำสัปดาห์ระหว่างวันที่ 7-13 ธันวาคม 2569 ซึ่งสรุปประเด็นด้านแรงงานในรอบสัปดาห์ เนื้อหาที่ให้มาเป็นเพียงหัวข้อ ไม่มีรายละเอียดตัวเลขหรือมาตรการ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DTWotbTRzcUJSaS0yTXhWMTZIckwxbG9rUk1vbkZvQkh6d1kzdFdTRk81ejZaTC1kV09xQlBqcVNKVlpsaXNJMFp0Rzd3eEJTTTB3T2g0TQ?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-12-13T02:48:46Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข่าวด้านแรงงานทั่วไป ข้อมูลในเนื้อหาจำกัด"
+    },
+    {
+      "id": "a923a264",
+      "title": "ดานัง: โครงการบ้านจัดสรรสำหรับผู้มีรายได้น้อย ในพื้นที่อาคารชุดหมายเลข 5 โซน B มีราคาขายเกือบ 22 ล้านดง/ตารางเมตร",
+      "summary": "ข่าวจากเวียดนามระบุโครงการบ้านจัดสรรสำหรับผู้มีรายได้น้อยในดานัง อาคารชุดหมายเลข 5 โซน B มีราคาขายเกือบ 22 ล้านดงต่อตารางเมตร โดยข่าวไม่เกี่ยวข้องกับประเทศไทย",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZDRXbUFCRURnRmthbjBxeWdiNElITmJGVGRxci1sU2FzVUtnekx2elBHd0lkRjhFMlRaMnEyVGVPT0pNU01ZbHJxX0NrVW1NMzFDT1JLdnlyV3Rudlk2ZENNRG4zMVpBQ1l2ZXJxazdaRndiNi1saDE0TDdnQlBKenh1U21lVVRxdlprV2NkS0x4LUctZzhkZnFIX01zNG5aRU5GdHh0WQ?oc=5",
+      "source": "Vietnam.vn",
+      "published_at": "2026-12-12T22:13:34Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับที่อยู่อาศัยผู้มีรายได้น้อยแต่เป็นข่าวต่างประเทศ"
+    }
+  ]
+}
