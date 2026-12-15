@@ -1,0 +1,640 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-15T20:01:11Z",
+  "window": {
+    "from": "2026-12-14T18:00:09Z",
+    "to": "2026-12-15T20:00:09Z"
+  },
+  "stats": {
+    "fetched": 187,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 18863,
+    "ai_output_tokens": 14915,
+    "cost_thb": 0.34,
+    "runs": 1,
+    "kept": 41,
+    "eastern": 2,
+    "national": 39,
+    "new": 40,
+    "followups": 1,
+    "sources": 23
+  },
+  "items": [
+    {
+      "id": "6b03919c",
+      "title": "คลังแจ้งผู้ได้สิทธิบัตรสวัสดิการแห่งรัฐ ปี‘69 ยืนยันตัวตนภายใน 12 ม.ค. 70-เลือกใช้สิทธิได้ 2 ช่องทาง",
+      "summary": "กระทรวงการคลังแจ้งผู้ได้สิทธิบัตรสวัสดิการแห่งรัฐ ปี 2569 ให้ยืนยันตัวตนภายในวันที่ 12 มกราคม 2570 และสามารถเลือกใช้สิทธิได้ 2 ช่องทาง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5JOVVBdVc0Y1RkbXNFRlNhNkx3TXc1ZW5OMTJKTGhSYjBLOTExZmV0azJ5Wmdra0dYSndQU3RGT0JHWThKYzVTX2hYZVBBZEpFYWxxX0JCRHVOckU?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-15T04:10:27Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "สิทธิสวัสดิการแห่งรัฐ มีกำหนดเส้นตายชัดเจน"
+    },
+    {
+      "id": "65d4e48d",
+      "title": "9 จังหวัด รับเงินเยียวยาน้ำท่วม 2569 เข้าบัญชี 15 ธ.ค. 69 รวม 1,712 ครัวเรือน",
+      "summary": "เงินเยียวยาอุทกภัยประจำปี 2569 จะเข้าบัญชีผู้ได้รับผลกระทบใน 9 จังหวัด เมื่อวันที่ 15 ธ.ค. 69 รวมทั้งสิ้น 1,712 ครัวเรือน ข่าวไม่ระบุชื่อจังหวัดทั้ง 9 แห่งและจำนวนเงินต่อครัวเรือนในเนื้อข่าวที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yUFFENEpzOWZpRWoxZmtXN2xTS2FTRDBnc0s1OFAyckU2T0pMbzdDbXBzN05FQ0VlVmFVazl1Wjg5aEFSNzk5Y1d1X3Q?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-15T06:00:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เงินเยียวยาเข้าบัญชีประชาชนจริง ระบุจำนวนครัวเรือนและวันที่ชัดเจน"
+    },
+    {
+      "id": "6244db57",
+      "title": "แจกเงินชาวบ้าน 9 จังหวัด วันนี้โอนเงิน 9,000 กับ 5,000 เยียวยาน้ำท่วม",
+      "summary": "มีการโอนเงินเยียวยาผู้ประสบอุทกภัยให้ประชาชนใน 9 จังหวัด ในวันนี้ โดยอัตราเงินที่ระบุในข่าวคือ 9,000 บาท และ 5,000 บาท ข่าวไม่ระบุว่าแต่ละอัตราใช้กับกลุ่มใด",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE15em5qcEVMaW1kM1dMWk9RY2Yyamp0SFhRV1pNVTU2TGFiT1Y1TXg5OENNOG0tZFRsODdoZVk0YVpaUWxvNF9lclVxOFJDWkZCVWE4dFZFcjB3YnFPY242OUpyR2kyZw?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-15T04:41:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินช่วยเหลือเยียวยาอุทกภัยโอนถึงประชาชนจริงและมีจำนวนเงินที่ระบุ"
+    },
+    {
+      "id": "91ab2bb2",
+      "title": "“วิโรจน์” เปิด 4 ข้อกังวลแก้ พ.ร.บ.บัตรทอง หวั่นเปิดช่องร่วมจ่าย ลดสิทธิประชาชน ชวนค้านก่อน 23 ธ.ค.",
+      "summary": "นายวิโรจน์เปิดประเด็นข้อกังวล 4 ข้อต่อการแก้ไข พ.ร.บ.บัตรทอง โดยเฉพาะการเปิดช่องให้มีการร่วมจ่ายซึ่งอาจลดสิทธิประชาชน และเรียกร้องให้คัดค้านก่อนวันที่ 23 ธันวาคม",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Oczd5dXJwTkYtaVVRQVVRNXNrZ1piMGpJdy02eGtjYTBxZFYxUGZYYUxWZkJjcU5YaXlocXdDeFoyRjlQanFMWjNVTXBtdlFqdWVXNVl5Tm1VVF9WMjJKXw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-14T19:31:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "กระทบสิทธิการรักษาพยาบาลและมีกำหนดเวลา"
+    },
+    {
+      "id": "7e39124d",
+      "title": "บอร์ดประกันสังคม เคาะงบ 674 ล้าน คุม 5 รายการจ่ายแค่ 1 ไตรมาสก่อน",
+      "summary": "บอร์ดประกันสังคมเห็นชอบงบประมาณ 674 ล้านบาท และกำหนดควบคุมการจ่ายเงิน 5 รายการให้จ่ายเพียงหนึ่งไตรมาสก่อนหน้า ข่าวระบุเพียงเท่านี้ รายละเอียดเพิ่มเติมของแต่ละรายการไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XM0N4N1lkTFZFVklfZ1RUWkhxZ19tY2gyT25raHZtUGRHZEFMWEtCQmUxQldSYURzcTVvVkZnek0wdHNnUnZ0ZkRCa0hwYlhXeDhodTIwZ2pqajBSWlVjX0ln?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-15T08:07:58Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "งบประมาณสวัสดิการประกันสังคมที่ส่งผลต่อผู้ประกันตน"
+    },
+    {
+      "id": "be82966b",
+      "title": "เปิดเหตุผลคัดค้าน ร่างแก้กฎหมายบัตรทอง หวั่นจำกัดสิทธิรักษา",
+      "summary": "สภาองค์กรของผู้บริโภคเปิดเหตุผลคัดค้านร่างแก้ไขกฎหมายบัตรทอง โดยระบุความกังวลว่าจะจำกัดสิทธิในการรักษาพยาบาลของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDVUFhNW9qQnR2XzUwZS1CUGRHTTJNZHRESUo0ZG16VmlQV0c4OFgwbEdkMUpQdG52cmNSRGhxYU85dHNUaHVfWmdtOFd3THM2cXE3XzVPZUwyOVBuR293d1IwUTVneWhEaHM2bw?oc=5",
+      "source": "สภาองค์กรของผู้บริโภค",
+      "published_at": "2026-12-15T11:08:10Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "ประเด็นการเปลี่ยนแปลงสิทธิบัตรทองของประชาชน"
+    },
+    {
+      "id": "dc627f6d",
+      "title": "ดูรายละเอียด ร่างแก้กม. ‘บัตรทอง’ มีร่วมจ่าย - ชดเชยตามต้นทุน และ ‘ปรับโครงสร้างบอร์ด’",
+      "summary": "มีการเผยแพร่รายละเอียดร่างแก้ไขกฎหมายบัตรทอง ซึ่งมีประเด็นการร่วมจ่ายค่าบริการ การชดเชยตามต้นทุน และการปรับโครงสร้างคณะกรรมการบอร์ด ข่าวไม่ได้ระบุจำนวนเงินร่วมจ่ายในเนื้อข่าวที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HR3h5bDdIbGo1eEdGMmhiM3RsX3RLS0w2ekFTck1uNnBZTjVvU2NfSkpyQ2ZFN01JcTFzSnBPN1FtRkhfUi1MVWdNbWE1M3JIc0hPSE4ta3BfY2c?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-15T04:26:25Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ร่างกฎหมายบัตรทองที่มีประเด็นร่วมจ่ายซึ่งกระทบผู้ใช้สิทธิโดยตรง"
+    },
+    {
+      "id": "6400e517",
+      "title": "‘สภาผู้บริโภค’ เปิด 10 เหตุผล ค้านร่างแก้ ‘กม.บัตรทอง’ ชวนประชาชนร่วมแสดงความเห็น",
+      "summary": "สภาผู้บริโภคเปิดเหตุผล 10 ข้อคัดค้านร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ (บัตรทอง) และเชิญชวนประชาชนร่วมแสดงความเห็นต่อร่างดังกล่าว ข่าวไม่ระบุกำหนดเวลาปิดรับความเห็น",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56MFowc0F6RnRnaE1lS0dQYndCdFA5NHFURTFtNkJKMVc2cXRmcHljM2xuQ1g1dV9XTHVwVDFjWUhSaFF5bHBnOWVvSWhlcWZjTnVOaWlTZEF2bXM?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-15T03:16:16Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ร่างกฎหมายบัตรทองที่กระทบสิทธิการรักษาของประชาชน มีการเชิญชวนให้มีส่วนร่วม"
+    },
+    {
+      "id": "2eb33e22",
+      "title": "ส่องเหตุผล ‘สภาผู้บริโภค’ ค้านแก้ พ.ร.บ.บัตรทอง เสี่ยงจำกัดสิทธิ เปิดช่องร่วมจ่าย",
+      "summary": "สภาผู้บริโภคแสดงเหตุผลคัดค้านการแก้ไข พ.ร.บ.บัตรทอง โดยระบุความเสี่ยงที่จะจำกัดสิทธิและเปิดช่องให้มีการร่วมจ่ายค่ารักษาพยาบาล",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZeXRiZU5WT1NaUkVETk5sYThUNEVCbVBrdk1Gd3NaRlFrV05kdDlaNm9DUFBWcFZRb2JibUxDQk9CZF9RN3VLMWdVdkJSR2NvTnppR0dkY2VyQ3c0ZXZ6MkQtdVM5TlpaMERJ?oc=5",
+      "source": "The Active",
+      "published_at": "2026-12-15T02:47:45Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ประเด็นสิทธิบัตรทองที่มีผลต่อประชาชนโดยตรง"
+    },
+    {
+      "id": "87fe5793",
+      "title": "ครม.เพิ่มเงินอุดหนุน “โซลาร์ภาคประชาชน” 75,000 บาท ลดขนาดเหลือ 3 kWp ช่วย ปชช.เซฟค่าไฟ 17,000 บาท/ปี",
+      "summary": "คณะรัฐมนตรีเห็นชอบเพิ่มเงินอุดหนุนโครงการโซลาร์ภาคประชาชนเป็น 75,000 บาท และปรับขนาดติดตั้งเริ่มต้นเหลือ 3 kWp ประมาณการว่าประชาชนจะประหยัดค่าไฟได้ 17,000 บาทต่อปี และลดการนำเข้าเชื้อเพลิงจากต่างประเทศปีละ 20,000 ล้านบาท",
+      "url": "https://thaipublica.org/2026/12/thailand-cabinet-boosts-rooftop-solar-subsidy-3kw/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-15T17:47:27Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการช่วยลดค่าใช้จ่ายครัวเรือนที่เข้าถึงประชาชนโดยตรง"
+    },
+    {
+      "id": "e511b95e",
+      "title": "\"ษัษฐรัมย์\" ชี้สิทธิประโยชน์ปีใหม่ ถ้าบอร์ดประกันสังคมอนุมัติ ทำได้เลย! ไม่ต้องรอ รมต.เซ็น",
+      "summary": "กรรมการประกันสังคมชี้แจงว่า หากคณะกรรมการประกันสังคม (บอร์ด สปส.) อนุมัติสิทธิประโยชน์ปีใหม่ สามารถออกประกาศได้ทันทีโดยไม่ต้องรอการลงนามของรัฐมนตรี ท่ามกลางข้อกังวลเรื่องขั้นตอนการพิจารณา",
+      "url": "https://www.hfocus.org/content/2026/12/40616",
+      "source": "Hfocus",
+      "published_at": "2026-12-15T10:36:19Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวข้องกับสิทธิประโยชน์ประกันสังคมของแรงงาน"
+    },
+    {
+      "id": "ddefd65c",
+      "title": "แอปเป๋าตัง เปิดวิธีลงทะเบียนมาตรการรัฐ ลดค่าครองชีพประชาชน รถไฟฟ้า 17-45 บาท",
+      "summary": "แอปพลิเคชันเป๋าตังเปิดวิธีลงทะเบียนเข้าร่วมมาตรการของรัฐเพื่อลดค่าครองชีพของประชาชน โดยมีส่วนลดค่าโดยสารรถไฟฟ้าอยู่ที่ 17 ถึง 45 บาท ข่าวไม่ระบุระยะเวลาการลงทะเบียนในเนื้อข่าวที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kZ1ByNXhkcFNxd3lmNTE0bzN2b3A0VkJMWnphbmt1YlhfQ1RuTk5jTUJNaE4wenBwQUd6ZmhsZXhtOVZBWDBucVN0TE9qVVR3Y2Y1azc1VlByQzg?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-15T03:17:54Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการลดค่าครองชีพที่ประชาชนลงทะเบียนและได้รับประโยชน์โดยตรง"
+    },
+    {
+      "id": "38b0ac52",
+      "title": "ปีใหม่ 2570 เปิดรายการช่วยเหลือ สิทธิบัตรสวัสดิการแห่งรัฐ",
+      "summary": "มีการเปิดรายการช่วยเหลือภายใต้สิทธิบัตรสวัสดิการแห่งรัฐในช่วงปีใหม่ 2570 โดยรายละเอียดจำนวนเงินและเงื่อนไขไม่ปรากฏในเนื้อข่าวที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5PTFB5UFpHWGxKMUJWVUhxNUlxQkxHbnpwanBHWUh1TWR2emdCQ1g1MnZNdGJscnpIVlVOQzJGRk1ycWYwRjBGV3M2VQ?oc=5",
+      "source": "ช่อง 7",
+      "published_at": "2026-12-15T05:48:02Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มาตรการช่วยเหลือโดยตรง แต่ข้อมูลรายละเอียดจำกัด"
+    },
+    {
+      "id": "16d59ba8",
+      "title": "ประกันสังคมเปิดให้ \"ผู้ประกันตน\" เปลี่ยนสถานพยาบาลปี 70 ได้ตั้งแต่ 16 ธ.ค.นี้",
+      "summary": "สำนักงานประกันสังคมเปิดให้ผู้ประกันตนสามารถเปลี่ยนสถานพยาบาลสำหรับปี 2570 ได้ตั้งแต่วันที่ 16 ธันวาคมนี้ เป็นมาตรการที่มีผลโดยตรงต่อสิทธิการรักษาพยาบาลของผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE50MUxUVGpqWFFqa01rRkJxcXZoR0JaSWNadjJTMm1SdTQ0d0Y3TDNlTzdwYW1ZQjVEYlhVYVB3QUVhdnR6MkpjbkJ6M19INTNVSzJGSQ?oc=5",
+      "source": "TNN",
+      "published_at": "2026-12-15T15:24:48Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "มีกำหนดเวลาและสิทธิประโยชน์ที่ประชาชนเข้าถึงได้โดยตรง"
+    },
+    {
+      "id": "9fabd4db",
+      "title": "ครม. เพิ่มสวัสดิการค่ารักษาพยาบาล กทพ. ขยับค่าธรรมเนียมแพทย์เป็น 5,000 บาทต่อปี",
+      "summary": "คณะรัฐมนตรีเห็นชอบปรับเพิ่มวงเงินสวัสดิการค่ารักษาพยาบาลของพนักงานการทางพิเศษแห่งประเทศไทย จากไม่เกิน 3,600 บาท เป็นไม่เกิน 5,000 บาทต่อปี หลังพบค่าใช้จ่ายเฉลี่ยอยู่ที่ 5,136 บาทต่อปี คาดว่าในปี 2570 จะมีภาระค่าใช้จ่ายเพิ่มขึ้น 4.12 ล้านบาท ประกาศโดยรองโฆษกประจำสำนักนายกรัฐมนตรี เมื่อวันที่ 15 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40613",
+      "source": "Hfocus",
+      "published_at": "2026-12-15T08:48:22Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "มีจำนวนเงินและการอนุมัติจากมติ ครม. แต่กลุ่มผู้ได้รับเป็นพนักงานรัฐวิสาหกิจ"
+    },
+    {
+      "id": "879099e1",
+      "title": "ชลบุรีเดินหน้าตู้ปันสุข แจกของกินของใช้ 200 ชุด ช่วยประชาชนลดภาระค่าครองชีพ",
+      "summary": "จังหวัดชลบุรีดำเนินโครงการตู้ปันสุข โดยแจกสิ่งของอุปโภคบริโภคจำนวน 200 ชุด เพื่อช่วยประชาชนลดภาระค่าครองชีพ ข่าวไม่ระบุรายละเอียดเพิ่มเติมเกี่ยวกับระยะเวลาหรือเกณฑ์การรับ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01LVowYnd0LWFIdXZ5TVVuS2VOc0h4V2R2UWJVcHJDMTRBQ2NweVBIVTZvQjdVOFFkS0RDaEFfREszdXR2MFBSSTNGRm5TTEE?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-15T14:04:45Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 72,
+      "why": "มาตรการช่วยเหลือค่าครองชีพระดับจังหวัดที่มีผลต่อประชาชนโดยตรง"
+    },
+    {
+      "id": "6f4440b4",
+      "title": "สธ.ประชุมระดับชาติ มุ่งยุติเอดส์ปี 2573 เปิดตัวยาป้องกันเอชไอวีชนิดฉีดทุก 6 เดือน ลดภาระทานยา",
+      "summary": "กระทรวงสาธารณสุขจัดประชุมระดับชาติ Thailand PrEP 2030 มุ่งยุติเอดส์ภายในปี 2573 และเปิดตัวการขยายบริการยาป้องกันเอชไอวีก่อนการสัมผัสเชื้อชนิดฉีดออกฤทธิ์ยาว เลนาคาพาเวียร์ เพร็พ ซึ่งฉีดทุก 6 เดือนเป็นทางเลือกแทนการทานยาประจำ โดยได้รับการสนับสนุนจากกองทุนโลก ขณะที่ไทยลดผู้ติดเชื้อเอชไอวีรายใหม่ได้ถึง 66% ในช่วง 15 ปีที่ผ่านมา",
+      "url": "https://www.hfocus.org/content/2026/12/40618",
+      "source": "Hfocus",
+      "published_at": "2026-12-15T13:15:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "บริการสุขภาพที่เข้าถึงประชาชนโดยตรงแต่ไม่ระบุพื้นที่เฉพาะ"
+    },
+    {
+      "id": "2ad86990",
+      "title": "ครม.เร่งจัดสรรเงิน ADB 2 ล้านดอลลาร์ เยียวยาน้ำท่วมสงขลา ก่อนหมดเขตเบิกจ่าย",
+      "summary": "คณะรัฐมนตรีเร่งจัดสรรเงินกู้จาก ADB จำนวน 2 ล้านดอลลาร์สหรัฐ เพื่อเยียวยาผู้ประสบอุทกภัยในจังหวัดสงขลา ก่อนครบกำหนดเบิกจ่าย",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA1YkJUZUJIV1ZtOUhCa1ItYnNYM3N3T09Tc3V6cW5yZVhJRExBNHFXUWNuNEExY0FHTXRlcVluLU1sOGJ2ZGJISEs1Mzlxb0dTM3RJaQ?oc=5",
+      "source": "วารสารการเงินธนาคาร",
+      "published_at": "2026-12-15T09:07:19Z",
+      "category": "disaster",
+      "provinces": [
+        "สงขลา"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีการเยียวยาผู้ประสบภัยในพื้นที่ พร้อมตัวเลขและกำหนดเวลา"
+    },
+    {
+      "id": "baad47e9",
+      "title": "**เช็ด! สติกเกอร์ฟรีที่ไม่ฟรี ประกันสังคมตั้งงบเกือบ 5 ล้าน จากเงินสมทบของผู้ประกันตน!** กลายเป็นอีกหนึ่งประเด็นที่สร้างเสียงวิพากษ์วิจารณ์ในหมู่ผู้ประกันตน หลังการประชุมพิจารณางบประมาณของสำนักงานประกันสังคม เปิดเผยตัวเลขงบประมาณสำหรับจัดทำสติกเกอร์ไลน์ให้ผู้ประกันตนดาวน์โหลดฟรี โดยตั้งงบไว้ปีละ 2.4 ล้านบาท หรือรวมระยะเวลา 2 ปี เป็นเงินสูงถึง 4.8 ล้านบาท สำหรับสติกเกอร์จำนวน 2 เซต งบประมาณดังกล่าวเป็นส่วนหนึ่งของโครงการระบบ LINE Official Account ของสำนักงานประกันสังคม ซึ่งตั้งกรอบวงเงินไว้ถึง 68 ล้านบาท ในระยะเวลา 2 ปี หรือเฉลี่ยปีละ 34 ล้านบาท ขณะที่ค่าแพ็กเกจของ LINE ตามข้อมูลที่ชี้แจงในที่ประชุมอยู่ที่ปีละ 6.35 ล้านบาท ยังไม่รวมภาษีมูลค่าเพิ่ม จึงนำไปสู่การตั้งคำถามถึงส่วนต่างประมาณ 28 ล้านบาทต่อปี ว่ามีความจำเป็นและคุ้มค่ามากน้อยเพียงใด รวมถึงเหตุใดสำนักงานประกันสังคมจึงไม่สามารถจัดซื้อแพ็กเกจและบริหารจัดการระบบบางส่วนด้วยบุคลากรของตนเอง สำนักงานประกันสังคมชี้แจงว่า ค่าใช้จ่ายดังกล่าวครอบคลุมทั้งการเชื่อมต่อระบบตรวจสอบสิทธิ การตอบข้อความอัตโนมัติ การออกแบบสื่อประชาสัมพันธ์ การจ",
+      "summary": "สำนักงานประกันสังคมตั้งงบประมาณจัดทำสติกเกอร์ไลน์ให้ผู้ประกันตนดาวน์โหลดฟรี ปีละ 2.4 ล้านบาท รวม 2 ปีเป็นเงิน 4.8 ล้านบาท ซึ่งเป็นส่วนหนึ่งของโครงการ LINE Official Account วงเงิน 68 ล้านบาทในระยะเวลา 2 ปี โดยมีการตั้งคำถามจากผู้ประกันตนเกี่ยวกับความคุ้มค่า สำนักงานชี้แจงว่าค่าใช้จ่ายครอบคลุมการเชื่อมต่อระบบตรวจสอบสิทธิและการออกแบบสื่อประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMi6gdBVV95cUxNTWJVZmxXYnRmTzRTTkVWblZUaUw2ZlFHMFNxUGVEd2RFTmtQdjMwZk42eEZkR3Vhak1wRHU0blJRZzBfU0EwZU1MMXI4NkRDMzkxdzYxSWZPMDBVR2h6OVkyYkUtOVBGbjF4WjJRVkZMNHZtMlMxUUVpN1BzWGowWUFzVVZkUDhOTDRPSVB3c053TkQyaVFSOEg2aUNuWVpLTDdqLUUxOWttc1hBZmxOLVYzOTJuX3otaEVwTHF5MjRGUEUzeXpCRENQT0xNMmV2VWxlV3pzYjJEdGZYUVFrYlBfOTh3aHBCYmpMaUpiT0NQSlNPeXZCaEV5aGtRV1dORW5rMVpyNnU5X2JBd0Juc29LWk8xWFpOckJkeDdKZFF5SmVHU3BIaU95NjhfS0lGYWlsX0phMUZaVzJka0YtdlB0U3N0S21iaWRaWXg1eFZMejJzMWd4WDRyN1NKaFAxZzFxVUtIU1FqWHktLXI3OFdEMUJFYmVyNzZ2ckQzYS1halFWTTlXdmNGZUxoc2tHZTNqZTMyeFdzSHpFcHpFbFVvSGR3WVRteURHN25IRkZucG1sYVB5VVh1aGpndzhEMzliQWZBdGJBZzd3RTMyUktTSXdCb184UnNyY0ZQRjJrLWZNOTU3MGs1ZEE4M2JFMHVHc01YeEhUSlZqMi0yZTdZcHZHWGpLWVNyTllfX2NzZVNtWkpBeDJXYUtpMFBza2lYQzdWd21WQnZXd1NsMm9YYTBsZ0tLdFRiTlVGZHoyMHB5UnU3TGQwWlhPdUVwYTJkNXAxTFFPb1lUWmZPeGJmMWtjWG1NMk1vQkZVTkJ5ektXR01YcWRhRnRnZkcxMEU5ZDdnRGJxeGp1bHpDNHJwa0NqSDRMLVRwZC1wMlhkU21KWldLMEpCX0loRzlmeUpuU0pXTUtLWFBFa3RwMkd1a2ZfZXJ0cy1zYnNmNWt4cE41U0ZmbzNNMGE0RVhFcUFkZUYzcENsbFVpSnA0MmhIcklmV2ZHbFg5cm5ySzJwRXZZVm8yYWFtTURRaXN1d1c3dXNTc0FFQmRIZzBHbEY4YWRoVW5lZm1TV0JEVEtyaFRlTzdORzRjQzg4Ym96SEdjS0dibmRhN0hHTW8wQ2Z5ZHM4SGlrUTU1MTdHckV5cXlmRHN2bFkwcEZ4RjdEd2ItQ0lpQXZtX25La2xMREhPVHBKOTZpS2ptRjRoNTlyTHBMVHNReGVUUzN0eFJDWF9KZjM1bHNVcnItelBnWThpck5pUGw1MUltT1l2ZnkyOW4yZkp1bFk3VzRDdDdCUlREUjA2QjRfYlk1R2kzVHJkUkZPWmFDNUE?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-15T06:00:04Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เกี่ยวข้องกับเงินสมทบผู้ประกันตนและการใช้งบประกันสังคม"
+    },
+    {
+      "id": "dd72ddcb",
+      "title": "เช็ก 4 ช่องทางออนไลน์ เปลี่ยนสถานพยาบาลประกันสังคม เริ่ม 16 ธ.ค. 69",
+      "summary": "ผู้ประกันตนประกันสังคมสามารถเปลี่ยนสถานพยาบาลได้ผ่านช่องทางออนไลน์ 4 ช่องทาง เริ่มตั้งแต่วันที่ 16 ธันวาคม 2569",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FTUd0UG81WkhjUjEzZ3NwMjVxaVdHTkl5M1ZXWEt4SVhpSDM4ckxhdGNSOVNnVU1nZVQ0SEdYSTdjdHc4bGpHUS1aN3hoNTFLY210WTZyTWNaOTdpdy1JS0hmaExWUQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-15T00:39:57Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีกำหนดเวลาและกระทบสิทธิการรักษาพยาบาลของผู้ประกันตน",
+      "first_seen": "2026-12-14"
+    },
+    {
+      "id": "161ccf9a",
+      "title": "สธ.เปิดแผนขยาย ‘PrEP ชนิดฉีด’ ป้องกัน HIV ปีละ 2 เข็ม วางเป้าใช้ ‘งบบัตรทอง’ สานต่อปี 72",
+      "summary": "กระทรวงสาธารณสุขเปิดแผนขยายการใช้ยา PrEP ชนิดฉีดเพื่อป้องกัน HIV ปีละ 2 เข็ม โดยวางเป้าหมายให้ใช้งบบัตรทองในการดำเนินการต่อเนื่องถึงปี 2572 ข้อมูลในแหล่งข่าวไม่ระบุวงเงินงบประมาณหรือวันที่เริ่มให้บริการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1USU5PWFZiV09BajNfRm1KbzVQeUNsTlR1YWNTcmFBeGdFM2VEX1N0b3kxVXVYNG92VjhpS0VNMldtSjNadzJQc3Y5R3lyRU1YcVhHWVI4N0x4cU0?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-15T08:47:08Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "มาตรการสาธารณสุขที่ใช้งบบัตรทองเข้าถึงประชาชน แต่รายละเอียดจำกัด"
+    },
+    {
+      "id": "ddc34104",
+      "title": "รวมรูปภาพของ การเคหะฯ จัดโปรรับปีใหม่ ลดค่าเช่า 26 โครงการทั่วไทย สูงสุด 50% เช็กใครมีสิทธิบ้าง? รูปที่ 10 จาก 12",
+      "summary": "การเคหะแห่งชาติจัดโปรโมชันรับปีใหม่ ลดค่าเช่าที่อยู่อาศัยใน 26 โครงการทั่วประเทศ ในอัตราสูงสุดร้อยละ 50 ข่าวระบุว่ามีการเชิญชวนให้ตรวจสอบสิทธิ์ผู้มีสิทธิ์รับส่วนลด แต่ไม่ปรากฏรายละเอียดเกณฑ์ในเนื้อข่าวที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBSTG1BLVdSUVY3UGhDV0dmZHhZQ3ozUnBxNk5pY1dsTW5LYkFZQmFCVzQyMkFTRGIyWjMzNVNzOWlVX24xcGlSX3VYTkFJMHIyN2R6Y1BhR1drNk82SXJOYQ?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-14T19:55:06Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "มาตรการลดค่าเช่าที่อยู่อาศัยของรัฐ มีผลต่อกลุ่มรายได้น้อย แต่ข้อมูลเกณฑ์ไม่ครบ"
+    },
+    {
+      "id": "92d72602",
+      "title": "สมาคม อบจ.ฯ เสนอ สปสช. ตรวจ NCDs–มะเร็งเชิงรุกถึงครอบครัว ขยายคัดกรองผ่าน รพ.สต.ใกล้บ้าน",
+      "summary": "สมาคมองค์การบริหารส่วนจังหวัดแห่งประเทศไทยเสนอให้ สปสช. ร่วมกับ อปท. ขยายการตรวจคัดกรองโรคไม่ติดต่อเรื้อรัง (NCDs) และมะเร็งเชิงรุกถึงครอบครัว ผ่านเครือข่าย รพ.สต. ใกล้บ้าน ครอบคลุมพนักงานและลูกจ้าง อปท. และบุคคลในครอบครัวที่มีสิทธิ",
+      "url": "https://www.hfocus.org/content/2026/12/40611",
+      "source": "Hfocus",
+      "published_at": "2026-12-15T08:08:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เป็นข้อเสนอเชิงนโยบาย ยังไม่ใช่มาตรการที่ประกาศใช้"
+    },
+    {
+      "id": "21fa1080",
+      "title": "ตำรวจระยองกวาดล้างแก๊งเงินกู้อาบังชาวอินเดียดอกเบี้ยเกินกฎหมาย",
+      "summary": "ตำรวจจังหวัดระยองดำเนินการกวาดล้างแก๊งเงินกู้ที่ดำเนินการโดยชาวอินเดียซึ่งเรียกเก็บดอกเบี้ยเกินกว่าที่กฎหมายกำหนด การดำเนินการนี้เกี่ยวข้องกับปัญหาการกู้ยืมนอกระบบที่อาจกระทบประชาชนที่มีรายได้น้อย",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tTnBvSjlHUHdoeW8zSkc1LXcxOXJieUJVcW9OQzN2cE1jNGt6bFhtcnlsOFZuN1IwRVZiQTE1dFRiYlc0UXQzX0ZscE1TeWhuZ0wyOVJ2RE9tbHh6ZU9fS3I0SjBuUFBOeWlyaGNB?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-12-15T16:14:00Z",
+      "category": "debt",
+      "provinces": [
+        "ระยอง"
+      ],
+      "eastern": true,
+      "score": 62,
+      "why": "เกี่ยวข้องกับหนี้นอกระบบและผลกระทบต่อประชาชนในพื้นที่"
+    },
+    {
+      "id": "b1cd2ff8",
+      "title": "กรมพัฒนาฝีมือแรงงานจับมือขนส่งฯ เปิดอบรมขับรถบรรทุก–รถลากจูงฟรี 5 วัน รับสมัคร 4 จังหวัด",
+      "summary": "กรมพัฒนาฝีมือแรงงานร่วมกับหน่วยงานด้านขนส่งเปิดอบรมขับรถบรรทุกและรถลากจูงโดยไม่เสียค่าใช้จ่าย ระยะเวลา 5 วัน และเปิดรับสมัครใน 4 จังหวัด ข้อความไม่ระบุชื่อจังหวัดและวันที่รับสมัคร",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6015283",
+      "source": "มติชน",
+      "published_at": "2026-12-15T11:04:25Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "โครงการฝึกอบรมฟรีช่วยเพิ่มทักษะแรงงาน แต่ระบุจังหวัดไม่ครบ"
+    },
+    {
+      "id": "6028a783",
+      "title": "แฉแก้ พ.ร.บ.บัตรทอง ‘ระบอบสีน้ำเงิน’ ยึดกองทุน - ปลดบอร์ด – ผลักร่วมจ่าย",
+      "summary": "มีการกล่าวหาเกี่ยวกับการแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) โดยอ้างว่ามีการยึดกองทุน ปลดคณะกรรมการ และผลักดันการร่วมจ่าย ข้อมูลในแหล่งข่าวเป็นการกล่าวอ้างของฝ่ายหนึ่ง ยังไม่มีรายละเอียดข้อกฎหมายหรือการตอบโต้จากหน่วยงานที่เกี่ยวข้องในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56a3UzaUxzOHBETmZWOXdISENIcmhJdlozMzk5eldLc3g1VXNmRS1PbXlQOXZtLXZ1aXhkRlI0aXVtRFQzYXN3clNtX3FHb2dqbzZ2N19ISTJieUxaUmZXOUF3VmFQYk0?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-15T07:28:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับสิทธิการรักษาพยาบาลผู้มีรายได้น้อย แต่เป็นข้อกล่าวอ้างและเนื้อหาจำกัด"
+    },
+    {
+      "id": "21c59c27",
+      "title": "BWG จัดกิจกรรม “ธนาคารอิ่มสุข” ที่วัดกุดนกเปล้า จ.สระบุรี เปิดรับแลกขยะและเสื้อผ้าเก่าเป็นสินค้าอุปโภคบริโภคและข้าวสาร ช่วยลดภาระค่าครองชีพให้ประชาชนในชุมชน",
+      "summary": "บริษัท BWG จัดกิจกรรม 'ธนาคารอิ่มสุข' ที่วัดกุดนกเปล้า จังหวัดสระบุรี โดยรับแลกขยะและเสื้อผ้าเก่าเป็นสินค้าอุปโภคบริโภคและข้าวสาร เพื่อช่วยลดภาระค่าครองชีพของประชาชนในชุมชน",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1SVDIyLVI1ZlRyOU1ETGZKNFcxbkllR09xSFNzS1lWZlB3dVdQbUJ1c3ZVWHBzNUxUTlJmOXZxVmlmSURZZmlwTkctN2NyRTBCQTJYdQ?oc=5",
+      "source": "ทอล์คนิวส์ ออนไลน์",
+      "published_at": "2026-12-15T06:31:57Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "สระบุรี"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "กิจกรรมช่วยเหลือระดับชุมชน โดยเอกชน ขอบเขตจำกัด"
+    },
+    {
+      "id": "bf3183cf",
+      "title": "ศูนย์วิจัยกสิกรไทย เปิดพฤติกรรมคนกรุง ปี’70 รัดเข็มขัด กังวลค่าครองชีพ",
+      "summary": "ศูนย์วิจัยกสิกรไทยเผยพฤติกรรมคนกรุงเทพฯ ในปี 2570 ที่มีแนวโน้มรัดเข็มขัดและกังวลเรื่องค่าครองชีพ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jajdEOWdnQmppalVMN1F2aEtDbVJEM0JDYl85MFhrZWFJX3lHLTBoSmJkcDNTSU9oTTg1clNqMmdUWFJfREt3S3ExU0c4QWxacExmNnVZcjZQcXc?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-15T04:37:41Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "สะท้อนสภาพค่าครองชีพของประชาชนในกรุงเทพฯ เป็นผลสำรวจ ไม่ใช่มาตรการรัฐ"
+    },
+    {
+      "id": "77408c3a",
+      "title": "สปสช. เคาะโอนงบ ‘OP–PP’ เพิ่มอีกไม่เกิน 25% เพิ่มสภาพคล่องช่วงรอปรับเกลี่ยรายรับ",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) อนุมัติการโอนงบประมาณค่าบริการ OP และ PP เพิ่มเติมไม่เกินร้อยละ 25 เพื่อเพิ่มสภาพคล่องให้หน่วยบริการระหว่างรอการปรับเกลี่ยรายรับ ข่าวไม่ระบุวงเงินรวม",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBQZGszRmQtaVRJZ052OXYzRnNFd2dDUHk2blZlVVQxS015MHdQaE5sVEN4U3Vta0FkSHBpeFB3amZJYkdTTUJHakdpWQ?oc=5",
+      "source": "ช่อง 7",
+      "published_at": "2026-12-15T03:08:02Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับระบบบัตรทองแต่เป็นการปรับงบภายในระบบ ไม่ใช่การให้สิทธิประชาชนโดยตรง"
+    },
+    {
+      "id": "5517ac56",
+      "title": "‘จุลพันธ์’ เสียดายโอกาสผลักดันสิทธิประโยชน์ให้ผู้ประกันตนช่วงปีใหม่ หลัง ‘ประกันสังคมก้าวหน้า’ ไม่ยอมถกมอบนโยบายด้วย | The Reporters",
+      "summary": "รัฐมนตรีจุลพันธ์แสดงความเสียดายที่ไม่สามารถผลักดันสิทธิประโยชน์ใหม่ให้ผู้ประกันตนในช่วงปีใหม่ เนื่องจากคณะกรรมการประกันสังคมฝ่ายลูกจ้างไม่ยอมเข้าร่วมหารือเรื่องนโยบาย ข้อมูลในแหล่งข่าวไม่ระบุสิทธิประโยชน์ที่เสนอหรือรายละเอียดของข้อขัดแย้ง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lVTlmSl8ydHJvdlpiM3FjV254MDRBTTI5Y0RjY2QwZ3hfQVpUTENxMklGd2VqV3FMWUlDSEdweUpwRDhUUUNaaXROTGtoWElfTUlPVDN3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-15T09:08:08Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "เกี่ยวข้องกับสิทธิผู้ประกันตนแต่เป็นข่าวความขัดแย้งทางการเมืองและข้อมูลจำกัด"
+    },
+    {
+      "id": "f488a0fe",
+      "title": "บอร์ด สปส. เคาะแนวทางไลฟ์สด ชงแขวนงบซ้ำซ้อน เบรกงบกันก่อหนี้ผูกพันกว่า 36 ล้าน",
+      "summary": "คณะกรรมการสำนักงานประกันสังคมประชุมครั้งที่ 2 เมื่อวันที่ 15 ธันวาคม 2569 และมีมติพิจารณาจัดสรรงบประมาณปี 2570 โดยตัดงบกันก่อหนี้ผูกพันกว่า 36 ล้านบาทสำหรับงานก่อสร้างและงานวิจัยที่ยังไม่ได้ใช้จริง พร้อมตีกลับค่าบำรุงรักษาระบบสารสนเทศภูมิศาสตร์ 20 ล้านบาทให้อนุกรรมการกลั่นกรองพิจารณาใหม่",
+      "url": "https://www.hfocus.org/content/2026/12/40619",
+      "source": "Hfocus",
+      "published_at": "2026-12-15T14:12:24Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับระบบประกันสังคมแต่เป็นเรื่องการบริหารงบประมาณภายใน"
+    },
+    {
+      "id": "0f677111",
+      "title": "ญาติร่ำไห้ วอนช่วยนำอัฐิหนุ่มบุรีรัมย์กลับบ้านเกิด หลังถูกหลอกไปเป็นทหารรับจ้างในรัสเซีย",
+      "summary": "ญาติของนายอิศรา ชาวจังหวัดบุรีรัมย์ ร้องขอความช่วยเหลือในการนำอัฐิกลับบ้านเกิด หลังถูกหลอกให้ไปเป็นทหารรับจ้างในรัสเซียด้วยข้ออ้างเรื่องงานเกษตร โดยมีหน่วยงานในพื้นที่ เช่น จัดหางานและพมจ. ลงพื้นที่ติดตามเรื่อง ข่าวระบุวันที่ 15 ธ.ค. 69",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10504124",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-15T11:46:02Z",
+      "category": "employment",
+      "provinces": [
+        "บุรีรัมย์"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "แรงงานถูกหลอกไปทำงานต่างประเทศ เกี่ยวข้องกับการคุ้มครองแรงงานแต่เป็นกรณีรายบุคคล"
+    },
+    {
+      "id": "0c9d2424",
+      "title": "\"โฆษก รบ.\" ฟาดขบวนการหากินเงินสุขภาพ ปมแก้ พ.ร.บ.บัตรทอง ลั่นอย่าบิดเบือนข้อเท็จจริง",
+      "summary": "โฆษกรัฐบาลออกมาตอบโต้กรณีมีการวิพากษ์การแก้ไข พ.ร.บ.บัตรทอง โดยกล่าวหาว่ามีขบวนการแสวงหาผลประโยชน์จากงบสุขภาพ และเรียกร้องให้หยุดบิดเบือนข้อเท็จจริง ข้อมูลในแหล่งข่าวจำกัด ไม่ระบุรายละเอียดประเด็นที่โต้แย้งหรือมาตรการที่เสนอ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xUHA1ZXBwUEVTaENOSW5QS0NNVC1JZkxMQUNuMjVUNFcyeDF4TmVKTFYtWDliaHpHb1BuMlVGYjl6aGRfR2xGY3NWeEZnNzNhTXlpSkR3?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-15T08:43:56Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับระบบบัตรทองและเป็นการตอบโต้ทางการเมือง แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "60408c1d",
+      "title": "จุฬาฯ เผยผลวิจัย 'โรงรับจำนำ' ขึ้นแท่นกลไกกันชนหนี้ครัวเรือน ดันไทยเร่งเครื่องสู่ยุคดิจิทัล",
+      "summary": "งานวิจัยของจุฬาลงกรณ์มหาวิทยาลัยพบว่าโรงรับจำนำเป็นกลไกช่วยรองรับหนี้ครัวเรือน และควรพัฒนาสู่ยุคดิจิทัล",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfbDROUG5FaS1OVENPNTI4eHVtOS1VaWJQUHpnSjJVRVRza0h4UEs4d2tpb25MLW9kOHRReEdpQWp5VklNWFlLR1JodGxSRHItcXFmVnhmVU1ST19KZF8zc1NiUnY0QQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-15T00:47:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ผลวิจัยเกี่ยวกับหนี้ครัวเรือนของประชาชนทั่วไป ไม่ใช่มาตรการของรัฐ"
+    },
+    {
+      "id": "3351155b",
+      "title": "สธ.เผย PM2.5 เกินมาตรฐาน 20 จังหวัด ยังไม่พบพื้นที่สีแดง ดูแลกลุ่มเปราะบางแล้ว 7.4 แสนราย",
+      "summary": "กระทรวงสาธารณสุขรายงานว่า ค่าฝุ่น PM2.5 เกินมาตรฐานใน 20 จังหวัด แต่ยังไม่พบพื้นที่สีแดง และได้ดูแลกลุ่มเปราะบางแล้ว 7.4 แสนราย ข้อความไม่ระบุมาตรการช่วยเหลือเฉพาะด้านรายได้",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6015204",
+      "source": "มติชน",
+      "published_at": "2026-12-15T10:02:58Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ผลกระทบสุขภาพกลุ่มเปราะบาง รายละเอียดจำกัด"
+    },
+    {
+      "id": "a789a702",
+      "title": "เช็ด! สติกเกอร์ฟรีที่ไม่ฟรี ประกันสังคมตั้งงบเกือบ 5 ล้าน จากเงินสมทบของผู้ประกันตน!",
+      "summary": "มีรายงานว่าสำนักงานประกันสังคมตั้งงบประมาณเกือบ 5 ล้านบาทสำหรับจัดทำสติกเกอร์ โดยใช้เงินสมทบจากผู้ประกันตน ซึ่งเป็นประเด็นที่ถูกตั้งคำถามถึงความคุ้มค่า",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBiWks4OEdzc1RFcTU5VGlyMl9ncmMxY2JWeXBVUWxsdW1SYzhQalV6UnhFTWRQVnl3MkFXaW5LYnpQVnVpQkFRVzE0cXFTWlNNZjVCVA?oc=5",
+      "source": "News1Live",
+      "published_at": "2026-12-15T06:00:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวกับการใช้เงินสมทบของผู้ประกันตน เป็นประเด็นตรวจสอบเชิงข่าว"
+    },
+    {
+      "id": "1c661cb7",
+      "title": "ผู้เชี่ยวชาญทางการเงินชี้ เกษตรกรไทยจำเป็นต้องมีเครื่องมือทางการเงินรูปแบบใหม่เพื่อรับมือกับการเปลี่ยนแปลงสภาพภูมิอากาศและฟื้นฟูธรรมชาติ",
+      "summary": "ผู้เชี่ยวชาญด้านการเงินเสนอว่า เกษตรกรไทยจำเป็นต้องมีเครื่องมือทางการเงินรูปแบบใหม่เพื่อรับมือการเปลี่ยนแปลงสภาพภูมิอากาศและการฟื้นฟูธรรมชาติ เป็นข้อคิดเห็นเชิงวิชาการ ไม่มีมาตรการหรือตัวเลขที่ชัดเจน",
+      "url": "https://thaipublica.org/2026/12/financing-for-ecosystem-services-pr-15122026/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-15T11:56:39Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ความเห็นเชิงวิชาการเกี่ยวกับเกษตรกร"
+    },
+    {
+      "id": "3fed8872",
+      "title": "จตุรงค์ จี้ปมสื่อบางช่องไลฟ์ประชุมบอร์ดประกันสังคม หวั่นแอบอ้างเปิดรับบริจาค ทำประชาชนเข้าใจผิด",
+      "summary": "นายจตุรงค์ตั้งข้อสังเกตต่อกรณีสื่อบางช่องถ่ายทอดสดการประชุมบอร์ดประกันสังคม โดยมีความกังวลว่าอาจมีการแอบอ้างเปิดรับบริจาคจนทำให้ประชาชนเข้าใจผิด เป็นประเด็นเกี่ยวกับการสื่อสารต่อสาธารณะ ไม่มีรายละเอียดมาตรการที่ชัดเจนในข้อความ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SR3pPbWR0VXM0LVFfTXhycnp2dGNLbkl6OFNLbTIyNTJOWWhmbVhwQkJoRlFuMlFHYXg4aERHcmJNUDVNRGF6TVdvQWVMcHNWSlRxMkJTdFk?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-15T08:41:08Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ประเด็นติดตามเกี่ยวกับประกันสังคม มีความคิดเห็นและการเตือน"
+    },
+    {
+      "id": "57c6939a",
+      "title": "ยกระดับเบี้ยยังชีพ สู่ระบบบำนาญประชาชนถ้วนหน้า",
+      "summary": "มีข้อเสนอยกระดับเบี้ยยังชีพสู่ระบบบำนาญประชาชนถ้วนหน้า เนื้อหาจากหัวข้อและคำอธิบายสั้นจากแหล่งข่าว Policy Watch ไม่ระบุรายละเอียดจำนวนเงิน เงื่อนไข หรือกำหนดเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PdzZ2NmFEb0FjZ3dHWnYzRllIeEFVU2E3dV9NR19qcF9LVTE0ZDIwbHd3dzhwU3hKbGtkZmlBWWdQZk12RnVxNW02NlA2Wk9NMFRSX0l0YThaQ2NYNXdF?oc=5",
+      "source": "Policy Watch",
+      "published_at": "2026-12-15T06:51:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข้อเสนอนโยบายเกี่ยวกับผู้สูงอายุ แต่ข้อมูลจำกัด และเนื้อหาสั้นมาก"
+    },
+    {
+      "id": "3cfbdc95",
+      "title": "อุต๊ะ! ประกันสังคมจ้าง รปภ. หัวละ 24,600 บาทต่อเดือน แต่เช็กที่ได้รับจริงห่างกันเยอะ มีหัวคิวเท่าไหร่?",
+      "summary": "มีรายงานว่าสำนักงานประกันสังคมจ้างพนักงานรักษาความปลอดภัยในอัตราหัวละ 24,600 บาทต่อเดือน แต่ค่าจ้างที่ลูกจ้างได้รับจริงแตกต่างกันอย่างมาก โดยมีการตั้งคำถามเรื่องหัวคิว",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9tcl9xX2FjdDNfODlfdVVGR0QyYnF5ZXQwaXNaV0lxSU5IS1JLVnowRHJSM3Y2UzBGZUZxUkYtMzFkeTFYbmhpTGk4M25CUmUxRTlEbQ?oc=5",
+      "source": "News1Live",
+      "published_at": "2026-12-15T03:30:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับการบริหารงบประกันสังคม เป็นประเด็นตรวจสอบเชิงข่าว ยังไม่มีข้อสรุปทางการ"
+    },
+    {
+      "id": "e0599133",
+      "title": "เพื่อไทย คิด เพื่อไทย ทำ ชนินทร์ ย้ำความสำเร็จ ตั๋วร่วมรถไฟฟ้า ยัน ช่วยลดภาระค่าครองชีพ-เข้าถึงมากขึ้น",
+      "summary": "นายชนินทร์จากพรรคเพื่อไทยย้ำความสำเร็จของตั๋วร่วมรถไฟฟ้า โดยระบุว่าช่วยลดภาระค่าครองชีพและทำให้การเข้าถึงบริการขนส่งดีขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xQmExQS04dmhJMGJodGVfX1JuRXZub2NWeTNlbGRoYnY5OWEycnA1Sm9LbFJGWmlNMTR1VnFYYi1QUHlEM2VOS1ljZElNbTVvVS03c2s1TQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-15T03:26:37Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เป็นการให้ความเห็นทางการเมือง เกี่ยวข้องกับค่าครองชีพเพียงบางส่วน"
+    }
+  ]
+}
