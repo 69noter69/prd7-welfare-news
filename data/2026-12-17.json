@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:54:13Z",
+  "window": {
+    "from": "2026-12-16T04:53:20Z",
+    "to": "2026-12-17T06:53:20Z"
+  },
+  "stats": {
+    "fetched": 193,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 18404,
+    "ai_output_tokens": 13728,
+    "cost_thb": 0.32,
+    "runs": 1,
+    "kept": 44,
+    "eastern": 0,
+    "national": 44,
+    "new": 31,
+    "followups": 13,
+    "sources": 23
+  },
+  "items": [
+    {
+      "id": "eb8b2e73",
+      "title": "สภาผู้บริโภค จี้ ปธ.สภา ขยายเวลารับฟังความเห็น พ.ร.บ.บัตรทอง ชี้ให้แค่ 15 วัน หวั่นกระทบสิทธิคนไทย",
+      "summary": "สภาผู้บริโภคเรียกร้องให้ประธานสภาขยายระยะเวลารับฟังความเห็นการแก้ไข พ.ร.บ.บัตรทอง เป็นไม่น้อยกว่า 30 วัน เนื่องจากระยะเวลา 15 วันสั้นเกินไป มีเพียงช่องทางออนไลน์ และตรงกับช่วงหยุดยาวปีใหม่ โดยหวั่นว่าจะกระทบสิทธิของประชาชนประมาณ 47 ล้านคน",
+      "url": "https://www.thairath.co.th/news/politic/2978766",
+      "source": "ไทยรัฐ",
+      "published_at": "2026-12-17T04:52:25Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "กระทบสิทธิผู้ใช้บัตรทองจำนวนมาก"
+    },
+    {
+      "id": "7329b7c8",
+      "title": "“หมอเอก” โต้ข่าวปลอมปมล้มบัตรทอง ยัน สว.เสนอกฎหมายเองไม่ได้ แก้ พ.ร.บ.หลักประกันฯ เป็นสิทธิปชช.",
+      "summary": "นายแพทย์เอกชัย (หมอเอก) โต้ข่าวปลอมเรื่องการล้มบัตรทอง ยืนยันว่าวุฒิสมาชิกไม่สามารถเสนอกฎหมายแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติได้เอง และการแก้ไขกฎหมายฉบับนี้เป็นสิทธิของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5temJDaUVCdVBQNXlsMTlTaEJ2NXRGN1V0ZjZpaS0yektiTy0yeVBmYWlKWXNSdVVwbm5XZ2NYUm0zQkViV2ItYUd1eWhTc0tXYnpWMjVqWQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-17T03:19:41Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ประเด็นสิทธิบัตรทองของประชาชนทั่วประเทศ"
+    },
+    {
+      "id": "89caec35",
+      "title": "บอร์ด สปสช. เห็นชอบ เพิ่ม ‘ค่าจัดหาอวัยวะ’ ให้ผู้ป่วยบัตรทองที่รอ ‘ปลูกถ่าย’",
+      "summary": "บอร์ด สปสช. เห็นชอบเพิ่มค่าจัดหาอวัยวะสำหรับผู้ป่วยบัตรทองที่รอการปลูกถ่าย ข้อมูลรายละเอียดจำนวนเงินและวันเริ่มใช้ไม่ปรากฏในเนื้อข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tc1BUNGFKVEFDOHJrandHMGk2RERqUXBWeU5WNGFMNG43Slp6Y2RCTkZXcnhwNVlfckZ6di1vd09SSzNCRmpHWGhTYmVkZU81Mi1TRmZ2eHJvMUU?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-17T03:18:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการเพิ่มสิทธิประโยชน์ด้านสุขภาพแก่ผู้ป่วยบัตรทอง"
+    },
+    {
+      "id": "3115aec9",
+      "title": "เปลี่ยนโรงพยาบาลประกันสังคม 2570 ผ่านแอป SSO Plus 6 ขั้นตอน!",
+      "summary": "ประกันสังคมเปิดให้ผู้ประกันตนเปลี่ยนโรงพยาบาลในปี 2570 ผ่านแอปพลิเคชัน SSO Plus ซึ่งมีขั้นตอนการดำเนินการ 6 ขั้นตอน เพื่อให้ผู้ประกันตนสามารถเลือกสถานพยาบาลที่ต้องการได้สะดวกยิ่งขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51bTBGeWhqZWprRTIxWVFBTzdseFNZeEFlSWNUTGloRWIzZjJiOHlJYWZwXzFnUjFxWnBiZUctREJKVVA3Q2pfcVlxRDR3M3RBTHpOX2xn?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-16T10:39:33Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการบริการสาธารณสุขที่ส่งผลต่อผู้ประกันตนโดยตรง",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "36b91b70",
+      "title": "ประกันสังคมเปิดให้ผู้ประกันตน ม.33-ม.39 เปลี่ยนโรงพยาบาล เริ่ม 16 ธ.ค. 69 ถึง 31 มี.ค. 70",
+      "summary": "ประกันสังคมเปิดให้ผู้ประกันตนมาตรา 33 ถึงมาตรา 39 เปลี่ยนโรงพยาบาลได้ตั้งแต่วันที่ 16 ธ.ค. 2569 ถึงวันที่ 31 มี.ค. 2570 ผ่านช่องทางออนไลน์ ซึ่งเป็นการเปิดให้ดำเนินการที่มีกำหนดเวลาชัดเจนและส่งผลต่อผู้ประกันตนทั่วประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE50TU96U2l2LWR4cjd4TXlXcjJwbVlhbzZkNS1NbG9rUnpnTzUxSUUzcnpQdzZhS09uVzl1U0VueDZoR1NhYUozaWpuRklJRkNHVmJ1eXRn?oc=5",
+      "source": "THE BETTER",
+      "published_at": "2026-12-16T08:32:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดเวลาชัดเจนและส่งผลต่อผู้ประกันตนทั่วประเทศ",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "6d828d29",
+      "title": "“เอกนิติ” แถลงมติครม.ลดค่าครองชีพ–ลดนำเข้าพลังงาน-รักษาวินัยคลัง | เที่ยงทันข่าว | 16 ธ.ค. 69",
+      "summary": "นายเอกนิติแถลงมติคณะรัฐมนตรีเพื่อลดค่าครองชีพ ลดการนำเข้าพลังงาน และรักษาวินัยทางการคลัง ในการแถลงข่าวทางโทรทัศน์เมื่อวันที่ 16 ธันวาคม 2569 รายละเอียดมาตรการเฉพาะยังไม่ปรากฏในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5XTzRlbzh6WTY2eG1yTGlHMUVzaTMyTFFueXVmdUVKUVQ0SGdDeWVmUlFhRGtwNXlJWm9QY09qdkUzcVZ6R210NE9valAxZkZlOXI2Sw?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-16T06:45:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มติ ครม. เกี่ยวกับค่าครองชีพ แต่รายละเอียดยังไม่ชัด",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "fc63d616",
+      "title": "'นิกร' เผย กคช. ต่อยอด 'หมอข้างบ้าน' ดึงแพทย์ทางไกลช่วยกลุ่มเปราะบางใช้สิทธิบัตรทอง ตั้งเป้าขยายอีก 60 แห่งในปี 70",
+      "summary": "นายนิกร เผยว่า กคช. ต่อยอดโครงการ 'หมอข้างบ้าน' โดยดึงแพทย์ทางไกลมาช่วยกลุ่มเปราะบางใช้สิทธิบัตรทองใกล้บ้าน และตั้งเป้าขยายเพิ่มอีก 60 แห่งในปี 2570",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4wZW8tcWc2TDBEOFRadWVsVGtjUDQtVmpGeW5sM0JRRUFERmRpMzNtREhyalZkRXZYdDFDU2hNMzNtQ0dJeVg3UzlXRFNCTndDOVlN?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-17T06:24:55Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "โครงการบริการสุขภาพสำหรับกลุ่มเปราะบางที่มีเป้าหมายขยายชัดเจน"
+    },
+    {
+      "id": "553cb95e",
+      "title": "“นิกร” เผย กคช. ต่อยอด “หมอข้างบ้าน” เปิดเพิ่ม 5 ห้องพยาบาลชุมชนส่งท้ายปี",
+      "summary": "นายนิกร เผยว่า กคช. ต่อยอดโครงการ 'หมอข้างบ้าน' เปิดเพิ่ม 5 ห้องพยาบาลชุมชนส่งท้ายปี ดึงแพทย์ทางไกลช่วยกลุ่มเปราะบางใช้สิทธิบัตรทองใกล้บ้าน และตั้งเป้าขยายอีก 60 แห่งทั่วประเทศในปี 2570",
+      "url": "https://www.thairath.co.th/news/politic/2978785",
+      "source": "ไทยรัฐ",
+      "published_at": "2026-12-17T05:50:38Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีการเปิดบริการจริงและเป้าหมายขยายที่ชัดเจนสำหรับกลุ่มเปราะบาง"
+    },
+    {
+      "id": "24c958b5",
+      "title": "เริ่มแล้ว 'เปลี่ยนโรงพยาบาลประกันสังคม 2570' เช็กรายชื่อรพ. ที่เปิดรับ",
+      "summary": "เริ่มเปิดให้ผู้ประกันตนเปลี่ยนโรงพยาบาลประกันสังคมปี 2570 แล้ว โดยมีการเผยแพร่รายชื่อโรงพยาบาลที่เปิดรับการเปลี่ยนสถานพยาบาลให้ผู้ประกันตนตรวจสอบ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51Z2VyckVqQkotNHZldWpOdnZyeTR2cjQybGZVWnhBZ2JsajZkWFVqbndqRnoxM1VkWlBHUGVOeGRZRk5fdUF5RWkzemRBN3FzQ0IxaU81UFQ3V3k0dDdPSTREZkx0dw?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-17T05:21:56Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีการเปิดรับจริงและเผยแพร่รายชื่อสถานพยาบาลสำหรับผู้ประกันตน"
+    },
+    {
+      "id": "08ad6963",
+      "title": "ยื่น ประธานสภา ขอขยายเวลาฟังความเห็นร่างพ.ร.บ.หลักประกันสุขภาพ อีก 30 วัน",
+      "summary": "สภาองค์กรของผู้บริโภคยื่นหนังสือต่อประธานสภาผู้แทนราษฎรเพื่อขอขยายเวลารับฟังความเห็นร่างพ.ร.บ.หลักประกันสุขภาพแห่งชาติอีก 30 วัน เนื่องจากกลุ่มเปราะบางและผู้อยู่ห่างไกลเข้าไม่ถึง ยื่นเมื่อวันที่ 17 ธ.ค. 2569 เวลา 10.45 น. ที่รัฐสภา โดยพล.ต.ต.วิชัย สังข์ประไพ ที่ปรึกษาประธานสภาฯ เป็นผู้รับหนังสือ",
+      "url": "https://www.khaosod.co.th/politics/news_10505269",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-17T04:53:01Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีการยื่นขอขยายเวลาและกระทบกลุ่มเปราะบาง"
+    },
+    {
+      "id": "b7a4e4c7",
+      "title": "“หมอสนั่น” ชี้เหตุผลแก้ พ.ร.บ.บัตรทอง ยกผลศึกษา TDRI ตั้งคำถามธรรมาภิบาล",
+      "summary": "ผศ.นพ.สนั่น วิสุทธิศักดิ์ชัย ฝั่งโรงเรียนแพทย์ ชี้เหตุผลต้องแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ โดยอ้างผลประเมินของ TDRI ในการประชุมชี้แจงการบริหารกองทุนหลักประกันสุขภาพแห่งชาติ ปีงบประมาณ 2569 ระบุปัญหาว่ากรรมการบางส่วนดำรงตำแหน่งต่อเนื่องหลายวาระ ซึ่งไม่ผิดหลักเกณฑ์แต่ไม่ถูกหลักการ และตั้งคำถามต่อการสร้างธรรมาภิบาลในการดำเนินการ",
+      "url": "https://www.hfocus.org/content/2026/12/40629",
+      "source": "Hfocus",
+      "published_at": "2026-12-17T04:01:59Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ร่างแก้ไขกฎหมายบัตรทองที่กระทบผู้มีรายได้น้อย"
+    },
+    {
+      "id": "95ee125b",
+      "title": "กรมบัญชีกลาง รื้อเกณฑ์เบิกจ่าย \"ค่ายาข้าราชการ\" เริ่ม 1 มี.ค.70 หากมีส่วนต่างให้ ‘ร่วมจ่าย’",
+      "summary": "กรมบัญชีกลางปรับเกณฑ์เบิกจ่ายค่ายาสิทธิข้าราชการ เริ่ม 1 มีนาคม 2570 โดยผู้ป่วยต้องร่วมจ่ายหากมีส่วนต่างราคายา หลังการเบิกจ่ายค่ายาในช่วง 2 เดือนสูงเกือบ 2.3 หมื่นล้านบาท มีการปรับเพดาน Markup และกำหนดราคามาตรฐานยาเดียวกันทั่วประเทศ พร้อมส่งเสริมการใช้ยาสามัญ",
+      "url": "https://www.hfocus.org/content/2026/12/40626",
+      "source": "Hfocus",
+      "published_at": "2026-12-16T11:33:32Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการเปลี่ยนแปลงค่าใช้จ่ายด้านยาที่ผู้ป่วยอาจต้องร่วมจ่าย",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "ebf2d90e",
+      "title": "เตือนผู้ประกันตนระวังมิจฉาชีพ อ้างชื่อ สปสช.ส่งเมลให้เปลี่ยนชื่อ รพ.ตามสิทธิ",
+      "summary": "เตือนผู้ประกันตนให้ระวังมิจฉาชีพที่อ้างชื่อสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) ส่งอีเมลหลอกให้เปลี่ยนชื่อโรงพยาบาลตามสิทธิ ขอให้ตรวจสอบข้อมูลกับหน่วยงานทางการก่อนดำเนินการใด ๆ และไม่กรอกข้อมูลส่วนบุคคลหรือรหัสผ่านให้บุคคลที่ไม่ไว้วางใจ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uMVhLZVpWVWRFbTY0QXhoRDlKZWx3TGNpWWNkbXhRdjRHUzE4VzNHVGZqZmRaT2JvVWpsUUw5dEVIZWhyeWJyTkZmMTRvWW1rc2NF?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-16T05:06:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เกี่ยวข้องสิทธิสุขภาพและการป้องกันการหลอกลวงประชาชน"
+    },
+    {
+      "id": "246cfc1e",
+      "title": "สปสช. เตือนภัยอีเมลปลอม! แอบอ้างให้เลือก รพ.เอกชน อ้างโควตาจำกัด ใครเลือกก่อนได้สิทธิก่อน",
+      "summary": "สปสช. เตือนประชาชนระวังอีเมลปลอมที่แอบอ้างชื่อ สปสช. ให้ตอบแบบสอบถามเลือกโรงพยาบาลเอกชนและอ้างโควตาจำกัด ยืนยันไม่ใช่อีเมลจาก สปสช. ขอให้ไม่กดลิงก์และไม่ให้ข้อมูลส่วนบุคคล หากสงสัยให้โทรสายด่วน",
+      "url": "https://www.hfocus.org/content/2026/12/40623",
+      "source": "Hfocus",
+      "published_at": "2026-12-16T05:17:27Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "คำเตือนภัยมิจฉาชีพที่กระทบสิทธิการรักษาของประชาชน",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "0a670e0a",
+      "title": "'สภาองค์กรผู้บริโภค' ขอ สภาฯ ขยายรับฟังความเห็น ร่างกม. บัตรทอง",
+      "summary": "สภาองค์กรผู้บริโภคขอให้สภาผู้แทนราษฎรขยายระยะเวลารับฟังความเห็นต่อร่างกฎหมายบัตรทอง ข่าวนี้มีเพียงพาดหัวและแหล่งข่าว ไม่มีรายละเอียดเพิ่มเติมเกี่ยวกับระยะเวลาที่ขอหรือเหตุผล",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fVHZPbkNycVJ2Tk53ZUZ5VHEwQ2lseFB1UWpzdjNETFpyMGhmUEdCUHJpOTV3REcyMzFxMUtYVUVLSjZCNjJ1dFNibFpfWFZOVGVSeDZtU05BRVk?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-17T04:21:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "คำขอขยายเวลารับฟังความเห็นกฎหมายบัตรทอง"
+    },
+    {
+      "id": "166fa681",
+      "title": "วิโรจน์ ปลุกจับตา ยกร่างแก้ไขพ.ร.บ.บัตรทอง มีอิสระจากระบอบสีน้ำเงินจริงหรือไม่",
+      "summary": "นายวิโรจน์ ลักขณาอดิศร รองหัวหน้าพรรคประชาชน โพสต์เฟซบุ๊กตั้งคำถามว่ากระบวนการริเริ่มและยกร่างแก้ไข พ.ร.บ.บัตรทองเป็นอิสระจากระบอบสีน้ำเงินจริงหรือไม่ และเรียกร้องให้เปิดเผยที่มาของร่างกฎหมายรวมถึงรายชื่อคณะทำงาน โดยอ้างถึงคำสั่งแต่งตั้งของประธานคณะกรรมาธิการการสาธารณสุขวุฒิสภาเมื่อวันที่ 18 พ.ย. 2568",
+      "url": "https://www.khaosod.co.th/politics/news_10505456",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-17T06:43:47Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ข้อเรียกร้องเปิดเผยที่มาร่างกฎหมายบัตรทอง มีความเป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "58cacd28",
+      "title": "สภาผู้บริโภค ยื่นปธ.สภาฯ ขยายเวลารับฟังความเห็น ร่างพ.ร.บ.บัตรทอง อีก 30 วัน",
+      "summary": "เมื่อวันที่ 17 ธ.ค. 2569 สภาองค์กรของผู้บริโภคยื่นหนังสือต่อประธานสภาผู้แทนราษฎรที่รัฐสภา ขอขยายเวลารับฟังความเห็นร่าง พ.ร.บ.บัตรทองไม่น้อยกว่า 30 วัน โดยชี้ว่ากลุ่มเปราะบางและผู้อยู่ห่างไกลเข้าไม่ถึงเทคโนโลยี พล.ต.ต.วิชัย สังข์ประไพ ที่ปรึกษาประธานสภาฯ เป็นผู้รับหนังสือ",
+      "url": "https://www.hfocus.org/content/2026/12/40631",
+      "source": "Hfocus",
+      "published_at": "2026-12-17T05:15:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีการยื่นหนังสือขอขยายเวลาอย่างเป็นทางการที่เกี่ยวข้องกับกลุ่มเปราะบาง"
+    },
+    {
+      "id": "072a9384",
+      "title": "โครงการโซลาร์ภาคประชาชน รัฐช่วยเพิ่ม ติดโซลาร์ง่ายขึ้น ประหยัดค่าไฟทุกเดือน!",
+      "summary": "รัฐเพิ่มวงเงินสนับสนุนโครงการโซลาร์ภาคประชาชน เพื่อช่วยให้ประชาชนติดตั้งโซลาร์เซลล์ได้ง่ายขึ้นและลดค่าไฟฟ้าในแต่ละเดือน โดยไม่ระบุจำนวนเงินสนับสนุนที่แน่นอนในข้อความที่ได้รับ",
+      "url": "https://www.matichon.co.th/publicize/news_6016737",
+      "source": "มติชน",
+      "published_at": "2026-12-17T04:30:50Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการช่วยลดค่าใช้จ่ายครัวเรือน แต่ข้อมูลรายละเอียดจำกัด"
+    },
+    {
+      "id": "ea2bd49e",
+      "title": "เปลี่ยนโรงพยาบาลประกันสังคม 2570 รวม 5 ช่องทาง ย้ายสิทธิง่าย",
+      "summary": "สำนักงานประกันสังคมเปิดให้ผู้ประกันตนเปลี่ยนโรงพยาบาลประกันสังคมได้ในปี 2570 ผ่านทั้งหมด 5 ช่องทาง เพื่อให้การย้ายสิทธิทำได้สะดวกยิ่งขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YOS1waUJaVllvX09pWU4xbFJPdFhlZGRwZEV1N01sVGlGQ3c2NEpWN3ZvYk9YMUVUU1VMZnBRcnBNamtQd25SN1dudWpVbjFOMFJOM3ln?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-16T07:39:44Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการใหม่ที่มีผลต่อสิทธิการรักษาของผู้ประกันตน",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "b9797cd2",
+      "title": "‘อาจารย์อุ๋ย’ จี้รัฐ! น้ำมันโลกลง คนไทยต้องได้ใช้ของถูก!! ชงพักเก็บเงินเข้ากองทุนน้ำมัน 3–6 เดือน คำนวณลดดีเซล 1 บาท ประหยัดเดือนละ 1,950 ล้าน ชี้ลดค่าครองชีพ ฟื้นกำลังซื้อ ดีกว่าแจกเงินภาษี เสนอเปิดโครงสร้างราคาน้ำมัน–บริหารหนี้กองทุนควบคู่",
+      "summary": "อาจารย์อุ๋ยเสนอให้รัฐพักการเก็บเงินเข้ากองทุนน้ำมันเป็นเวลา 3–6 เดือน ซึ่งคำนวณว่าจะช่วยลดราคาน้ำมันดีเซลลงประมาณ 1 บาทต่อลิตร และประหยัดค่าใช้จ่ายได้เดือนละประมาณ 1,950 ล้านบาท พร้อมเสนอให้เปิดโครงสร้างราคาน้ำมันและบริหารหนี้กองทุนควบคู่กันไป ข้อเสนอนี้ยังไม่ใช่มาตรการที่รัฐประกาศใช้",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4Y1Rfa0RGYnc3S01PQ2lQS3ZIb25xMHBJN3JFd2RSQUdwVlBoUzlfX2V3dFpESkdaRXNsYndKN09ha3JrOXFTWGswTUFUSjdxa3hLUA?oc=5",
+      "source": "thestatestimes",
+      "published_at": "2026-12-16T06:32:17Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ข้อเสนอเกี่ยวกับค่าครองชีพ ยังไม่เป็นนโยบาย"
+    },
+    {
+      "id": "9b866c1b",
+      "title": "สภาผู้บริโภค ยื่นขยายฟังความเห็นร่าง พ.ร.บ.บัตรทอง อีก 30 วัน เหตุ กลุ่มเปราะบางเข้าไม่ถึง",
+      "summary": "สภาองค์กรของผู้บริโภคยื่นขอประธานสภาขยายเวลารับฟังความเห็นร่าง พ.ร.บ.บัตรทองออกไปอีกไม่น้อยกว่า 30 วัน โดยให้เหตุผลว่ากลุ่มเปราะบางและผู้อยู่ห่างไกลเข้าไม่ถึง",
+      "url": "https://www.matichon.co.th/politics/news_6016796",
+      "source": "มติชน",
+      "published_at": "2026-12-17T04:37:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีการยื่นขอขยายเวลาซึ่งกระทบกระบวนการรับฟังความเห็นกฎหมายบัตรทอง"
+    },
+    {
+      "id": "6917635a",
+      "title": "'หมอเอก' ซัด ขบวนการปั่นเฟกนิวส์ ล้มบัตรทอง ย้ำร่างแก้ไข พ.ร.บ. มาจากภาคประชาชน ไม่เกี่ยว สว.",
+      "summary": "นพ.เอก ยืนยันว่าร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติมาจากภาคประชาชน ไม่เกี่ยวข้องกับวุฒิสมาชิก พร้อมกล่าวหาว่ามีขบวนการปั่นข่าวปลอมเพื่อล้มระบบบัตรทอง ข้อมูลในสรุปข่าวมีเพียงพาดหัวและแหล่งข่าว ไม่มีรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oMm9GcV9tUlhmeUxnM2oySTJwMEJRT2Y5OERkVjBpMFVZall2dVd2VGZWSGtUbDN3R29HczVjSVdUUXBPYV9zWkNMekZmbGIzdkp2dzZQRQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-17T04:04:43Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นโต้แย้งเกี่ยวกับที่มาร่างกฎหมายบัตรทอง"
+    },
+    {
+      "id": "9128d08f",
+      "title": "สปส. แถลงการณ์ ชี้แจงปมจ้าง รปภ. 24,600บาท ไม่ใช่เงินเดือน ย้ำเป็นค่าจ้างเหมารวม . กลายเป็นประเด็นที่ถูกพูดถึงในโลกออนไลน์ หลังมีการตั้งข้อสงสัยกรณีสำนักงานประกันสังคมจ้างพนักงานรักษาความปลอดภัย ในอัตราสูงถึง 24,600 บาทต่อคนต่อเดือน ล่าสุด สปส. ออกมาชี้แจงแล้วว่า ตัวเลขนี้ไม่ใช่ค่าแรงที่ รปภ. ได้รับเต็มจำนวน แต่เป็นกรอบงบประมาณสำหรับการจ้างเหมาบริการ . โดยสำนักงานประกันสังคมระบุว่า อัตราไม่เกิน 24,600 บาทต่อคนต่อเดือน เป็นราคาค่าจ้างเหมาบริการรักษาความปลอดภัย ตามหลักเกณฑ์ที่สำนักงบประมาณกำหนดไว้ในเดือนธันวาคม 2568 . ซึ่งตัวเลขนี้ไม่ได้หมายถึงเงินเดือนของพนักงาน รปภ. โดยตรง แต่เป็นค่าใช้จ่ายแบบเหมารวม ทั้งค่าบริหารจัดการ กำไร ดอกเบี้ย ภาษีมูลค่าเพิ่ม รวมถึงค่าอุปกรณ์เครื่องมือประจำกายของพนักงาน แต่ยังไม่รวมอุปกรณ์พิเศษ . ดังนั้น สปส. จึงมองว่า การนำวงเงิน 24,600 บาท ไปเปรียบเทียบกับค่าแรงสุทธิที่พนักงานได้รับโดยตรง เป็นการเปรียบเทียบค่าใช้จ่ายคนละส่วนกัน . ส่วนต่างระหว่างวงเงินจ้างเหมากับค่าแรงที่พนักงานได้รับ จึงไม่ใช่การหักหัวคิวหรือแสวงหาผลประโยชน์โดยมิชอบ แต่เป็นต้นทุนในการบริ",
+      "summary": "สำนักงานประกันสังคม (สปส.) ชี้แจงกรณีวงเงินจ้าง รปภ. ไม่เกิน 24,600 บาทต่อคนต่อเดือน ว่าไม่ใช่เงินเดือนที่พนักงานได้รับโดยตรง แต่เป็นกรอบค่าจ้างเหมาบริการตามหลักเกณฑ์สำนักงบประมาณ ธันวาคม 2568 ซึ่งรวมค่าบริหารจัดการ กำไร ภาษี และค่าอุปกรณ์ประจำกาย",
+      "url": "https://news.google.com/rss/articles/CBMisAdBVV95cUxORV9FelFvS2hxMXJGLTFjSGk4ZW54WEdqU182S05UbE51M0NfZWNzNlVKOUJNVWtaeWg5SmNycXdVYVdsQ2lEOTlUZFFSelNDZXJSbFRDWm9aV2RDMUhXLVRaVlZrejBGbVQ5NTBkRVV5bnI0SWJhMGtIRE1hbXluOTUycTNfZ21TSnNjVHFFNXJHanI5c2k1SjU0V1RtUmMtb1Z4YUdCQUFwR001SzlIYWpRZHJYV2Y3RkhYMm4zT1NHbkJoQkVJLWRMdl8za2lObjZhYVVLZDFCREFlSXF1OHJlWF9kMndRdG13eHJiUjA2Z2IzeEY0bFl6ajY2OS1GYkh1RnZrZ0tONW9HZzVNWVZUSjZ4bndudlpMTFBZSXYwVjBzQlo2LUd0M1RtLVh2ZlVmQjJtQ255cEt4Um1ETmk4SEE4dllBZkFUbC10ckdoQUQ0RGtldmNzZ3JWMkEyei0xM0JOV1FpYi1BS2xFeEp5Z0ktV2t4Tzc4ZzkwZE83LU9TTmtldDNDNjdiZ2djaXhaQ2xlSzlRYTVzY0ZfVGNZWmt5S2N2Nm0tMUpMZjkxUWFCZ3Z2ckFQa3NwMDJTcTZZcm9qY20td09sYTExeE9Xc1pVems5cVp2c1picFdiWVdGdDltbHRBejdsa2ZpZXEydldEOTJQN29qT1ZZN1pfd0U2UzBNZjNGMDdwZy1IcjZhaVFjcWRhdndrVEppcTRtNUsxdXVkLWQ5OHdfdDFYUUNWNzJNeDVta2pIWDdIdURsUDRRNW1VRFg0MUIyX0MwRUYyS2x0Z2F2R0tyb3YzNWNOclZIMnY1LUdtU0FINlIxU2xsTFNqSThSb2RobW9fbEt1NUpUdTFDS2JDR2JPZzg5OVBJSEdOc2ZoYzdGemxNWks1TFRfakY0VC0wQmxsTkFST21MQVJuNlRCWWdTc3BtbjAzTVMzb1NZUlB4aFh5VENlRXlkSmR6UWlYaXNqMWNnZ3VuUmVGQXF5MFFHYXg1MjN3WVFvdUpLbEdHVjNrelNoZERhYVA1a3dIXzNjRDFZenlrbEQwMjNXdDU3MTVlWWdLSVZpc2lpTzFLc1V3V0xoWGhHV2ZjdHNMLWVnaVpHTUJfYjBpbWwzRDRWMEptVjhNd2ZXZUdNY1NLcThfcHIzMmRvMS16aW1XLVBBaWt4S1lpZ05BRTYwSmdET20tZU1Makc0eVcwcEFfbnFMZWw1RzNOWkRDMjZPQVJRTjNSem5OTGczNGdsRw?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-16T10:12:26Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นค่าจ้างและการใช้งบของหน่วยงานประกันสังคม"
+    },
+    {
+      "id": "11939876",
+      "title": "เห็นด้วย หรือ ไม่เห็นด้วย ส่งเสียงได้! หมอวี ชวนร่วมโหวตร่างแก้ พ.ร.บ.บัตรทอง ชู 4 ข้อกู้วิกฤตการเงิน รพ.รัฐ",
+      "summary": "นายแพทย์วีรพงษ์ (หมอวี) ชวนประชาชนร่วมแสดงความคิดเห็นเห็นด้วยหรือไม่เห็นด้วยกับร่างแก้ไข พ.ร.บ.บัตรทอง โดยเสนอ 4 ข้อเพื่อแก้วิกฤตการเงินของโรงพยาบาลรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9sRVhiRUhYZ21BcHlpX0NyaHk0UE1RVHdwVVhBTTlMN19tYnk5Q0lYMlpuMlhURnlBRnBSaWVWRUVlYnNVVmNyWGpQQlQ1cE9sY0VmNHItUQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-16T08:24:15Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เชิญชวนประชาชนมีส่วนร่วมในการแก้กฎหมายบัตรทอง",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "83a73c78",
+      "title": "'สภาผู้บริโภค' จี้ขยายเวลาถกร่าง พ.ร.บ.บัตรทอง อีก 30 วัน หวั่นกลุ่มเปราะเข้าไม่ถึง",
+      "summary": "สภาผู้บริโภคเรียกร้องให้ขยายเวลาพิจารณาร่าง พ.ร.บ.บัตรทองออกไปอีก 30 วัน เนื่องจากเกรงว่ากลุ่มเปราะบางจะเข้าไม่ถึงการรับฟังความเห็น ข่าวนี้มีเพียงพาดหัวและแหล่งข่าว ไม่มีรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oa1RpcG5lcnYyTDdKcFhudWNpTVR4WTRaeWY1RVNoSGdWLWFINjVKTE9Ib2hMSkl4Q3V6SEwzc1NUM3FiSE80N0FEUVo4aWdqUVdrMXpYOU1fQQ?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-17T05:03:29Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "ข้อเรียกร้องขยายเวลาเกี่ยวกับกฎหมายบัตรทอง ข้อมูลจำกัด"
+    },
+    {
+      "id": "67882154",
+      "title": "ชนชั้นกลางมีสิทธิอะไร? ประชาคมแพทย์ โอดปมส่วนต่างบัตรทอง ห้ามจ่ายเพิ่มเลือกของดี สุดท้ายบีบคนไข้เข้าเอกชน",
+      "summary": "ประชาคมแพทย์แสดงความกังวลเรื่องส่วนต่างบัตรทอง ที่ห้ามผู้ป่วยจ่ายเพิ่มเพื่อเลือกการรักษาที่ดีกว่า ซึ่งอาจทำให้ผู้ป่วยต้องเข้ารับบริการในโรงพยาบาลเอกชน ประเด็นนี้เกี่ยวข้องกับสิทธิการรักษาของผู้มีรายได้น้อยที่ใช้บัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9yRFhHdWE0d3lFbVRkRjF1NkhpX2UwQmtiWHkxQ254VDIyeUxFMDAzN3h6Zms3QjNoRE9iSkdGZkNnNFhXbDNQcnVfeS00OVRodWpIeVkwbw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-16T11:28:46Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "เกี่ยวข้องสิทธิบัตรทองของผู้มีรายได้น้อย"
+    },
+    {
+      "id": "169a57be",
+      "title": "ธอส. จัดประมูลบ้านมือสอง ส่งท้ายปี กว่า 13,000 รายการ ลดสูงสุด 50%",
+      "summary": "ธนาคารอาคารสงเคราะห์จัดประมูลบ้านมือสองส่งท้ายปีกว่า 13,000 รายการ ลดราคาสูงสุด 50% พร้อมสินเชื่อดอกเบี้ย 0% นานสูงสุด 2 ปี จัดพร้อมกันทั่วประเทศในวันเสาร์ที่ 19 ธันวาคม 2569 ระหว่างเวลา 10.00-16.00 น.",
+      "url": "https://www.khaosod.co.th/economics/news_10505289",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-17T06:13:15Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "โอกาสเข้าถึงที่อยู่อาศัยราคาถูกสำหรับประชาชน แต่เป็นกิจกรรมเฉพาะครั้ง"
+    },
+    {
+      "id": "b390ded6",
+      "title": "ประกันสังคม แจงปมจ้าง รปภ. 24,600 บาท/เดือน เป็นไปตามอัตราค่าจ้างเหมาสำนักงบฯ",
+      "summary": "สำนักงานประกันสังคมแจงว่าการจ้าง รปภ. ในอัตรา 24,600 บาทต่อเดือนเป็นไปตามอัตราค่าจ้างเหมาที่สำนักงบประมาณกำหนด เป็นข่าวติดตามประเด็นเดียวกับข่าวการชี้แจงของหน่วยงาน",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBmMVRwMXc5X0g3Q3RtYlJScHJVOXp1ZHRBQk1NU3FqUzU4YW1XX25RVGNseVRCOWhJcDNPdUliNFo1QjFUNVkwVDBHQl9CWkhVczlXMjNyN2RGTWZxdXRENC1MNA?oc=5",
+      "source": "www.thairath.co.th",
+      "published_at": "2026-12-16T10:40:24Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ติดตามประเด็นค่าจ้างเหมา เนื้อหาซ้ำกับข่าวอื่น"
+    },
+    {
+      "id": "b789da3b",
+      "title": "ประกันสังคม ชี้แจงเงินเดือน รปภ. 24,600 บาท เป็นไปตามอัตราค่าจ้างเหมา",
+      "summary": "สำนักงานประกันสังคมชี้แจงว่าเงินเดือน รปภ. 24,600 บาทเป็นไปตามอัตราค่าจ้างเหมาที่กำหนดโดยสำนักงบประมาณ เป็นการชี้แจงซ้ำประเด็นเดียวกับข่าวการแถลงการณ์ของหน่วยงาน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FN051a0k1RTgzS1k3QjV3dk9LOC01LThvZHBDTzhqWEp3WW5IS0FYOFZLRkNHSTdkdGwwZnIzNXMxVHQyd1g5YTZuQ0N1NXhXdVU2bzdtYw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-16T10:31:14Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ติดตามประเด็นค่าจ้างเหมา เนื้อหาซ้ำกับข่าวอื่น"
+    },
+    {
+      "id": "8ca1501c",
+      "title": "เปลี่ยนโรงพยาบาลประกันสังคมปี 2570 เช็กรายชื่อก่อนยื่นออนไลน์",
+      "summary": "ประกันสังคมเปิดให้ผู้ประกันตนเปลี่ยนโรงพยาบาลสำหรับปี 2570 ผ่านระบบออนไลน์ ข่าวนี้เผยแพร่โดยสื่อท้องถิ่นขอนแก่น และแนะนำให้ตรวจสอบรายชื่อโรงพยาบาลก่อนยื่นคำขอ ข้อมูลในสรุปข่าวมีเพียงพาดหัวและแหล่งข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYTGYwWkphM29GWjRhUWRBSnZOaTBUaEtybDlwQ2paYlJsV0R4aGZiLVRhbmRCX0JUTElHa3MtVi0tNzV6QzdLSG9HSzhsUVVDczV2eA?oc=5",
+      "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "published_at": "2026-12-16T07:30:08Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "บริการสาธารณสุขของผู้ประกันตน ข้อมูลจำกัด",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "7fc73676",
+      "title": "ผลสำรวจหนี้ครัวเรือนไทย : เจาะสถานะการเงินและความต้องการของลูกหนี้ สู่มุมมองการแก้หนี้ ปี 2570",
+      "summary": "ผลสำรวจหนี้ครัวเรือนไทยโดยธนาคารกสิกรไทยเผยสถานะทางการเงินและความต้องการของลูกหนี้ เพื่อนำมาใช้เป็นแนวทางในการแก้ไขปัญหาหนี้สินในปี 2570",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaWpXZnVQYTc3b1JKbDU5ZWVmQy11Wld0Ti1kVW50WEJwdDZNZG1UUzU3ampSeHhUbDdxRmtMczZyRS11dEgtMnVFOGVEYXZYN3hQbUd0S1k1R3pVdFhsdFo0aWFJUEctLTNzRFFMTnZfNlZ6R3JqT19Sc0ZVWG5hZUVLVDJ3d2ViamxwQXBnSkZnU0VJaVJTZHB5aWQ2QmNIYmtPSXZ3cjZUQXRKMGUxWFF2b00?oc=5",
+      "source": "kasikornbank.com",
+      "published_at": "2026-12-17T03:22:56Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อมูลเกี่ยวกับหนี้ครัวเรือนที่เกี่ยวข้องกับประชาชนทั่วไป แต่ไม่ใช่มาตรการของรัฐโดยตรง"
+    },
+    {
+      "id": "4c823708",
+      "title": "“กลุ่มคนรักบัตรทอง” ค้านแก้ พ.ร.บ.สปสช. โยงระบอบสีน้ำเงิน ด้าน “โฆษกรบ.” ซัด Fake news!!",
+      "summary": "กลุ่มคนรักบัตรทองคัดค้านการแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ โดยโยงกับระบอบสีน้ำเงิน ทางโฆษกรัฐบาลปฏิเสธข้อกล่าวอ้างว่าเป็นข่าวปลอม และยืนยันว่าวุฒิสภาไม่สามารถเสนอกฎหมายเองได้",
+      "url": "https://www.hfocus.org/content/2026/12/40628",
+      "source": "Hfocus",
+      "published_at": "2026-12-17T03:19:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นการแก้กฎหมายบัตรทองและข้อโต้แย้งทางการเมือง"
+    },
+    {
+      "id": "563d7c52",
+      "title": "ไขปมค่าจ้าง รปภ. ประกันสังคม ตั้งไว้ 24,600 บาท เปิดไส้ในต้นทุนจริง",
+      "summary": "ข่าวอธิบายต้นทุนจริงของค่าจ้างพนักงาน รปภ. ที่สำนักงานประกันสังคมตั้งไว้ 24,600 บาทต่อเดือน ประเด็นเดียวกับการชี้แจงของหน่วยงาน โดยเน้นอธิบายโครงสร้างต้นทุน ไม่มีข้อมูลใหม่เพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE51SV9ZbDdoWWw3Z0Y5bFFpTnFzY2dnQVJoc0czVm9nRkRueFlHbmtERDNXempTYU9IeTNzazhydmc5N1RJOGRaeTB2RVduUGNUeWd2dm9iRUs3SkNGbThBZjctdG5xQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-16T12:12:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ติดตามประเด็นค่าจ้างเหมา เนื้อหาซ้ำกับข่าวอื่น"
+    },
+    {
+      "id": "a52509ec",
+      "title": "โฆษกรัฐบาล โต้เดือด! แฉเบื้องหลังขบวนการปล่อยเฟกนิวส์ สว.ล้มบัตรทอง",
+      "summary": "โฆษกรัฐบาลออกมาโต้แย้งและกล่าวหาว่ามีขบวนการปล่อยข่าวปลอมเกี่ยวกับกรณีที่วุฒิสมาชิกต้องการล้มบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYdTN3T3lCQ1VITDFKWXV4d1UxRXJ1akVXSWt0VHAwTHNIWWxZc2NmNllOY3VZbEpSQ0JVekgtOHZnWlYydFVJOXV0SnRPLWlIMHdPdEoxSEdWNFU?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-16T09:30:01Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับบัตรทอง แต่เป็นการโต้ตอบทางการเมือง",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "cd10ae4b",
+      "title": "ส.อ.ท.ถก “ เอกนัฏ”เร่งแก้ปัญหาต้นทุนค่าไฟ-ก๊าซฯพุ่ง ห่วงกระทบ 32กลุ่มอุตฯอยู่ลำบาก-ค่าครองชีพขึ้น",
+      "summary": "สภาอุตสาหกรรมแห่งประเทศไทย (ส.อ.ท.) หารือกับรัฐมนตรีเอกนัฏเพื่อเร่งแก้ปัญหาต้นทุนค่าไฟและก๊าซที่สูงขึ้น ซึ่งอาจกระทบ 32 กลุ่มอุตสาหกรรมและทำให้ค่าครองชีพของประชาชนสูงขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1FbzYyM0JLN3J4aUZxYmZuczlNZGhhTkctY1BXM2pIbGhPZnpPYl9SY2tlR2hfM0J2NGQ3SjlxUG42blFGR01QQmw1a0RIOC1aN1lWTndCMGNvOThtQzNBZg?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-16T07:03:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ผลกระทบค่าครองชีพทางอ้อม เป็นข่าวด้านอุตสาหกรรมเป็นหลัก"
+    },
+    {
+      "id": "77f05d83",
+      "title": "เลาะปมร้อนงบประกันสังคม! เงินสมทบประชาชนถูกใช้อย่างไร? เปิด 12 ข้อพิรุธงบ 4.8 พันล้าน",
+      "summary": "สื่อ posttoday นำเสนอประเด็นการตรวจสอบการใช้จ่ายงบประกันสังคม โดยระบุข้อพิรุธ 12 ประการในงบประมาณกว่า 4.8 พันล้านบาท และตั้งคำถามถึงการนำเงินสมทบของประชาชนไปใช้ เนื้อหาปรากฏเฉพาะจากหัวข้อข่าวและข้อความสั้น จึงยังไม่มีรายละเอียดเพียงพอเกี่ยวกับหน่วยงานที่เกี่ยวข้องและผลการตรวจสอบ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lU1FDX2FHMkp4Mjh1VWNWVkR6Q2MwbTJVaEpSSE9xNjVMOW5PM3dLY3drcGNXZzBXdm9fNU94b19pakpvN2hMTmNRT2VtUTFWYTNIcDdn?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-17T06:31:00Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "เกี่ยวข้องกับเงินสมทบประกันสังคม แต่เป็นข่าวตรวจสอบเบื้องต้น ข้อมูลจำกัด"
+    },
+    {
+      "id": "372baa18",
+      "title": "โฆษกรัฐบาลปูดแผน จ้องล้ม “บัตรทอง” ปชน.แฉกลับภูมิใจไทย",
+      "summary": "โฆษกรัฐบาลกล่าวหาว่ามีแผนการล้มบัตรทอง และโต้กลับพรรคประชาชนโดยกล่าวหาว่าพรรคภูมิใจไทยเป็นผู้อยู่เบื้องหลัง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1XSmo5dlh5MjJNemFaZUo1ZGFueFM2VDV2OEd6dUJjRDY3OWxXd1BNenFyUXhtbGc1dGR6cXdjdHc2Y1EyZ1hqeXNjcEVOZkZtRjRET0taaFoxVTQ?oc=5",
+      "source": "www.thairath.co.th",
+      "published_at": "2026-12-17T02:12:29Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "เกี่ยวกับบัตรทองแต่เป็นประเด็นการเมือง"
+    },
+    {
+      "id": "3dfe341b",
+      "title": "ประกันสังคมโต้ปมหักหัวคิว รปภ. เปิดที่มาค่าจ้าง 24,600 บาทต่อเดือน",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีมีข้อกล่าวหาเรื่องการหักหัวคิวค่าจ้างพนักงานรักษาความปลอดภัย พร้อมเปิดเผยที่มาของค่าจ้างจำนวน 24,600 บาทต่อเดือน",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSnNsN09pd2FCWmlLVnJvVHN2dXN0cFBhZDRwZFNhQ3pyMjZYRmh0dUdlX2tJN19tWmk0WlRfRFBIVGNMajBiMHMzZzY4aGhBOXF6S0ZhMVNCNU5P?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-17T05:46:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับแรงงานรายได้น้อย แต่เป็นประเด็นเฉพาะ"
+    },
+    {
+      "id": "282c6896",
+      "title": "ประกันสังคม ชี้แจงข่าวปลอมอีเมล-เว็บแอบอ้างเลือกสถานพยาบาล 2570",
+      "summary": "สำนักงานประกันสังคมชี้แจงข่าวปลอมเกี่ยวกับอีเมลและเว็บไซต์ที่แอบอ้างการเลือกสถานพยาบาลปี 2570 เพื่อเตือนให้ผู้ประกันตนระวังการถูกหลอกลวง",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ucVlxOFNUNHdXQks4Z21OaWFaeXRtMDhaekhHYnYyQk16SUFfZFhVb1p3N0xxdGNKVnprUHVIX1A2UXFFN0w0WlR0cVZiOWI5ZFcyN0pBa25iSUtibWZvcmc2M20xQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-16T11:37:09Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อมูลเตือนภัยที่เกี่ยวข้องกับสิทธิประกันสังคม"
+    },
+    {
+      "id": "072a0a0d",
+      "title": "เกษตรกรไทยแบกหนี้ 90% เร่งปั้น \"การเงินสีเขียว\" ฝ่าวิกฤติโลกรวน",
+      "summary": "ข่าวระบุว่าเกษตรกรไทยมีภาระหนี้สูงถึงร้อยละ 90 และกำลังเร่งพัฒนาการเงินสีเขียวเพื่อรับมือวิกฤติโลกรวน ข้อมูลในสรุปข่าวมีเพียงพาดหัวและแหล่งข่าว ไม่มีรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1sYVhOQk1ySW9aVmI5anlISXFYT19pUEtwSExZa3lPenR4WUx4Y2Q2T0FCY0stY2plUlE5emZycGlrcTlhSzNLY0JXa1NtYXhQTHQtNEtaLVZZSThmdk1SRllBMA?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-16T07:05:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "หนี้เกษตรกรสูง แต่ข่าวมีข้อมูลจำกัด",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "1512b705",
+      "title": "ประกันสังคม แจงแล้ว! จ้าง รปภ. 24,600 บาท/เดือน จริงหรือไม่? : เช็กข่าวชัวร์",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีข่าวการจ้างพนักงานรักษาความปลอดภัยในอัตรา 24,600 บาทต่อเดือน ซึ่งเป็นการตรวจสอบข่าวว่าเป็นความจริงหรือไม่",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JZnVVc1Z6dEdKWV9ZUy1HUURIZlhLR25ScW9hMzUxQlFYMG1iemtnekY2UUF1anE2cFpmVF82QTBVV0FjdWVpV0c5RkE?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-16T13:12:10Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "การชี้แจงข่าวเกี่ยวกับค่าจ้างแรงงาน มีผลต่อความเข้าใจของประชาชน",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "3da7562e",
+      "title": "SME เผย ค่าครองชีพ-ราคาน้ำมัน ฉุด ความเชื่อมั่น Q4/69 ลดลง ลุ้น ปี 70 ฟื้นรับท่องเที่ยว",
+      "summary": "ธนาคาร SME D Bank เผยดัชนีความเชื่อมั่นของผู้ประกอบการ SME ในไตรมาส 4 ปี 2569 ลดลง โดยได้รับผลกระทบจากค่าครองชีพและราคาน้ำมัน และคาดหวังการฟื้นตัวของการท่องเที่ยวในปี 2570",
+      "url": "https://www.matichon.co.th/economy/news_6016958",
+      "source": "มติชน",
+      "published_at": "2026-12-17T06:24:15Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "สะท้อนค่าครองชีพ แต่เน้นภาคธุรกิจ SME"
+    },
+    {
+      "id": "ca9c72d0",
+      "title": "ผลสำรวจ ชี้ ปี’70 คนกรุงฯ รายได้เพิ่มขึ้น 10 % แต่..กังวลเรื่องค่าครองชีพ จับจ่ายระวังขึ้น",
+      "summary": "ผลสำรวจชี้ว่าคนกรุงเทพฯ คาดว่ารายได้ในปี 2570 จะเพิ่มขึ้นร้อยละ 10 แต่ยังกังวลเรื่องค่าครองชีพและมีแนวโน้มจับจ่ายอย่างระมัดระวังมากขึ้น ข่าวนี้มีเพียงพาดหัวและแหล่งข่าว ไม่มีรายละเอียดวิธีการสำรวจ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TU19faU9nS00xMFpXTnRYWTdQSjBGZDRPQy11WlB3WFgzYTh4NE1PRDNFblZ6QUlKMFJKd296Uno1LUtiUHd4NlR2cXhGYW9BVWlqeHFJQUh0QTdaU25Z?oc=5",
+      "source": "springnews",
+      "published_at": "2026-12-16T09:02:55Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ความกังวลค่าครองชีพ แต่เป็นผลสำรวจและข้อมูลจำกัด",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "47aeb1a6",
+      "title": "ลุ้นเพิ่มเบี้ยยังชีพผู้สูงอายุ 1,000-3,000 บาทเลยเหรอ? : เช็กข่าวชัวร์",
+      "summary": "เป็นบทความตรวจสอบข่าวลือเรื่องการเพิ่มเบี้ยยังชีพผู้สูงอายุในอัตรา 1,000-3,000 บาท เนื้อหาในแหล่งข่าวที่ให้มาไม่ปรากฏรายละเอียดการยืนยันข้อเท็จจริง",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9IbE9SZHhka3BJXzNMdDVnTFMzOGZCXzRocVJ6M25lWklTNDZNODJVS0NMTU1aaDdNVjJTWUpObnYxeXJUdTB6ZFk3elg?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-16T07:59:24Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับสวัสดิการผู้สูงอายุแต่เป็นข่าวตรวจสอบข่าวลือ ข้อความอ้างอิงไม่ครบ",
+      "first_seen": "2026-12-16"
+    }
+  ]
+}
