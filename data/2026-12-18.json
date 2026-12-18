@@ -1,0 +1,824 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T06:16:39Z",
+  "window": {
+    "from": "2026-12-17T04:15:40Z",
+    "to": "2026-12-18T06:15:40Z"
+  },
+  "stats": {
+    "fetched": 247,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 20251,
+    "ai_output_tokens": 14844,
+    "cost_thb": 0.34,
+    "runs": 1,
+    "kept": 53,
+    "eastern": 1,
+    "national": 52,
+    "new": 48,
+    "followups": 5,
+    "sources": 31
+  },
+  "items": [
+    {
+      "id": "dbf8829f",
+      "title": "“สกลธี”หนุนแก้ พ.ร.บ.บัตรทอง ยันไม่ใช้ร่วมจ่าย แต่เป็น ‘ออนท็อป’ จ่ายส่วนต่างเพื่อระบบยั่งยืน",
+      "summary": "นายสกลธี ภัททิยกุล ประธานคณะกรรมาธิการสาธารณสุข สภาผู้แทนราษฎร สนับสนุนการแก้ไข พ.ร.บ.บัตรทอง โดยยืนยันว่าไม่มีการลดสิทธิประโยชน์และไม่มีการร่วมจ่ายหน้าหน่วยบริการ แต่เปิดช่องให้จ่ายส่วนต่างแบบออนท็อปได้ ให้ข้อมูลเมื่อวันที่ 17 ธันวาคม 2569 ที่รัฐสภา พร้อมระบุว่าเงินบำรุงโรงพยาบาลติดลบ",
+      "url": "https://www.hfocus.org/content/2026/12/40637",
+      "source": "Hfocus",
+      "published_at": "2026-12-17T10:20:54Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "ร่างกฎหมายระบบหลักประกันสุขภาพที่กระทบสิทธิผู้มีรายได้น้อย"
+    },
+    {
+      "id": "eb30ed2e",
+      "title": "ปภ. - ออมสิน โอนเงินเยียวยาน้ำท่วมวันนี้ รวมกว่า 69 ล้านบาท 10,985 ครัวเรือน รวม 4 จังหวัด",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัยร่วมกับธนาคารออมสินโอนเงินเยียวยาอุทกภัยในวันนี้ รวมกว่า 69 ล้านบาท ให้แก่ 10,985 ครัวเรือน ใน 4 จังหวัด",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qOThjdHRiTXItU0dsb2UzeHBXSnJNUmxhZVBRVHFIcUhVd2kxNG5GSkp1QTlFS3NEekdmTm5iM1Q0YkQ1Ym5JZVhxc0ZtYjExeHNIRUxZaTJaRldJTjY3b2o5eHN2aDVyYURCLQ?oc=5",
+      "source": "NBT CONNEXT",
+      "published_at": "2026-12-17T09:06:21Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาโอนถึงครัวเรือนจริงพร้อมตัวเลขชัดเจน"
+    },
+    {
+      "id": "780e1836",
+      "title": "ปภ.-ออมสิน โอนเยียวยาน้ำท่วมเพิ่ม 2,693 ครัวเรือน ใน 10 จว. กว่า 17 ล้านบาท",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัยร่วมกับธนาคารออมสินโอนเงินเยียวยาอุทกภัยเพิ่มเติมให้ 2,693 ครัวเรือน ใน 10 จังหวัด รวมวงเงินกว่า 17 ล้านบาท",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hR0tsdnFtam1aQ0ppcmd4VTVIdHJqVG5pN2pQSTFNbFlPMXJVbUNQV2xLNU1VUmFCSUs1Y3RtQWthYk54Y2VpR2xMaWF5OUFkRlJKZElHeFM?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-17T09:00:25Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "เงินเยียวยาโอนถึงครัวเรือนจริงพร้อมตัวเลขชัดเจน"
+    },
+    {
+      "id": "4235d590",
+      "title": "สภาผู้บริโภค ยื่นขยายฟังความเห็นร่าง พ.ร.บ.บัตรทอง อีก 30 วัน เหตุ กลุ่มเปราะบางเข้าไม่ถึง",
+      "summary": "สภาผู้บริโภคยื่นขอขยายระยะเวลารับฟังความเห็นร่างพระราชบัญญัติบัตรทองออกไปอีก 30 วัน โดยให้เหตุผลว่ากลุ่มเปราะบางยังเข้าไม่ถึงข้อมูลและการมีส่วนร่วมในการแสดงความคิดเห็น",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE54WXRFV2lmUEpDYVJ3SmR3RmV3cFQzZHpRemJrN1NDMHdZZGlNMnZzMmJTTWREOUM3QTlYOXdjYnprWE92dVB3eHJmUnJGMmczazBtWHZNWmRlZ0dx?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-17T04:37:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "ร่างกฎหมายสิทธิบัตรทองและกลุ่มเปราะบาง"
+    },
+    {
+      "id": "ef69b7db",
+      "title": "แก้กฎหมายบัตรทอง ไม่ใช่ร่วมจ่าย แต่จ่ายส่วนต่างเองได้ เพื่อให้ 30 บาทอยู่รอด",
+      "summary": "มีการระบุแนวทางแก้กฎหมายบัตรทองว่าไม่ใช่การร่วมจ่าย แต่ผู้ป่วยสามารถจ่ายส่วนต่างเองได้ เพื่อให้ระบบบัตรทอง 30 บาทดำเนินต่อไปได้",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xd1hGMlhtUmNUbXJ5cEdIVkVUODRHdDBZc20tTTJRNVZkWU1qcFF3RThWck5CRWpIeTljRWRlNTMzVWFGdEptWnFXdVQ3V3Bv?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-18T04:16:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เป็นการแก้กฎหมายระบบสุขภาพที่กระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "b415a58c",
+      "title": "เพิ่มสิทธิประโยชน์! เปิดตัวโครงการจัดรถรับส่งผู้ป่วย \"ปทุมธานีแคร์\" หาหมอตามนัด ไร้กังวลค่าเดินทาง",
+      "summary": "องค์การบริหารส่วนจังหวัดปทุมธานี ร่วมกับ สปสช. เขต 4 สระบุรี และมูลนิธิเส้นด้าย เปิดตัวโครงการ \"ปทุมธานีแคร์\" จัดรถรับส่งผู้ป่วยบัตรทองไปพบแพทย์ตามนัด สำหรับผู้สูงอายุ 60 ปีขึ้นไปที่เดินทางลำบาก ผู้ถือบัตรคนพิการ ผู้มีปัญหาการเคลื่อนไหว และผู้มีปัญหารายได้ เพื่อลดค่าใช้จ่ายการเดินทาง",
+      "url": "https://www.hfocus.org/content/2026/12/40636",
+      "source": "Hfocus",
+      "published_at": "2026-12-17T10:16:04Z",
+      "category": "health",
+      "provinces": [
+        "ปทุมธานี"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการระดับจังหวัดที่ช่วยลดค่าใช้จ่ายจริงแก่กลุ่มเปราะบาง"
+    },
+    {
+      "id": "b961333b",
+      "title": "‘ปภ.-ออมสิน’ โอนเยียวยาน้ำท่วมเพิ่ม ครอบคลุม 10 จังหวัด วงเงินกว่า 17 ล้านบาท",
+      "summary": "กรมป้องกันและบรรเทาสาธารณภัยร่วมกับธนาคารออมสินโอนเงินเยียวยาอุทกภัยเพิ่มเติม ครอบคลุม 10 จังหวัด วงเงินรวมกว่า 17 ล้านบาท",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBQdy1FdWxIWHNhdzN6Q19tNWxyQ2Z3ZU9QaGp4dVhaalFLcExJcVdUQm9Wa1lLcHlLajJMdEFiYkJYWURlV2J6TEpjdnVHTTdOakJJ?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-17T08:27:00Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินเยียวยาถึงมือประชาชนจริงในหลายจังหวัด"
+    },
+    {
+      "id": "a2421845",
+      "title": "สภาผู้บริโภค จี้ ปธ.สภา ขยายเวลารับฟังความเห็น พ.ร.บ.บัตรทอง ชี้ให้แค่ 15 วัน หวั่นกระทบสิทธิคนไทย",
+      "summary": "สภาผู้บริโภคเรียกร้องให้ประธานสภาขยายระยะเวลารับฟังความเห็นต่อร่างพระราชบัญญัติบัตรทอง ซึ่งกำหนดไว้เพียง 15 วัน โดยเห็นว่าอาจกระทบสิทธิของประชาชนชาวไทย",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zeXZ4M0pIT1RrNWZEWnR1RW9PcnNNZjUzbGhDNlNNNWRmUVhrejlzc2tSOGFlY2hkS0hkR3dTNVZGUUZjMEVmaGdLckZhcENGOHdxU1NGVjhPSEk?oc=5",
+      "source": "www.thairath.co.th",
+      "published_at": "2026-12-17T04:52:25Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ข้อเรียกร้องเรื่องระยะเวลารับฟังความเห็นกฎหมายบัตรทอง"
+    },
+    {
+      "id": "2ac1d9c8",
+      "title": "\"สกลธี\" จี้ รัฐเร่งเบิกจ่ายงบโรคหายาก ยันร่างแก้ พ.ร.บ.บัตรทอง ไม่ล้มสิทธิ-ไม่เรียก \"ร่วมจ่าย\" พร้อมแนะตั้งเจ้าภาพคุมสารพิษ-ใช้วิธีทางการทูตกับจีน",
+      "summary": "นายสกลธี ภัททิยกุล จี้ให้รัฐเร่งเบิกจ่ายงบโรคหายาก ยืนยันร่างแก้ไข พ.ร.บ.บัตรทองไม่ล้มสิทธิและไม่มีการเรียกเก็บ 'ร่วมจ่าย' พร้อมเสนอให้ตั้งหน่วยงานรับผิดชอบควบคุมสารพิษ และใช้วิธีทางการทูตกับประเทศจีน ข่าวเผยแพร่โดย banmuang.co.th",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12WjBITmtHNGtfVndTc1pqY3pPTDBzZ3U3MUpveUdRaG1WSHBZZXF4VVJkemxSc3hoWUlPUzRhTC1FSTZ4eld4U2wyTkNRM2xIbnM5ZVUwaHVUQQ?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-17T12:53:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "ยืนยันไม่มีร่วมจ่ายและคงสิทธิบัตรทอง"
+    },
+    {
+      "id": "288a0ffd",
+      "title": "‘สกลธี’ จี้รัฐเร่งเบิกจ่ายงบโรคหายาก ยัน ร่างแก้ พ.ร.บ.บัตรทอง ประชาชนต้องได้รับสิทธิไม่ต่ำไปจากเดิม",
+      "summary": "นายสกลธี ภัททิยกุล เรียกร้องให้รัฐเร่งเบิกจ่ายงบประมาณโรคหายาก และยืนยันว่าร่างแก้ไข พ.ร.บ.บัตรทองต้องให้ประชาชนได้รับสิทธิไม่ต่ำไปกว่าเดิม ข่าวเผยแพร่โดย LINE TODAY เนื้อหาในแหล่งข่าวจำกัดเฉพาะหัวข้อ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yRkMxOEJ0QTIwMmhoV0VRRXRtSVdBOEx5a3JQZm5FZ2sycTAyMlZTZWdsV1IwY28wTDBVZ1lYZ3VxNWlmbW8yaVg5dVhENmxuSDBSU1FR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-17T12:17:45Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "ยืนยันคงสิทธิบัตรทองของประชาชน"
+    },
+    {
+      "id": "b6958ab6",
+      "title": "“สกลธี” เผย กมธ.สธ. ชงแก้ “กฎหมายบัตรทอง” ไม่ให้ประชาชน ร่วมจ่ายหน้าหน่วย",
+      "summary": "สกลธี แถลงว่าคณะกรรมาธิการการสาธารณสุขเสนอแก้ไขกฎหมายบัตรทองเพื่อไม่ให้ประชาชนต้องร่วมจ่ายค่าบริการที่หน่วยบริการ ข่าวไม่ระบุวันที่มีผลบังคับใช้",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PeDA0ankxZTdxR1d0VDVXajlDZk5EQVVmbk5hYks4NGZBaG5qdFFkcUF2Z3lXd29YMzJNQnFvQ0dBbGk0NmRTY3RKaFo1M2c1YUZ2em93YndVMG8?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-17T08:58:53Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "ข้อเสนอแก้กฎหมายที่เกี่ยวข้องกับค่าใช้จ่ายของประชาชนโดยตรง"
+    },
+    {
+      "id": "a1901f2a",
+      "title": "อย่าปล่อยสิทธิทันตกรรมให้เสียเปล่า! ประกันสังคม ชวนผู้ประกันตน ม.33 และ ม.39 รีบใช้สิทธิทำฟันก่อนสิ้นปี 2569",
+      "summary": "สำนักงานประกันสังคมชวนผู้ประกันตนมาตรา 33 และมาตรา 39 ให้รีบใช้สิทธิทันตกรรมก่อนสิ้นปี 2569 เพื่อไม่ให้สิทธิที่มีอยู่ต้องสูญเสียไป",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE55dTNiWDlyS2R3ak92cGdrMFFSa0lmd1VIc3FUSlZacFJJMy1yeWwtbWVhcEg3Tnd3OXFMaWdjdTBGYmJvN1ZJWlZoMnROMzN2U01J?oc=5",
+      "source": "สวพ.FM91",
+      "published_at": "2026-12-18T03:30:44Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีกำหนดเวลาและสิทธิประโยชน์ชัดเจนสำหรับผู้ประกันตน"
+    },
+    {
+      "id": "185e8ba9",
+      "title": "💳 สวัสดิการแห่งรัฐนัดโอน 18 ธ.ค. เงินเพิ่มเบี้ยความพิการ 200 บาท ใครได้ เช็กบัญชีไหน",
+      "summary": "สวัสดิการแห่งรัฐกำหนดโอนเงินในวันที่ 18 ธันวาคม โดยมีเงินเพิ่มเบี้ยความพิการ 200 บาท ข่าวระบุให้ตรวจสอบบัญชีที่จะได้รับเงิน",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mM21jbjRCSFh5N3NaUFV1RkZqVDMzaUNoMDMxQWpuRVV1dTNubWlUWWt4Vk81LXlRa05XQ2FNVjV5WW52NDRURm1ZQTdHb3lMT3ktUA?oc=5",
+      "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "published_at": "2026-12-18T01:45:46Z",
+      "category": "disability",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "การโอนเงินจริงและเบี้ยความพิการ แต่ยังไม่ระบุจำนวนผู้ได้รับ"
+    },
+    {
+      "id": "c5bad9d1",
+      "title": "สกลธี จี้รัฐเร่งเบิกจ่ายงบโรคหายาก ยันร่างแก้พ.ร.บ.บัตรทอง ไม่ล้มสิทธิ",
+      "summary": "นายสกลธี ภัททิยกุล จี้ให้รัฐเร่งเบิกจ่ายงบประมาณสำหรับการรักษาโรคหายาก และยืนยันว่าร่างแก้ไข พ.ร.บ.บัตรทองจะไม่ล้มสิทธิของประชาชน ข่าวเผยแพร่โดยอมรินทร์ทีวี ช่อง 34 เนื้อหาในแหล่งข่าวจำกัดเฉพาะหัวข้อ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5vMzExM2NMV2RKMW9OQWRfUU80MXBIbUVITVlGbzBRclVHVTBzZXVMNVY3R25tSHdHLVVIZUNJLXJOVU5TN0tDOXRZSnVKMlBubjY1WHpCWQ?oc=5",
+      "source": "อมรินทร์ทีวี ช่อง 34",
+      "published_at": "2026-12-17T11:18:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "เกี่ยวข้องกับสิทธิการรักษาของประชาชนผ่านบัตรทอง"
+    },
+    {
+      "id": "19d3b9c3",
+      "title": "POLITICS: ‘สกลธี’ จี้รัฐเร่งเบิกจ่ายงบโรคหายาก ยัน ร่างแก้ พ.ร.บ.บัตรทอง ประชาชนต้องได้รับสิทธิไม่ต่ำไปจากเดิม ขอไม่เรียก ‘ร่วมจ่าย’ ชี้ ร่างของ อนุ กมธ. ‘เปิดทางเลือก’ ให้ผู้ป่วยจ่ายส่วนต่างเพิ่มได้ แนะตั้งเจ้าภาพคุมสารพิษ-ใช้วิธีทางการทูตกับจีน วันนี้ (17 ธ.ค. 69) นายสกลธี ภัททิยกุล ในฐานะประธานคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร เปิดเผยภายหลังประชุมคณะกรรมาธิการฯ ติดตามความคืบหน้าการเข้าถึงยาของผู้ป่วยโรคหายาก การแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) และปัญหาสารพิษตกค้างในหลายจังหวัด นายสกลธี กล่าวว่า ปัจจุบันยังมีปัญหาความเหลื่อมล้ำระหว่างกองทุน และยาสำหรับโรคหายาก เช่น โรคกล้ามเนื้ออ่อนแรง (SMA) ยังไม่สามารถเข้าสู่บัญชียาหลักแห่งชาติได้ แม้สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) จะตั้งกรอบงบประมาณไว้ แต่การพิจารณายังติดขัด และไม่สามารถเริ่มเบิกจ่ายได้จริง นอกจากนี้ ยังมีความกังวลเรื่องความต่อเนื่องของงบประมาณที่ตั้งไว้เพียง 5 ปี รวมถึงข้อจำกัดด้านกฎระเบียบของสำนักงานคณะกรรมการอาหารและยา (อย.) หากต้องนำเข้ายาที่มีราคาถูกกว่าจากจีน หรืออินเดีย ซึ่งผู้แทน อย. ยังไม",
+      "summary": "นายสกลธี ภัททิยกุล ประธานคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร เรียกร้องให้รัฐเร่งเบิกจ่ายงบประมาณสำหรับโรคหายาก เช่น SMA ที่ยังเข้าบัญชียาหลักแห่งชาติไม่ได้ และยืนยันว่าการแก้ร่าง พ.ร.บ.บัตรทองต้องไม่ลดสิทธิประชาชน พร้อมไม่เรียกว่าการร่วมจ่าย (วันที่ 17 ธ.ค. 69)",
+      "url": "https://news.google.com/rss/articles/CBMinAdBVV95cUxOcXNXM3B6eG1OczdQNmNMUzh1eEQ5ZGJYZ0wyZi1xNkV1cFVYYkdsM1VkbnlQLUNTSVQxZXItRHZQdGU1WU9JVy1HUS1kdXdwc3QxWEVMX3dIUVhHRDlJVW1KWlVlempYYlZLV2l5THdrb29ZWHhXZHpvUjdEMDFNc3ZZZGdNUjg4UkVOSTJWMDMwZER3MDJWT0toWVJxU0RreE53RDhOUWZPaTdWUjhFd3F6YU85dDktR2oycjNnTlU4WFpfMUtaaVl4S2xQNVBjb2tySTA2U09uZ1VaazdSYUJ3QjBkY2tCZ0lwNV9vLTBPWDNvQVZ5bm1MUXdxUWFrWENrc3FKWlJJSzRzUmhzdTk4dGU4bDNEZXNLbDlWbjVJb242S2o3Z0tyRjRDV2F0bEx2UllJeUc1MGdrekpTdklGZTFraGNYdXBSTk5Qcjd5RFF4M3FmcDRKMEFXaWpfNlhDNXNjTDQzM1N1c0J5ZlJPamZYNjR0VXZZbUp0YjVlaVI3eFF3Q2MwdXlnaGl5cUF3eUdRVUtVaDhzYm1XQWtTdWtfOFdxemZ0MGZwV09IUnRlRG53WUVuaWxkQ0lTY3NoS1pHN0V4WWszVnhrSW9wdEVBeW5LTUd4aVNhcDA3eHdqc2Fta3haU1lGbXNoeEx5TVNTX1ZVYlB0M2RyVTVQUDVrNkI1SWFiWVNCS01VbGdJdFJKUjZocks5WVdkdGhxaGx2RFF5WEZneGNGV0RDQWlSQWhQMUcwZzRodGdSSm1PRnlWVDNRdWFFeEFHWENVRFFaMGlaUTlmMnktN0E2blFPR2xGbE4xSW9lbTJfREtGNE5rUnA3RnFBa3EtcmxCWDZnbjN2R2h5am82OThtSUVMMkdqVW13S01JTFVBbGJOX2dLMVpBVzVUdWtKTTBoc0p5Nll1M24yQ0hncTlDdFJ3SjJIbWRWYllrLTF6UFVMX1RtTGNuTmRzY1I0emtBZUNRSTRkY2FuZXAweHhSTy1LTE9FS080NWJDRnBnY0dTdEUzV0lVaDdEN0FiZy1XemxMTnlhZlQ3VTQyMmNLcHloUVF2Y3lCZzlTZUtDQlI5RFR2T3Y3VnJ6Zzg3cXhGQjZsM2R6UExwbFpET0hydUh5ZDNnU1JKX3ZPNlNtYjRaaDV4TnIyUzI3ek04YmFTZ3lnb0tPeDZaRm84VlZTUDg1dkh0RmNXUTdjMWRyWXgxTExrSGJRalU?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-17T10:47:52Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ประเด็นการเข้าถึงยาและสิทธิบัตรทองระดับชาติ"
+    },
+    {
+      "id": "d13b78d5",
+      "title": "'กมธ.สธ.' หนุนแก้ 'บัตรทอง' เปิดช่องจ่ายเพิ่มสำหรับความต้องการพิเศษ",
+      "summary": "คณะกรรมาธิการด้านสาธารณสุขของสภาหนุนการแก้ไขกฎหมายบัตรทอง โดยเปิดช่องให้มีการจ่ายค่าบริการเพิ่มเติมสำหรับผู้ที่มีความต้องการพิเศษ ซึ่งเป็นประเด็นที่ส่งผลต่อการเข้าถึงบริการของผู้มีสิทธิบัตรทองทั่วประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fUnZMUElXNi11VXl5dE9BRmQxQWF4cEJock43cnM1b0d0bGNKN1hXY0tkWEpOTUNEclVsb0g0dVdseF9rM09KYUdCM3MtaC1Sa05GclZn?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-17T10:25:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "แก้กฎหมายบัตรทองมีผลต่อผู้มีสิทธิโดยตรง"
+    },
+    {
+      "id": "b9effe28",
+      "title": "บอร์ด สปสช. ไฟเขียวเพิ่มค่าจัดหาอวัยวะปี 70 จาก 4 หมื่นเป็น 6 หมื่น",
+      "summary": "บอร์ด สปสช. อนุมัติเพิ่มค่าจัดหาอวัยวะสำหรับปีงบประมาณ 2570 จากเดิม 40,000 บาท เป็น 60,000 บาท",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1zVDRNS1dWUnc0dm5keldHTV9RSzM5XzRseURWcEl3aXZldXVkOVlscGF1ODlIWVhLNmFVR1lfTXJSNnJMZExkU0sxbmpCYkcwaUpHcDVNcnNOeHhMTjE0cmlFVUljZmFac24tb2JWekRUS0xvWVdjdWFqVXo?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-17T09:03:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีการเปลี่ยนแปลงตัวเลขงบประมาณที่ชัดเจนและมีผลต่อผู้ป่วย"
+    },
+    {
+      "id": "cd590970",
+      "title": "กมธ.สธ. ยันแก้กฎหมายบัตรทอง ไม่มีร่วมจ่ายหน้าหน่วย แต่เปิดช่องออนท็อปบริการได้ ไม่กังวลระบอบน้ำเงิน",
+      "summary": "คณะกรรมาธิการการสาธารณสุขของวุฒิสภายืนยันว่าร่างแก้ไขกฎหมายบัตรทองจะไม่มีการร่วมจ่ายหน้าหน่วยบริการ แต่เปิดช่องให้มีการออนท็อปบริการได้ และระบุว่าไม่กังวลเรื่องระบอบการเมือง",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fQUR5XzZLMDdsbGZLU1JKQ2FVR012ZmFUdkdBTC14TU9pUURpdFp5ZnhndmE4VUp5anFYX2hJcVg3NmVnTExDb2pxc3dBRmVkU0hB?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-17T07:38:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ประเด็นการร่วมจ่ายค่าบริการที่กระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "2b75ef7e",
+      "title": "Ch7HD. . ทุกความสูญเสีย...เราพร้อมอยู่เคียงข้างคุณ จากเหตุการณ์ไม่คาดฝันที่จังหวัดสุพรรณบุรี สำนักงานประกันสังคม เร่งลงพื้นที่ดูแลครอบครัวผู้ประกันตนที่สูญเสียจากการประสบอันตรายขณะปฏิบัติงาน พร้อมอำนวยความสะดวกและมอบสิทธิความคุ้มครองจาก กองทุนเงินทดแทน เพื่อช่วยบรรเทาความเดือดร้อนและเป็นหลักประกันให้ครอบครัวเดินหน้าต่อไปได้ เพราะกองทุนเงินทดแทน ไม่ได้ดูแลเพียงลูกจ้าง แต่ยังพร้อมดูแลครอบครัวในวันที่เกิดเหตุไม่คาดฝัน 📞 สอบถามข้อมูลเพิ่มเติม 1506 กด 1 ฟรีตลอด 24 ชั่วโมง หรือที่ www.sso.go.th #สำนักงานประกันสังคม #กองทุนเงินทดแทน #ดูแลคุ้มครองลูกจ้าง #ประสบอันตรายจากการทำงาน",
+      "summary": "สำนักงานประกันสังคมลงพื้นที่ดูแลครอบครัวผู้ประกันตนที่สูญเสียจากการประสบอันตรายขณะปฏิบัติงาน ที่จังหวัดสุพรรณบุรี โดยอำนวยความสะดวกและมอบสิทธิความคุ้มครองจากกองทุนเงินทดแทน เพื่อบรรเทาความเดือดร้อนของครอบครัว ประชาชนสอบถามข้อมูลเพิ่มเติมได้ที่ 1506 กด 1 ตลอด 24 ชั่วโมง หรือเว็บไซต์ www.sso.go.th",
+      "url": "https://news.google.com/rss/articles/CBMinAhBVV95cUxORjhOZ2g1aXliN2puckt6N0dXcV9CQk54a1k5OVVnOGctdHNGbEVCWDBLSFZ0V3BVQ3hCMWZ2ZVJsajFaMG1JMWx3ZTVGWW1OQmZoOTlZcXl3RzQ0am45RDZCZnBJaUFFTXdiSTd1cFBqMzEtR0J5QnNRTlRycTlSVFVjTExHdHY5R2plZzAzVmt0bVA3SWpoaFd5cENuTmJPTVBreU1mYjlnYmJuQlJON2dJX0twOHJMbkJRNGxLNWRQaERzRThLb0Qtc1NMRlNCS25PcWtOdm1KYnBLMTlPbWM2ZXFtaDhEV0lHNkhraWM2TXNUWkVCcFJLZFZoX1Y4ZEhjejNFOFZVNVQwTEt1dmRZM1dwS0ZMM01OdFRUdUJmOTEwdm9ZNG9TZUp6dTQwMXpzNU8zemtZVHh4R1ZpbFVMbEUtOFhfdUZXMk0tYXN6bEhhOVlrclU0WFVQSnZ3cFZxeHlOMDdnek83cEFrQzhNa29BT25CVjdxQlhlZ0xqUUlaaXRESjA3bjdLTlp1MTJJbG85bEsyc3FHbGtLaHk1amhFQ0hsN3Vtd1YyUTM0cnU5b1J1ZW84bzlBcXhTOU4wMW1VeHR6QkFOdWo5TXd3eTRGdVNlRjZ0WUVxZTFPWmh4bnlkdXhHYzVKN2V0R0JKdjVFOTVVS3BiaWpaTnJ3MmVnTmxJOEtockF1eGUyVHY1TnhvQk83QVkzUG1GRlZVdHQzNlEzTk0tMTd1X0RubDAtN21abFdKa0xNVWJtUlc3MGR5dUZqLVpNQlJXQ1MtTkMyNmdGaXJVUFRaM05UWnBTc25uLWl0eUlTSUV4WVVvNkltdjZNamgzM2RRWVhnYU1zd3RQWVZKVDVyMFNzeGc2ZENVb0JUdzI1OURjb3RLa1A5SlkxYkpTZWdBS2pIYjJmS3dFcGtGaVdHMnJ4d3BHTzJmSHJhdzFWUkNlZTBwSEdHOWcwUk01RndsUDU3X3lBblM3NU9uZ0JjQXVROW5pR0ZaMlFYb2g1aTJFMHVIYVloa2VsQ013a000RzZlWFRWVzU1WFR5Z3NaTmdTSEZFSHMtdGJ4eUprQ3dBZFdhZXBrXzNRNWNjUm5mQl91V2dQYm4wX3VZZHlIR1R0WFlDMW1NWkpleWQ5bHFqQ1ZIaW9RUXBMdlZlNnBXYlRLTmFSS3RYeHJQaTBuSl9yWlAxMkRXLVRIbjBLRmIwR1lhRFJIRFpmNGo4dk50bDdFMnN1eUNvN3h0bjZFanh0V0N5dzhsRERfaGxFQXkzWXVEVWFVYnJuT0JWRVkyY2RXZGNaS3NhY1ZPTFNqcHYwbTFCOFNoWm1nTlpfT0taQ0JLZ2UwSFhkMVZSbW5STGpqMWVUSnNUYllMbUZEZVE5QlZPUEhOaUdPcA?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-18T02:15:36Z",
+      "category": "employment",
+      "provinces": [
+        "สุพรรณบุรี"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการช่วยเหลือจริงในพื้นที่และช่องทางติดต่อ"
+    },
+    {
+      "id": "a7b93d97",
+      "title": "‘พม.’สั่งขยาย หมอข้างบ้าน กคช.เดินหน้า เปิดเพิ่ม5แห่ง",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์สั่งการให้ขยายโครงการหมอข้างบ้าน โดยการเคหะแห่งชาติเดินหน้าเปิดให้บริการเพิ่มอีก 5 แห่ง เพื่อให้ผู้อยู่อาศัยในชุมชนเข้าถึงบริการด้านสุขภาพได้ใกล้บ้านมากขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Hck5IekFnOXM1RmJRNXVrakpTSjJKSjFrQXdvWjMzOXlyZFZUZkhZcW9QUkpLSF9hVmV6ODZzRkN0QUxEdEZNSTV5QWRDaDVRaXNUSkp2eTIzbWlaMWx0ek51N1lFb3YwYjgyNThjdHRUYWIxWFE?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-17T23:17:22Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ขยายบริการสุขภาพใกล้บ้านแก่ประชาชน"
+    },
+    {
+      "id": "2eeff80e",
+      "title": "‘คลินิกกายภาพบำบัด’ เชียงราย พาบริการ ‘บัตรทอง’ ไปถึงบ้าน เพิ่มฟื้นฟูจาก 3 เป็น 14 ครั้ง",
+      "summary": "คลินิกกายภาพบำบัดในจังหวัดเชียงรายนำบริการผู้ป่วยบัตรทองไปถึงบ้าน และเพิ่มจำนวนครั้งของการฟื้นฟูสมรรถภาพจากเดิม 3 ครั้งเป็น 14 ครั้ง ข่าวไม่ระบุวันที่เริ่มดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DYnpPajd3LXk2azZXYkhCMFhoRnpQUnVQbEpVMW5meFhjWkp4Z2UtN2Z2YnVqRVBJSDJKV2VydzVrRTFneDQ5SGFpTF93T0dYeXNFcGstblZtMDA?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-17T07:03:02Z",
+      "category": "health",
+      "provinces": [
+        "เชียงราย"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "บริการจริงที่ประชาชนผู้ใช้บัตรทองได้รับในพื้นที่"
+    },
+    {
+      "id": "83a73c78",
+      "title": "'สภาผู้บริโภค' จี้ขยายเวลาถกร่าง พ.ร.บ.บัตรทอง อีก 30 วัน หวั่นกลุ่มเปราะเข้าไม่ถึง",
+      "summary": "สภาผู้บริโภคเรียกร้องให้ขยายเวลาการพิจารณาร่าง พ.ร.บ.บัตรทองออกไปอีก 30 วัน โดยให้เหตุผลว่ากลุ่มเปราะบางอาจเข้าไม่ถึงการแสดงความคิดเห็น ข่าวเผยแพร่โดย Thaipost.net เมื่อวันที่ 17 ธันวาคม 2569",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9oa1RpcG5lcnYyTDdKcFhudWNpTVR4WTRaeWY1RVNoSGdWLWFINjVKTE9Ib2hMSkl4Q3V6SEwzc1NUM3FiSE80N0FEUVo4aWdqUVdrMXpYOU1fQQ?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-17T05:03:29Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ข้อเรียกร้องขยายเวลาที่ระบุผลต่อกลุ่มเปราะบางโดยตรง",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "72cfdd29",
+      "title": "อบจ.ปทุมฯ ผนึก สปสช. - มูลนิธิเส้นด้าย เปิดโครงการรถรับส่งผู้ป่วย ‘ปทุมธานีแคร์’ ไปหาหมอตามนัด ไม่ต้องกังวลค่าเดินทาง",
+      "summary": "องค์การบริหารส่วนจังหวัดปทุมธานี ร่วมกับ สปสช. และมูลนิธิเส้นด้าย เปิดโครงการรถรับส่งผู้ป่วย ชื่อ 'ปทุมธานีแคร์' เพื่อพาผู้ป่วยไปพบแพทย์ตามนัดโดยไม่ต้องเสียค่าเดินทาง ข่าวไม่ระบุวันที่เริ่มโครงการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOEFVdTFNUG42SUZyaDkzbFJ0WjhLdXREVjBhRl9Za1BCNzM0bjZYdVl3NXN4eDlmTkFNWmVCSy1iUU5oWVRlN0tEalNEaXozS0VhdDFxSTE2ekk?oc=5",
+      "source": "thecoverage.info",
+      "published_at": "2026-12-17T10:03:26Z",
+      "category": "health",
+      "provinces": [
+        "ปทุมธานี"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "บริการลดภาระค่าเดินทางของผู้ป่วยในพื้นที่จริง"
+    },
+    {
+      "id": "0e0190b1",
+      "title": "สภาผู้บริโภค ยื่นปธ.สภาฯ ขยายเวลารับฟังความเห็น ร่างพ.ร.บ.บัตรทอง อีก 30 วัน",
+      "summary": "สภาผู้บริโภคได้ยื่นหนังสือต่อประธานสภาผู้แทนราษฎร ขอขยายระยะเวลารับฟังความเห็นต่อร่างพระราชบัญญัติบัตรทองออกไปอีก 30 วัน ข่าวเผยแพร่โดย Hfocus.org",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6TmhwTFIydlFYM25vMVJVUDJKT29pcGVfNG5pb0xXLWlxakhiUlhzY09lbV9lNlJUSmpCeXJVdzcxRHdJb1Z4Vkw4M05fT0lEZ0xzQkhnYw?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-17T05:15:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "มีการยื่นข้อเสนอขยายเวลาอย่างเป็นทางการต่อสภาฯ"
+    },
+    {
+      "id": "a0a0c604",
+      "title": "สภาผู้บริโภค ค้านรื้อกฎหมายบัตรทอง - บุกยื่นหนังสือ สภา | โชว์ข่าวเช้านี้ | 18 ธ.ค. 69",
+      "summary": "สภาผู้บริโภคคัดค้านการรื้อกฎหมายบัตรทอง และได้เข้ายื่นหนังสือต่อสภา ตามรายงานข่าวเช้าวันที่ 18 ธันวาคม 2569",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00MEJtSkxSNGNRMWNKMmVGcW9rUnJNTW53WW81bkFSeElFckttVmdEdXh1R1dXSllhaS1lS0MtRjhBcU1uMTZpeXNYcmlOTU5zOGRjaQ?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-18T04:45:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มีการคัดค้านและยื่นหนังสือต่อสภาเกี่ยวกับบัตรทอง"
+    },
+    {
+      "id": "35c36f2b",
+      "title": "'สกลธี' เผย เร่งบรรจุยา Risdiplam รักษาโรคกล้ามเนื้ออ่อนแรง พร้อมแจงปมแก้ พ.ร.บ.บัตรทอง",
+      "summary": "นายสกลธี ชี้แจงความคืบหน้าในการเร่งบรรจุยา Risdiplam สำหรับรักษาโรคกล้ามเนื้ออ่อนแรง และอธิบายประเด็นการแก้ไขพระราชบัญญัติบัตรทอง ซึ่งเกี่ยวข้องกับการเข้าถึงยารักษาโรคของผู้ป่วยในระบบหลักประกันสุขภาพ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NQjBQQ1NaZUZMOWo2d2doUnRrN2lEUGZka09fN0JkUGVOQ041WjJkOXdxazRLdzd4YldIWDhlTDhZdWFCczNkWE92RUp0T1JtZG16T3pzdw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-17T14:34:16Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "การบรรจุยาเข้าระบบและแก้กฎหมายบัตรทอง"
+    },
+    {
+      "id": "8be19783",
+      "title": "เปิดสิทธิแล้ว บัตรคนจนปี 2570 ได้เงินช่วยเหลืออะไรบ้าง วงเงินครบทุกด้าน | มุมข่าว",
+      "summary": "รายการข่าวนำเสนอการเปิดสิทธิบัตรคนจนปี 2570 และเงินช่วยเหลือที่ผู้ถือบัตรจะได้รับในด้านต่าง ๆ โดยระบุวงเงินครบทุกด้าน เนื้อหาในข่าวที่ให้มาไม่ระบุรายละเอียดตัวเลขเฉพาะ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pcHJxZmRVRWZhSTFDdkpNNjVOMXNfcmtKeVYxcFZEUWZRUWxnOXVtZ0NtNFVRUGJRZHFWemNFcU9RSkxDazhNRklxUmQwWHZId0RaNWVR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-17T13:05:41Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "สวัสดิการคนจนที่มีผลต่อประชาชนโดยตรง แต่ข้อมูลในสรุปจำกัด",
+      "first_seen": "2026-12-16"
+    },
+    {
+      "id": "0a670e0a",
+      "title": "'สภาองค์กรผู้บริโภค' ขอ สภาฯ ขยายรับฟังความเห็น ร่างกม. บัตรทอง",
+      "summary": "สภาองค์กรของผู้บริโภคขอให้สภาผู้แทนราษฎรขยายระยะเวลารับฟังความเห็นต่อร่างกฎหมายบัตรทอง ข่าวเผยแพร่โดย bangkokbiznews เมื่อวันที่ 17 ธันวาคม 2569 เนื้อหาในแหล่งข่าวจำกัดเฉพาะหัวข้อ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5fVHZPbkNycVJ2Tk53ZUZ5VHEwQ2lseFB1UWpzdjNETFpyMGhmUEdCUHJpOTV3REcyMzFxMUtYVUVLSjZCNjJ1dFNibFpfWFZOVGVSeDZtU05BRVk?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-17T04:21:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "กระบวนการรับฟังความเห็นต่อกฎหมายที่กระทบผู้ใช้บัตรทอง",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "0377806d",
+      "title": "‘สภาผู้บริโภค’ ค้านเปิดรับฟังร่างแก้ กม.บัตรทองแค่ 15 วัน เหลือวันทำการจริง 9 วัน ชงยืดเวลาถึง 22 ม.ค. 70",
+      "summary": "สภาผู้บริโภคคัดค้านการเปิดรับฟังความเห็นต่อร่างแก้ไขกฎหมายบัตรทองเพียง 15 วัน ซึ่งเหลือวันทำการจริงเพียง 9 วัน และเสนอให้ขยายระยะเวลาถึงวันที่ 22 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92LWM3ak14MTdUNnZQRk5JN0VUbmRoekVyT2RBSWNJblZTNEQ2OFdybXdfTFVsY25kQ1dIRF9feE96dDUwZTFTdTlvc2R0U3RLNG9RU285Zw?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-17T08:50:27Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "ข้อเสนอขยายกำหนดเวลารับฟังความเห็นที่มีกำหนดวันชัดเจน"
+    },
+    {
+      "id": "01d7e342",
+      "title": "15 วันไม่พอ! สภาผู้บริโภค ยื่น ปธ.สภาฯ ขอขยายเวลารับฟัง ร่างแก้ กม. ‘บัตรทอง’",
+      "summary": "สภาผู้บริโภคยื่นหนังสือต่อประธานสภาผู้แทนราษฎรขอขยายเวลารับฟังความคิดเห็นต่อร่างแก้ไขกฎหมายบัตรทอง เนื่องจากระยะเวลา 15 วันไม่เพียงพอ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02OHhKVjZ6em43TmVCRzhRSWlEQzJ6T1dIbmdxczVGcnJlLVYxVHRld1hsVG1OVF9lWmZjTTVDajF5QjZ4dHphMjAwRmNGNGtYSFBTck1rNU1lYzg?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-17T08:02:59Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "กระบวนการรับฟังความเห็นของร่างกฎหมายที่กระทบผู้มีสิทธิ"
+    },
+    {
+      "id": "ea93102f",
+      "title": "ถ้าไม่มีบัตรทอง 30 บาท คนไทยจะเป็นอย่างไร 1 ใน 3 เป็นคงผู้ป่วยอนาถา",
+      "summary": "บทความตั้งคำถามถึงผลกระทบหากไม่มีบัตรทอง 30 บาท โดยระบุว่าหนึ่งในสามของคนไทยอาจกลายเป็นผู้ป่วยอนาถา เนื้อหาเป็นการวิเคราะห์ความสำคัญของระบบหลักประกันสุขภาพแห่งชาติต่อประชาชนรายได้น้อย",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56Zm5jTXlZY2tJT1JFRm9xekFod0RrN2JmYzJ3dkUwNG5SSURPSjVwM05DSVNDcUdYaFIyVUdJUG9Fb0JyZS1WTEV5by1XSGcw?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-18T03:08:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เกี่ยวกับระบบบัตรทอง แต่เป็นบทวิเคราะห์ความเห็น"
+    },
+    {
+      "id": "54066b18",
+      "title": "เปิดปมแก้บัตรทอง จ่ายเพิ่มได้แค่ไหน หลังค่ารักษาทะลุแสนล้าน",
+      "summary": "มีการพิจารณาว่าการแก้ไขกฎหมายบัตรทองจะสามารถให้ประชาชนจ่ายเพิ่มได้มากน้อยเพียงใด หลังค่ารักษาพยาบาลภายใต้ระบบบัตรทองเพิ่มสูงถึงระดับแสนล้านบาท ประเด็นนี้เกี่ยวข้องกับภาระการร่วมจ่ายของผู้มีสิทธิโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zZ1lCRXN2dW1NUU1pNTRDX3dqN0I5blAwQkNuUXpSc1B2YVBFSVhsamJUX3NJSkRQR2JFcFhUd1p2S0pKR2FLblQ1Q3p1RHI4SDBuQVhucFBFWEZaVXl4Rk16OWRRdw?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-18T01:00:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ประเด็นการร่วมจ่ายและค่ารักษาระดับแสนล้าน"
+    },
+    {
+      "id": "d3a30321",
+      "title": "หนี้ครัวเรือน ปี 70 คาดลดลงเหลือ 81-83% ต่อ GDP แต่สภาพคล่องการเงินยังตึงตัวสูง ข้าราชการ-เกษตรกร-รับจ้าง ภาระหนี้สูงสุด",
+      "summary": "สถานการณ์หนี้ครัวเรือนคาดว่าในปี 2570 จะลดลงเหลือร้อยละ 81-83 ต่อ GDP แต่สภาพคล่องทางการเงินยังตึงตัวสูง โดยกลุ่มข้าราชการ เกษตรกร และผู้รับจ้างมีภาระหนี้สูงสุด รายงานโดย Positioningmag",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE41Y0pEWHdod3FiWW5OVEVURFRBTkdUVG5VdlVhSEFZM0JoYjlBZkxyRWhLTmhnTXJkaVJjVjJHaXJJZXhGY3NKOU1lSkowOWNMcS1z?oc=5",
+      "source": "Positioningmag",
+      "published_at": "2026-12-17T09:44:41Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ภาระหนี้ของกลุ่มรายได้น้อยและแนวโน้มระดับประเทศ"
+    },
+    {
+      "id": "fd73b5e1",
+      "title": "วิโรจน์ ปลุกจับตา ยกร่างแก้ไขพ.ร.บ.บัตรทอง มีอิสระจากระบอบสีน้ำเงินจริงหรือไม่",
+      "summary": "วิโรจน์ ตั้งข้อสังเกตและเรียกร้องให้จับตาการยกร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ (บัตรทอง) ว่าจะเป็นอิสระจากระบอบการเมืองหรือไม่ ข่าวไม่ได้ระบุรายละเอียดของการแก้ไขเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tVzVfWEY2N2dwY0EtSERXNUZOS1FUMk02VGpOT211Y0V6MVlVOVprYUJGX3BQTmwxR1lpcHowYUxTcEJtTzE5OUVuVEg0TkNORXBwbmlmWXoxb09h?oc=5",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-17T06:43:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ร่างแก้กฎหมายบัตรทองมีผลต่อผู้มีสิทธิทั่วประเทศ แต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "8f288ab0",
+      "title": "บอร์ด สปสช. เห็นชอบเพิ่มค่าจัดหาอวัยวะ เพิ่มโอกาสให้ผู้ป่วยบัตรทองที่รอการปลูกถ่าย",
+      "summary": "บอร์ด สปสช. เห็นชอบเพิ่มค่าจัดหาอวัยวะ เพื่อเพิ่มโอกาสให้ผู้ป่วยบัตรทองที่รอการปลูกถ่ายอวัยวะ ข่าวที่ให้มาไม่ระบุจำนวนเงินเพิ่มหรือระยะเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wa2hfaWZZbHB2OXF3bmxwYTljczdDZ3hHQXUzQkRjS0xmNktFQklDWUlGcXN5YUFjWmpvWWtNakRrY0NsX0tqQzBnOXgxVUE2Y3BJMVVubw?oc=5",
+      "source": "ประชาไท Prachatai.com",
+      "published_at": "2026-12-18T03:38:49Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการที่มีผลต่อผู้ป่วยบัตรทองโดยตรง"
+    },
+    {
+      "id": "c13d2334",
+      "title": "บัตรทองเพิ่มค่าจัดหาอวัยวะ เพิ่มโอกาสผู้ป่วยรอการปลูกถ่าย",
+      "summary": "ระบบบัตรทองเพิ่มค่าจัดหาอวัยวะ ซึ่งจะช่วยเพิ่มโอกาสให้ผู้ป่วยที่รอการปลูกถ่ายอวัยวะได้รับการรักษา ข่าวไม่ระบุจำนวนเงินและวันที่มีผลบังคับใช้",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uQWIwa1NTRzJzTmxvZFRsakx0V3JLNHlPSnFqUTRBUGdVRzR6MFFHR3A2Vk1xYnBrbnNGOUVZX0h4RW1Uak80VDBsM3pwOENhcmJ0R1RwVEM4MHA5VG9n?oc=5",
+      "source": "Policy Watch",
+      "published_at": "2026-12-17T08:09:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "การปรับเพิ่มงบบริการที่เข้าถึงผู้ป่วยโดยตรง"
+    },
+    {
+      "id": "dfca7384",
+      "title": "เรื่องเล่าหน้าหนึ่ง 18 ธ.ค.69 แก้กฎหมายบัตรทอง-DSI รับคดีกัน จอมพลัง เป็นคดีพิเศษ-หนุ่มรัสเซียปาขวดใส่สาว",
+      "summary": "รายการข่าวหน้าหนึ่งรายงานการแก้กฎหมายบัตรทอง ซึ่งเป็นประเด็นหนึ่งของข่าววันที่ 18 ธันวาคม 2569 ควบคู่กับข่าวอื่นที่ไม่เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OZS0xbC1zNnB0Tm9STXNoRmVQbVFOYjQzR3dmV25IRHFWMlNiaFFSZHprZVlUVDBlSDU5NElUQVJZTTh0UnNuc0JlMXZ1dmhVYW1mWWY4NnBHOHdDYUVxM3ptSnlwckR4VGc?oc=5",
+      "source": "CH3Plus.com",
+      "published_at": "2026-12-18T04:12:14Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวข้องกับบัตรทอง แต่เป็นข่าวรวมหลายประเด็น"
+    },
+    {
+      "id": "28a58d34",
+      "title": "พบมีการสั่งการให้ อสม. กดเห็นด้วยกับร่างแก้ไข พ.ร.บ. บัตรทอง",
+      "summary": "ศูนย์ต่อต้านข่าวปลอมประเทศไทยตรวจพบข้อมูลว่ามีการสั่งการให้อาสาสมัครสาธารณสุขประจำหมู่บ้าน (อสม.) แสดงความเห็นสนับสนุนร่างแก้ไขพระราชบัญญัติบัตรทอง ประเด็นนี้เกี่ยวข้องกับความน่าเชื่อถือของกระบวนการรับฟังความเห็นต่อการแก้กฎหมาย",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjdxWUUzdGFsUC1hNlJtd3RDQmhwTVpTXzNnbHpwcU82dWpnb1V2ZlBpRWdOU3prbGhvWVFGLXNuVWFrbzAxWnlNdDdCWEdXZ3h1UTdLck4tNWQxTXVkdThiZ196WnpJMHUxLTM1Yl8wdlk3R0JCMkZUVS0xclhZaw?oc=5",
+      "source": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-12-17T12:05:45Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ประเด็นความถูกต้องของกระบวนการรับฟังความเห็น"
+    },
+    {
+      "id": "6917635a",
+      "title": "'หมอเอก' ซัด ขบวนการปั่นเฟกนิวส์ ล้มบัตรทอง ย้ำร่างแก้ไข พ.ร.บ. มาจากภาคประชาชน ไม่เกี่ยว สว.",
+      "summary": "นายแพทย์เอก ได้กล่าวถึงกระแสข่าวปลอมที่กล่าวหาว่ามีการปั่นกระแสเพื่อล้มบัตรทอง พร้อมย้ำว่าร่างแก้ไข พ.ร.บ.บัตรทองมาจากภาคประชาชนและไม่เกี่ยวข้องกับวุฒิสภา ข่าวเผยแพร่โดยแนวหน้า",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1oMm9GcV9tUlhmeUxnM2oySTJwMEJRT2Y5OERkVjBpMFVZall2dVd2VGZWSGtUbDN3R29HczVjSVdUUXBPYV9zWkNMekZmbGIzdkp2dzZQRQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-17T04:27:31Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวกับบัตรทองแต่เป็นการตอบโต้ทางการเมือง ไม่มีมาตรการใหม่",
+      "first_seen": "2026-12-17"
+    },
+    {
+      "id": "be011f0b",
+      "title": "หมอองค์กรแพทย์ ชี้แก้ 'พ.ร.บ.บัตรทอง' ไม่ใช่เกมการเมือง ย้ำกว่า 7 หมื่นชื่อชงแก้กฎหมาย",
+      "summary": "ประธานองค์กรแพทย์ โรงพยาบาลขอนแก่น ชี้ว่าการแก้ พ.ร.บ.บัตรทองไม่ใช่เกมการเมือง และมีผู้เสนอแก้กฎหมายแล้วกว่า 7 หมื่นรายชื่อ โรงพยาบาลแบกต้นทุนส่วนต่างเนื่องจาก สปสช. จ่ายไม่เต็มต้นทุน พร้อมเสนอ 3 ประเด็นปฏิรูป ได้แก่ การจ่ายเงินที่เป็นธรรม การปรับองค์ประกอบบอร์ด สปสช. และการบริหารที่โปร่งใส",
+      "url": "https://www.hfocus.org/content/2026/12/40643",
+      "source": "Hfocus",
+      "published_at": "2026-12-18T05:34:16Z",
+      "category": "health",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นของผู้บริหารโรงพยาบาลเกี่ยวกับการปฏิรูปบัตรทอง"
+    },
+    {
+      "id": "295871dc",
+      "title": "“เพจหมอ-Drama addict“ ตั้งคำถามพรรคประชาชน ปม สปสช. เหตุใดไม่ปฏิรูปเหมือนประกันสังคม",
+      "summary": "มีการถกเถียงทางสาธารณะเกี่ยวกับท่าทีของพรรคประชาชนต่อการปฏิรูป สปสช. เมื่อเทียบกับการปฏิรูปประกันสังคม โดยมีความเห็นของแพทย์และเพจสื่อบางรายตั้งคำถามถึงการปกป้องสิทธิบัตรทองหรืออำนาจของ สปสช. ประเด็นนี้เกี่ยวข้องกับการแก้ไข พ.ร.บ.บัตรทอง",
+      "url": "https://www.hfocus.org/content/2026/12/40641",
+      "source": "Hfocus",
+      "published_at": "2026-12-18T02:40:53Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นนโยบายบัตรทองแต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "fad43351",
+      "title": "สภาองค์กรของผู้บริโภค ค้าน รื้อ กม.บัตรทอง เพิ่มภาระปชช. | เข้มข่าวค่ำ Spotlight | 17 ธ.ค. 69",
+      "summary": "สภาองค์กรของผู้บริโภคแสดงการคัดค้านการแก้ไขกฎหมายบัตรทอง โดยระบุว่าอาจเพิ่มภาระค่าใช้จ่ายให้แก่ประชาชน รายการดังกล่าวออกอากาศในรายการข่าวค่ำเมื่อวันที่ 17 ธันวาคม 2569",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YbFlvWlJQNVhvQm9CYlA5ckFGN3ZWNjNCTjZhcXo2d3NqdUVOXzROOEw0R1hXVVgtWUlvaG1lZVppNXhqRU9kd0dDOElzUE94eHVKcA?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-17T14:45:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อกังวลเรื่องภาระค่าใช้จ่ายประชาชน"
+    },
+    {
+      "id": "0b85a957",
+      "title": "พ่อซึ้งใจ ลูกนอน NICU 24 วัน ค่ารักษาพุ่ง 2 แสน จ่ายจริงไม่ถึง 200 เพราะสิทธิบัตรทอง",
+      "summary": "ผู้เป็นพ่อเปิดเผยว่าบุตรรักษาตัวในหอผู้ป่วยวิกฤตทารกแรกเกิด (NICU) นาน 24 วัน ค่ารักษาพยาบาลรวมราว 200,000 บาท แต่ผู้ปกครองชำระจริงไม่ถึง 200 บาทเนื่องจากใช้สิทธิบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9XRjJrTmx1c3hFbXRnWHo5cm1zNHVldHJmZWdObFVUQW5CVDFEOHBDS0dMTV95Q3Jsd214RkhabmVyWGtKVnJDNVdKRndyX2VO?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-17T04:25:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "กรณีตัวอย่างการใช้สิทธิบัตรทองจริง"
+    },
+    {
+      "id": "f61171a5",
+      "title": "'หมอเด็ก-เพจดัง'รุมสับเละพรรคส้ม ปกป้องสิทธิบัตรทอง หรือปกป้องอำนาจ สปสช.? 'หมอวี'เอาด้วยโผล่คอมเมนต์",
+      "summary": "แพทย์และเพจสื่อหลายรายวิพากษ์พรรคประชาชนเกี่ยวกับการปกป้องสิทธิบัตรทองหรือการปกป้องอำนาจ สปสช. มีการแสดงความเห็นจากแพทย์ที่เห็นด้วยกับการแก้ไขกฎหมาย",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSVnVOeWE4QWl1eE1EdExaR045cVRLU3YycjYxWUFlR2x0bjQ3STFiV19KTVhyX2ktaFlBYVR3TXJ2bjE3TXVKdWZ4MUxjVFlPcjdJ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-18T05:06:32Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นและการโต้เถียงทางการเมือง ไม่ใช่มาตรการใหม่"
+    },
+    {
+      "id": "3ee50469",
+      "title": "จุดเริ่มต้น ‘คลินิกกายภาพฯ’ ในบัตรทอง จากข้อจำกัดระบบบริการ สู่ข้อเสนอพัฒนาการจ่าย",
+      "summary": "บทความอธิบายที่มาของการจัดตั้งคลินิกกายภาพบำบัดภายใต้ระบบบัตรทอง ซึ่งเกิดจากข้อจำกัดของระบบบริการ และนำไปสู่ข้อเสนอให้พัฒนารูปแบบการจ่ายค่าบริการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9vckl3bE9rZXUwazdVVkJfYk50YzVxbld4SUNOMjVKZFRqRFphdFMwNTNXamRiYmhtb3NYaEhuMjE1MzlfOVozYzRuMUF4cmVrbkE4UTUtc1BSSGM?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-17T11:03:37Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อเสนอพัฒนาระบบจ่ายบริการบัตรทอง"
+    },
+    {
+      "id": "a73a4d0f",
+      "title": "ระยองจัดงานบุญไถ่ชีวิตสัตว์ ครั้งที่ 29 ส่งต่อข้าวสาร 200 ถุง ช่วยเหลือกลุ่มเปราะบาง",
+      "summary": "จังหวัดระยองจัดงานบุญไถ่ชีวิตสัตว์ ครั้งที่ 29 โดยมีการส่งต่อข้าวสาร 200 ถุงเพื่อช่วยเหลือกลุ่มเปราะบาง รายงานโดย NBT CONNEXT เนื้อหามีเพียงหัวข้อข่าวและข้อมูลจำนวนข้าวสาร ไม่ปรากฏรายละเอียดผู้รับหรือหน่วยงานดำเนินการเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KVTg4NEJaRHlEUmF4RzhXdWRlQnRUWlg3Y0hpOXZfdWhQRW9LUlNnWkRXak9FelpUTVdvVmNKSmVzRnExNlF5SFZxVlZSenlfVE5jdk1aazFZVUVndS11TnpTWTVCT1BWR0FWag?oc=5",
+      "source": "NBT CONNEXT",
+      "published_at": "2026-12-17T09:11:56Z",
+      "category": "other",
+      "provinces": [
+        "ระยอง"
+      ],
+      "eastern": true,
+      "score": 55,
+      "why": "กิจกรรมช่วยเหลือกลุ่มเปราะบางระดับจังหวัด แต่ขนาดเล็กและเนื้อหาจำกัด"
+    },
+    {
+      "id": "272d0ef5",
+      "title": "สปสช. ส่ง SMS ให้ผู้ประกันตนแจ้งความประสงค์เลือกโรงพยาบาลสำหรับประกันสังคม",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) ส่งข้อความ SMS ถึงผู้ประกันตนเพื่อให้แจ้งความประสงค์เลือกโรงพยาบาลสำหรับสิทธิประกันสังคม ทั้งนี้ศูนย์ต่อต้านข่าวปลอมประเทศไทยเป็นแหล่งข่าวที่เผยแพร่ประเด็นนี้",
+      "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxPUFNfYVk0MEw1NjE5X0V4M3drSldTVXExeUJ5ck1DLUl6endmRE8wNkRJaDNyYmJyWWNBRlB0WTc5dmhKaWFCbGFhVmdtOFVKQUdmTWJrYVhXSFRhaE9jNTV1cnRCbGhJZGltWUpNSnp5OXVfVmFEeEtCOXE3Um55NlpSWGNveWxzQ1RweFc2WmNYZlZQMnlvWExKYnVXNl9Td1liRGJ1UHJCYVhXVUJ4VEpZOUF5U0VPcS03YkdyZ3BVbXBZZlBEbzVYSV9YWkVycjEyX2k5TDlPYmpVdllucUZJMHhPVkpHZkNTWlR2Z2xGNnZYZ2swdHkzT2xnNlBza3BlQlc2Xy1DOUFTNjV4a3ZLTkNYTHdNS251cUxXLXhvb2xRdkVEdmU0WF9lNHFRLTNiM0RpU3NZS3l5?oc=5",
+      "source": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-12-17T09:00:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับสิทธิการรักษาของผู้ประกันตน"
+    },
+    {
+      "id": "5511b3dc",
+      "title": "\"หมอชาติชัย\" ชี้ปมแก้ พรบ.บัตรทอง ผู้แสดงตัวปกป้องคนจน ปิดทางเลือก \"คนชั้นกลาง\" นำเงินสู่เอกชน",
+      "summary": "นพ.ชาติชัย แอดมินเพจประชาคมแพทย์ วิจารณ์ฝ่ายคัดค้านการแก้ พ.ร.บ.บัตรทองว่าไม่คำนึงถึงคนชั้นกลาง และเสนอให้มีทางเลือกที่ 3 คือการจ่ายส่วนต่างโดยสมัครใจเพิ่มเติมจากสิทธิประโยชน์พื้นฐาน ข้อเสนอเป็นความเห็นทางวิชาการ ยังไม่เป็นมาตรการ",
+      "url": "https://www.hfocus.org/content/2026/12/40642",
+      "source": "Hfocus",
+      "published_at": "2026-12-18T05:36:23Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ความเห็นส่วนบุคคลเกี่ยวกับการแก้กฎหมายบัตรทอง"
+    },
+    {
+      "id": "741c57a7",
+      "title": "วัคซีนไอพีดีสะท้อนปัญหา! หมอม็อดชี้อำนาจ สปสช. ทำไมต้องตรวจสอบ",
+      "summary": "มีการวิพากษ์เกี่ยวกับวัคซีนไอพีดีและอำนาจของสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) พร้อมระบุความจำเป็นในการตรวจสอบ ข่าวนี้เป็นความเห็นของบุคคลหนึ่ง",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSmI4ekxjdms4ckV5UE1rQ3E5d2xsZl9IdjJJTE5VT0FNdW9qWjdqUlhyLUk1UHFpY21CQlNGcV80dzhWN1VNZ0tLQ1g1NE8zdUYwVlJneW9uWlVEUlE4MXdmcDYtWk5kRl8xWW1WWXo2T3owS3RRcE1rVzk4NFg3QmhETW5XbUFUY0E?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-18T05:02:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวกับ สปสช. แต่เป็นความเห็นและไม่มีเนื้อหาเชิงมาตรการ"
+    },
+    {
+      "id": "f73f4f71",
+      "title": "เดือด! “หมอเอก-วิโรจน์” โต้ดรามาแก้กฎหมายบัตรทอง",
+      "summary": "มีความขัดแย้งทางความคิดเห็นระหว่างบุคคลในแวดวงสาธารณสุขเกี่ยวกับการแก้ไขกฎหมายบัตรทอง โดยมีการโต้ตอบกันในประเด็นดังกล่าว",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6RzV5Z1lhQmhsRVBMN29Pb3JVcXhoSnR0Zi1VbzcwY3hDYlJtMEkyVVVqMzUyS1FFbHRHTHdCR2RWcnJneXR1U242R0o0M1AxZDE2bmQzODBUVVdhTkFn?oc=5",
+      "source": "ช่อง3",
+      "published_at": "2026-12-17T11:48:34Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ความเห็นโต้แย้ง ไม่มีมาตรการชัดเจน"
+    },
+    {
+      "id": "e3fe6a82",
+      "title": "SME เผย ค่าครองชีพ-ราคาน้ำมัน ฉุด ความเชื่อมั่น Q4/69 ลดลง ลุ้น ปี 70 ฟื้นรับท่องเที่ยว",
+      "summary": "ผลสำรวจความเชื่อมั่นของผู้ประกอบการ SME ไตรมาส 4 ปี 2569 ปรับลดลงเนื่องจากค่าครองชีพและราคาน้ำมัน โดยคาดว่าปี 2570 การท่องเที่ยวจะฟื้นตัว",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKSmNQalpRdXp1MEVIR01EUnlVUUJfTVM5UWNDOENITmMzdFlkTVpmaVd0eXltOWFncXhxQTJ5SmpJQURDaVM1NWVMTXRibldRd0toY1RYVks2WmM?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-17T06:24:15Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "สะท้อนผลกระทบค่าครองชีพต่อธุรกิจขนาดเล็ก"
+    },
+    {
+      "id": "09fe3d9f",
+      "title": "สะเทือนใจ ฝน ธนสุนทร เผยสาเหตุสุดช้ำ ต้องแบกรับหนี้นอกระบบ | News In Thailand",
+      "summary": "ฝน ธนสุนทร เปิดเผยเหตุผลที่ตนต้องแบกรับหนี้นอกระบบ เนื้อหาเป็นเรื่องราวส่วนบุคคลของผู้มีชื่อเสียง ไม่มีมาตรการหรือข้อมูลเชิงนโยบายเพิ่มเติมในข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5oQU1ZMFFvLWYwRXdDM2RwRUEzMUdaOHAtcXN1cnNNUU5kcU40TjdQcTBZTEctOUh2RE96X3l1REhRVlF6c1doQXk5M2lfc2YyZU5odmRB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-17T15:05:28Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับหนี้นอกระบบ แต่เป็นเรื่องส่วนบุคคล"
+    },
+    {
+      "id": "3dfe341b",
+      "title": "ประกันสังคมโต้ปมหักหัวคิว รปภ. เปิดที่มาค่าจ้าง 24,600 บาทต่อเดือน",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีมีข้อกล่าวอ้างเรื่องการหักค่าหัวคิวจากพนักงานรักษาความปลอดภัย พร้อมเปิดเผยที่มาของอัตราค่าจ้างที่ 24,600 บาทต่อเดือน",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5jSnNsN09pd2FCWmlLVnJvVHN2dXN0cFBhZDRwZFNhQ3pyMjZYRmh0dUdlX2tJN19tWmk0WlRfRFBIVGNMajBiMHMzZzY4aGhBOXF6S0ZhMVNCNU5P?oc=5",
+      "source": "Thansettakij",
+      "published_at": "2026-12-17T05:46:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับสิทธิแรงงานและการตอบข้อร้องเรียน",
+      "first_seen": "2026-12-17"
+    }
+  ]
+}
