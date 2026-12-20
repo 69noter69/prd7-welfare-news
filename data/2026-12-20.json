@@ -1,0 +1,662 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:55:40Z",
+  "window": {
+    "from": "2026-12-19T03:54:41Z",
+    "to": "2026-12-20T05:54:41Z"
+  },
+  "stats": {
+    "fetched": 192,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 19524,
+    "ai_output_tokens": 14257,
+    "cost_thb": 0.33,
+    "runs": 1,
+    "kept": 42,
+    "eastern": 3,
+    "national": 39,
+    "new": 39,
+    "followups": 3,
+    "sources": 24
+  },
+  "items": [
+    {
+      "id": "ca537da2",
+      "title": "ภาคประชาชนผิดหวัง กมธ.สาธารณสุข ส.ส. ยกร่างแก้กฎหมายบัตรทองไร้ตัวแทนประชาชน ห่วงเปิดทางรักษาตามกำลังซื้อ",
+      "summary": "ภาคประชาชนแสดงความผิดหวังที่คณะกรรมาธิการสาธารณสุขของสภาผู้แทนราษฎรยกร่างแก้ไขกฎหมายบัตรทองโดยไม่มีตัวแทนประชาชนเข้าร่วม และมีความกังวลว่าจะเปิดทางให้การรักษาพยาบาลขึ้นอยู่กับกำลังซื้อ",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBnSTZOazVWSmR4aElfaXRpNW0wdEVWOVNQMExrN281RFZkNFpYU0trNU85N3VqSUliZ3EwLXZRNWlXNTF0Tmg3amRsNUdRN0h3SG52S1c0Q3FCQldkMEhmdkU1Z2xaLWs?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-19T06:08:17Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "การแก้กฎหมายบัตรทองที่กระทบการเข้าถึงการรักษาของประชาชน"
+    },
+    {
+      "id": "fbd7af35",
+      "title": "ผิดหวัง ‘กมธ.สธ. สส.’ เดินตามรอย สว. ยกร่างแก้ กม.บัตรทอง’ ไร้เงา ปชช. เปิดทาง ‘ออนท็อป’ รักษาตามกำลังซื้อ",
+      "summary": "กรรมาธิการสาธารณสุขของสภาผู้แทนราษฎรยกร่างแก้ไขกฎหมายบัตรทองตามแนวทางของวุฒิสภา ผู้วิเคราะห์ชี้ว่าการดำเนินการยังไม่เปิดให้ประชาชนมีส่วนร่วมอย่างเพียงพอ และระบุความกังวลเกี่ยวกับการเปิดทางให้ระบบออนท็อปรักษาตามกำลังซื้อ โดยไม่มีตัวเลขหรือกำหนดเวลาที่ระบุในเนื้อหา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wMGZXcml1MFNXQUJNYzV4ZG9yYVM5MFRid0tmbkZTRXliUm5MU29pRDRKTzV0VlNweVZzTWs0R29zZExmNlR6SDN5WW51Wl9DTDJySldMaEdfUjQ?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-19T06:56:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "กระทบสิทธิการรักษาพยาบาลของผู้มีรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "02c6256e",
+      "title": "ศึก“บัตรทอง” 47 ล้านคน เดิมพันแก้กฎหมาย ควักกระเป๋าร่วมจ่ายค่ารักษา?",
+      "summary": "มีการพิจารณาแก้ไขกฎหมายบัตรทองซึ่งครอบคลุมประชาชนประมาณ 47 ล้านคน โดยมีประเด็นว่าอาจมีการให้ประชาชนร่วมจ่ายค่ารักษาพยาบาล ซึ่งจะกระทบผู้มีสิทธิบัตรทองทั่วประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OamxFSVNueE5tZzdScDF2YUxqY0VrY0tEV1NqbDdfc2hkZTJKeEZ0NzcyQ0NmeFdrdDlSVjZkejZzWVd3b2F2b0xQTnIwMGNXMUQ3UmNXOVhKLXBocjJnSHc3bFFuc2JWMVE?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-19T05:52:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "การแก้กฎหมายที่อาจทำให้ประชาชนต้องร่วมจ่ายค่ารักษา"
+    },
+    {
+      "id": "056ab1db",
+      "title": "ถามใครกำลังล้มบัตรทอง? ชี้จ่ายชดเชยต่ำกว่าต้นทุน รพ.แบกภาระหนัก จี้ตรวจสอบผู้บริหารกองทุน",
+      "summary": "มีการวิพากษ์ว่าการจ่ายชดเชยค่ารักษาพยาบาลของระบบบัตรทองต่ำกว่าต้นทุนจริง ทำให้โรงพยาบาลแบกภาระทางการเงินหนัก และเรียกร้องให้ตรวจสอบผู้บริหารกองทุนหลักประกันสุขภาพแห่งชาติ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zQTVKR3V3VmZOclRTV2RWTVlXQnVPd2d2cHl6dmVWemVudTdLclZEMUxJNXRwMnZzdHZBaTlHT0kxS3ZGOGFGNnNXNXBaWVp4dHRpaE9EUQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-19T04:22:39Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 84,
+      "why": "กระทบการรักษาพยาบาลของผู้มีสิทธิบัตรทองทั่วประเทศ"
+    },
+    {
+      "id": "b2fc65dc",
+      "title": "รัฐบาลจับมือ Airbnb.org ต่อยอดโมเดลที่พักฟรี ช่วยผู้ประสบภัยบ้านเสียหาย-ผู้ป่วยยากไร้เดินทางรักษาตัว ตั้งเป้าเริ่มใช้จริงต้นปี 70",
+      "summary": "รัฐบาลร่วมกับ Airbnb.org ต่อยอดโมเดลที่พักฟรีให้ผู้ประสบภัยที่บ้านเสียหายและผู้ป่วยยากไร้ที่ต้องเดินทางมารักษาตัว ตั้งเป้าเริ่มใช้จริงต้นปี 2570 เนื้อหาในสนิปเพ็ตไม่ระบุงบประมาณหรือจำนวนผู้ได้รับสิทธิ",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1WkpyRnNnM2hkNVVjQjB6SzVTbHNjakxjN2NFbzlkY3Ytb3hvdm5tNGY0VlBIbUpLTDBwU2pzQ3U4ZnZGS0tzUXJsc1V0Q0U?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-12-19T05:43:48Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "มาตรการช่วยผู้ประสบภัยและผู้ป่วยยากไร้ มีกำหนดเริ่มใช้ชัดเจน"
+    },
+    {
+      "id": "4d727c8d",
+      "title": "รัฐจับมือ Airbnb ต่อยอดโมเดล ‘ที่พักฟรี’ ช่วยกลุ่มเปราะบาง เริ่มปี 70",
+      "summary": "รัฐบาลร่วมกับ Airbnb ต่อยอดโมเดลที่พักฟรีเพื่อช่วยกลุ่มเปราะบาง โดยมีเป้าหมายเริ่มดำเนินการในปี 2570 ตามรายงานของ The Bangkok Insight รายละเอียดด้านงบประมาณและจำนวนผู้ได้รับสิทธิไม่ปรากฏในสนิปเพ็ต",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5GRjk2RXFRclJCSlBianZHdFR4MG5udkM0TEw2YXJNM24wZ2xockQzUDhjay1SQjBUVXRGWXpzNWFpV1NUMnBiNmg5ekhJNVZzcVEzOTJmSjRzeHRkUGN6cVRmaEtFR19sZ3NLUHBIRFI4Tk9qS1ZjeEkwdVI?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-19T04:11:26Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการช่วยกลุ่มเปราะบางที่มีกำหนดเริ่มใช้ชัดเจน"
+    },
+    {
+      "id": "e368bf26",
+      "title": "ออกจากงานต้องรู้ เลือกประกันสังคม ม.39 หรือ ม.40 แบบไหนคุ้มกว่า",
+      "summary": "บทความให้ข้อมูลสำหรับผู้ออกจากงานเกี่ยวกับการเลือกประกันสังคมมาตรา 39 หรือมาตรา 40 โดยเปรียบเทียบความคุ้มค่าของทั้งสองทางเลือก",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zajNjUFVGeEYtYjc4UWF1aTJTX1dmS0VlLV94LVVzcDhSWW8xVlZMWW1qWEp3ZU9yU2pQdF9fQUhFQXdjcmlSWmNZSFhIYmxJeUJfR2c4bFo4NUxxM1E?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-20T02:20:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ข้อมูลสิทธิประกันสังคมที่มีผลต่อแรงงานโดยตรง"
+    },
+    {
+      "id": "951ea855",
+      "title": "“พัฒนา” มอบ 4 โจทย์บอร์ด สปสช. ชูบทเรียนญี่ปุ่น ลดเหลื่อมล้ำ 3 กองทุนสุขภาพ",
+      "summary": "นายพัฒนามอบโจทย์สี่ข้อแก่คณะกรรมการ สปสช. โดยนำบทเรียนของประเทศญี่ปุ่นมาเป็นแนวทางลดความเหลื่อมล้ำระหว่างกองทุนสุขภาพทั้งสามกองทุน",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNcC00bUZ5YWJZaTk2cW4yUERyOTJmRVNUanhFVHlqeVRpQzhSMEE1bGZRNmxiLUgzVWh5am5kS1RrVU5uQ0h0NkhOLU9PYkNIeUIteEt1VQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-19T05:17:33Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "นโยบายลดความเหลื่อมล้ำของระบบหลักประกันสุขภาพ"
+    },
+    {
+      "id": "e86f647a",
+      "title": "พม. หารือ Airbnb.org ขับเคลื่อน ‘ที่พักฉุกเฉิน’ กรณีภัยพิบัติ-รอรับบริการทางการแพทย์ ดูแลกลุ่มเปราะบางมีที่อยู่อาศัยปลอดภัย โดยไม่เสียค่าใช้จ่าย . ​เมื่อวันที่ 18 ธันวาคม 2569 นายนิกร โสมกลาง รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (รมว.พม.) มอบหมายให้นายชนินทร์ รุ่งธนเกียรติ ที่ปรึกษา รมว.พม. เป็นประธานการประชุมหารือแนวทางความร่วมมือกับ องค์กร Airbnb.org โดยมีนางสาวเวธนี วิรุฬห์ศรี ผู้จัดการอาวุโสด้านนโยบายสาธารณะประจำเอเชียตะวันออกเฉียงใต้ บริษัท Airbnb และคณะ พร้อมด้วยนางสาวนภาพร เมฆาผ่องอำไพ รองปลัดกระทรวง พม. และผู้แทนหน่วยงานที่เกี่ยวข้อง เข้าร่วม ณ ห้องประชุม ศรส. ชั้น 2 อาคารกรมพัฒนาสังคมและสวัสดิการ . นายชนินทร์ กล่าวว่า ​ที่ประชุมได้หารือความร่วมมือกับองค์กร Airbnb.org เพื่อรับการสนับสนุนที่พักอาศัยในสถานการณ์ฉุกเฉิน หรือ Emergency Shelter โดยไม่มีค่าใช้จ่าย แก่ผู้ประสบภัยพิบัติที่เป็นกลุ่มเปราะบาง และไม่สามารถอยู่อาศัยในศูนย์พักพิงของภาครัฐ หรือสำหรับครอบครัวที่บ้านพักเสียหายหนัก และไม่ปลอดภัยที่จะกลับเข้าอยู่ได้ทันที ให้สามารถมีที่พักปลอดภัยสะดวกรวดเร็วมากข",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ หารือความร่วมมือกับองค์กร Airbnb.org เมื่อวันที่ 18 ธันวาคม 2569 เพื่อขอรับการสนับสนุนที่พักฉุกเฉินโดยไม่เสียค่าใช้จ่าย สำหรับผู้ประสบภัยพิบัติที่เป็นกลุ่มเปราะบาง ซึ่งไม่สามารถอยู่ศูนย์พักพิงของรัฐ หรือครอบครัวที่บ้านเสียหายหนัก",
+      "url": "https://news.google.com/rss/articles/CBMikAdBVV95cUxQY2hEN0JzTFZ6cWg2VG1sdUFveklDcmZjZW1YWV9WR01CeGpKZUtOMGlxMTA5djZKTDNtOE1pN0hjclJHUGVvSGR0NDdTVDEtUEtzY2t5RFZPenFiRWxpZ2FWbFBlTXNQWVNwb2p1U2VrbjVaMm5lSFh0YlAwdFV0U210MXZRZ3ZRTzc5QkhCNDNyU0g5aUNKWHpaRGROYXpxZkpBSlN0S05zWHVxZlg5WFNwUUNoZzJkYTZ6YjZzbFZLMXVhZXRGbUlCRFdpZUpJZ3BQSUVwdEMtN0RSY1ZjY2k1M3Q3eEVqZGxQeU1Cd2pDU2xUbmpUcUN3S3BpbXI2UmwyTS0wS2taRk5WQUZuYXNheUdyV1dyelQ5RjhtaUJjQVladlE0NUtGWVpyYWFNTXhqQlJKaGh2MzFmbjZwdnYzTmlqeTM2anZ0YUh6cXEtcFlpdUNGYVo4RktkNnpPTF8yTUVEQWxVdTNOeEstWHNiUXI4VHBJR0s4ZEFtSlF6ZThsUThzNzRlRF9lUWIyS2dLRk1ucm1KUEhKUU56YVBNeEhGbnBYS29oSXlSd3dkcHBrMjN3V1lWTzRyeHBXUTVzLUY4U0VSQUpYMG1SeW9zU3pYYUlOYk5GTWNibHRHWXJINDZHMjRhaUlaZDAtZlAydW5sbzdTTnJGeUZybmJrcW1lWVVKcTl0bS11S2R2QS1LcG9TX2l6U0lDbmo4ZWFIenc4MFpiTjd5OXh6cWVFdzZONy12aVNKQVA2WWFxOFpPT3ZZVmxKUU1FQUVsT05BbEFkdTZmNmg1UkhVVlBTRG9pNldQR24zdDNFN1BGOU9hWVppQ3dRZDNoM3VEbjdTSG1tSXdRTG1SNW5pMnZrak1OWlRRejByTldPMk5yNk1Ha2dtMmgxNnlzSzVkalZJMjBVWnVpcUZLRGpyMjU3eExtRXJqMkw5ekdFQ2NESzd5NzdxdkUwVnJwbl84VVNxQmtHQ1FoQzVwZ1YxYmU2ZFlpV1B4T3p5WTJXcFk1b2dGVWxKQk10ZzU4SW0wRGVkUkRNRzFvVnhkSzhnYnRZXzRkNkg5YmcyNF9IMmVIMFk2aHZiM1Byd2xlS29YVy0xZUg1aG14aTlJeDRscWlIRUt0NkFYV2xoY3VuMW96TW9aS1lCVTMzLTRYV1FkdW1UZlZiRDdpQlE1aEFKaEpHSzlTMU5qU3FFY180RWo?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-19T04:49:07Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการช่วยเหลือกลุ่มเปราะบางโดยตรง แต่ยังอยู่ระหว่างหารือ",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "234e2f39",
+      "title": "แก้ ‘บัตรทอง’ ไม่ให้เสียของ! เมื่อโจทย์ไม่ใช่แค่ ‘เงิน-อำนาจ’ แต่คือความยั่งยืนของระบบสุขภาพไทย",
+      "summary": "บทความวิเคราะห์ชี้ว่าการแก้ไขกฎหมายบัตรทองควรมุ่งเน้นความยั่งยืนของระบบสุขภาพไทย มากกว่าการแย่งชิงเงินและอำนาจการบริหาร โดยเนื้อหาไม่ระบุจำนวนเงินหรือวันที่เฉพาะเจาะจง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PbWRwMDg4TjBYWE1JVnkxSFhuN2VockV0VXRTZ3VYZXNIY3JBbi0tR01XSXdVemVCWnlwcFdlaDR0SFgtWmtnUUZ6NEZXaGFuS2lRWUxTbFlmdVE?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-19T08:26:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "ประเด็นปฏิรูประบบบัตรทองที่ส่งผลต่อผู้มีรายได้น้อย"
+    },
+    {
+      "id": "3f4e12e9",
+      "title": "บริษัทเรียกคุย อย่าเพิ่งเซ็น! เลิกจ้าง vs ลาออก เงินชดเชยประกันสังคมต่างกันอย่างไร ? | Thairath Money",
+      "summary": "บทความอธิบายความแตกต่างของเงินชดเชยจากกองทุนประกันสังคมระหว่างกรณีบริษัทเลิกจ้างกับกรณีลูกจ้างลาออกเอง ผู้ที่ถูกเรียกคุยจากนายจ้างควรพิจารณาข้อมูลดังกล่าวก่อนลงนามเอกสารใดๆ เพื่อทราบสิทธิประโยชน์ของตน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PekpidkhqLTh0V3VsNzlnTWMtbFlCeFQ5akFnQmNRMzBuQXdvQllNLV9CcTc4RHVmODBBV1BGcGN2YzVnekJPYWR2UmdvbzMyZy0wQkxR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-20T04:44:31Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "สิทธิประโยชน์ประกันสังคมของลูกจ้างทั่วไป"
+    },
+    {
+      "id": "d9d3ccb8",
+      "title": "นายอำเภอเมืองชลบุรี ผนึกนายกวินัย–นายกเอก จัด “ไทยช่วยไทย” ขนสินค้า 25 ร้าน ลดค่าครองชีพประชาชน",
+      "summary": "นายอำเภอเมืองชลบุรีร่วมกับนายกวินัยและนายกเอก จัดกิจกรรม “ไทยช่วยไทย” นำสินค้าจากร้านค้า 25 ร้านมาจำหน่ายในราคาที่ช่วยลดค่าครองชีพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9NWnBsa2dCWFVQSUI5WVI1TkNKR19qR0VVVlBvd2I1UmR4X3FGdFRZd0o5XzhuYzh0cjRLTUJiWkMwU3ZxSDJ2X3hsc2cxUG8?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-19T12:49:14Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 72,
+      "why": "มาตรการช่วยลดค่าครองชีพระดับพื้นที่ที่เห็นผลชัดเจน"
+    },
+    {
+      "id": "af7fb5c2",
+      "title": "กรมการค้าภายใน เช็กตลาดอุบลฯ ผักราคาถูก สินค้าเกษตรยังดี ลดภาระค่าครองชีพรับปีใหม่ | Khaosod",
+      "summary": "กรมการค้าภายในลงพื้นที่ตรวจสอบตลาดในจังหวัดอุบลราชธานี พบราคาผักอยู่ในระดับต่ำ และสินค้าเกษตรมีคุณภาพดี เพื่อช่วยลดภาระค่าครองชีพของประชาชนในช่วงเทศกาลปีใหม่",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JZUcxM1ZFQldYdWREYlZCNjdxVE9yMV9EUGxYYmJMZ1FESlF2OU1OUzJNTWFHWk1iWG40MktPUkhJXzNPZl80TzRWbzNSc0JUeHBEdVln?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-19T08:11:28Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "อุบลราชธานี"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มีผลต่อค่าครองชีพของประชาชนในพื้นที่โดยตรง"
+    },
+    {
+      "id": "61fc6c82",
+      "title": "มองแก้ พ.ร.บ.บัตรทอง ปมรัฐคุมงบ จับตา 2 ประเด็นกระทบสิทธิ ปชช. ‘ร่วมจ่าย-สัดส่วนบอร์ด สปสช.’",
+      "summary": "ผู้อำนวยการ iLaw ตั้งข้อสังเกตต่อร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) ที่วุฒิสภาเสนอ ซึ่งอาจเชื่อมโยงกับข้อจำกัดด้านการคลัง ประเด็นที่ต้องจับตาคือการร่วมจ่ายและสัดส่วนกรรมการบอร์ด สปสช. ซึ่งกระทบสิทธิประชาชน",
+      "url": "https://www.hfocus.org/content/2026/12/40661",
+      "source": "Hfocus",
+      "published_at": "2026-12-19T08:07:36Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ประเด็นแก้กฎหมายบัตรทองที่กระทบสิทธิโดยตรง"
+    },
+    {
+      "id": "9c8530c9",
+      "title": "ยืนยัน บอร์ด สปสช. ไม่มีสิทธิรักษาพยาบาลพิเศษ กก.ภาคประชาชนใช้บัตรทอง",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ ยืนยันเมื่อวันที่ 20 ธันวาคม 2569 ว่าไม่เป็นความจริงที่บอร์ด สปสช. ได้รับสิทธิรักษาพยาบาลพิเศษ โดยกรรมการ 30 คนจาก 5 ภาคส่วนใช้สิทธิรักษาพยาบาลเช่นเดียวกับประชาชน และกรรมการภาคประชาชนส่วนใหญ่ใช้สิทธิบัตรทอง",
+      "url": "https://www.hfocus.org/content/2026/12/40668",
+      "source": "Hfocus",
+      "published_at": "2026-12-20T04:33:05Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ชี้แจงข้อเท็จจริงเกี่ยวกับการบริหารบัตรทอง"
+    },
+    {
+      "id": "cf7f3781",
+      "title": "“เอกภพ” ชี้ร่าง พ.ร.บ.อสม. ยังไม่ตอบโจทย์คนทำงาน จี้เปิดเวทีฟังเสียงผู้ปฏิบัติงานจริง",
+      "summary": "นายเอกภพสะท้อนว่าร่างพระราชบัญญัติอาสาสมัครสาธารณสุขประจำหมู่บ้าน (อสม.) ยังไม่ตอบโจทย์การทำงาน โดยมีข้อกังวลเรื่องขอบเขตงาน การฝึกอบรม งบสนับสนุน ความเป็นกลางทางการเมือง และสวัสดิการหลังพ้นสถานะอาสาสมัคร พร้อมเรียกร้องให้เปิดรับฟังความเห็นจากผู้ปฏิบัติงานและประชาชนมากขึ้น",
+      "url": "https://www.hfocus.org/content/2026/12/40664",
+      "source": "Hfocus",
+      "published_at": "2026-12-19T11:34:37Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "กระทบบุคลากรด่านหน้าด้านสาธารณสุขในชุมชนรากหญ้า"
+    },
+    {
+      "id": "22726a0e",
+      "title": "'หมอเอก' เปิดปมร้อน ซัด ฮั้วเลือกบอร์ด สปสช. แฉใช้ที่อยู่ซ้ำสลับชื่อนั่งยาว ย้ำ NGO ไม่เท่ากับตัวแทน ปชช.",
+      "summary": "นายแพทย์เอกกล่าวหาว่ามีการฮั้วเลือกคณะกรรมการบอร์ด สปสช. โดยใช้ที่อยู่ซ้ำและสลับชื่อผู้สมัคร และย้ำว่าองค์กรเอกชนไม่ได้เป็นตัวแทนของประชาชนโดยอัตโนมัติ ข้อกล่าวหานี้ยังไม่มีผลการตรวจสอบยืนยันในข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1IRGdVcXJ3ZW1rYnlnejV0Yk83X2FfQjJxcnJKdEdnQ1BaM19Ecjlxb0NEVGxEdUN5X3JIQUwxMzBnOG5UN3pIYmktb25DZ09iNDVnRFJURQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-19T04:50:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวกับการกำกับดูแลกองทุนบัตรทอง แต่เป็นข้อกล่าวหายังไม่ยืนยัน",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "41e729b1",
+      "title": "“หมออนุกูล” เปิดอีกมุมค่ารักษา NICU สปสช.จ่ายไม่ถึง 2 แสน ตั้งคำถามส่วนต่างใครแบก?",
+      "summary": "นายแพทย์อนุกูลชี้ว่าค่ารักษาทารกในหอผู้ป่วยวิกฤตแรกเกิด (NICU) อาจสูงกว่า 2 แสนบาท ขณะที่ผู้ปกครองจ่ายเพียงร้อยกว่าบาท และ สปสช. จ่ายให้โรงพยาบาลต่ำกว่ายอดดังกล่าว พร้อมตั้งคำถามว่าใครรับภาระส่วนต่าง และเตือนถึงความยั่งยืนของโรงพยาบาลรัฐ ข้อมูลเป็นความเห็นของผู้พูดและไม่มีรายละเอียดครบถ้วน",
+      "url": "https://www.hfocus.org/content/2026/12/40665",
+      "source": "Hfocus",
+      "published_at": "2026-12-19T13:35:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "เกี่ยวข้องกับค่ารักษาพยาบาลของผู้ป่วยและการจ่ายเงินของระบบบัตรทอง"
+    },
+    {
+      "id": "ae8a1cbb",
+      "title": "ค้านแก้ พ.ร.บ.บัตรทอง หวั่นเปิดช่องร่วมจ่าย ชี้เลือกตั้งบอร์ดฯ ทางตรงยังไม่เร่งด่วน",
+      "summary": "สภาผู้บริโภคคัดค้านการแก้ พ.ร.บ.บัตรทองที่อาจเปิดช่องให้ร่วมจ่าย ซึ่งจะซ้ำเติมผู้ป่วยเรื้อรังและคนรายได้น้อย และเสนอให้ตั้งคณะทำงานแก้ปัญหาการเงินโรงพยาบาลแทนการผลักภาระให้ประชาชน ส่วนการเลือกตั้งกรรมการบอร์ด สปสช. โดยตรงยังไม่เร่งด่วน ให้ข้อมูลเมื่อวันที่ 19 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40663",
+      "source": "Hfocus",
+      "published_at": "2026-12-19T10:47:46Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "ประเด็นร่วมจ่ายกระทบคนรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "c726c35c",
+      "title": "หมอเอก กางตัวเลขเงินบำรุง รพ. ดิ่งเหว จาก 6.9 หมื่นล้าน เหลือ 1.2 พันล้าน ชี้ สปสช. บริหารเหลว-จ่ายต่ำกว่าทุน",
+      "summary": "นายแพทย์เอกอ้างตัวเลขว่าเงินบำรุงของโรงพยาบาลลดลงจากประมาณ 6.9 หมื่นล้านบาท เหลือประมาณ 1.2 พันล้านบาท และกล่าวโทษการบริหารงานของ สปสช. ว่าจ่ายเงินต่ำกว่าต้นทุน ข้อมูลนี้เป็นข้อกล่าวอ้างของผู้พูด ควรตรวจสอบแหล่งที่มาก่อนนำเสนอ",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Bck5WXzBtSjJnakxjSjVLbk1tclNsZWN6NkdOQ1dRNHRpU1ZHY3RtUGFLYXE0anJ6MkZZZHh1TnNkdTF3VVhpdUxXYkV1cnlnLThvLV9rcw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-19T13:08:17Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ข้อมูลการเงินโรงพยาบาลรัฐที่ส่งผลต่อบริการประชาชน แต่เป็นความเห็นฝ่ายหนึ่ง"
+    },
+    {
+      "id": "e32b5eec",
+      "title": "“หมอเอก” แฉขบวนการฮั้วเลือกบอร์ด สปสช. ซัด NGO ใช้ที่อยู่ซ้ำ-สลับชื่อนั่งรากงอก ชี้เกาะกินเงินสุขภาพคนไทยกว่า 20 ปี",
+      "summary": "นายแพทย์เอกกล่าวหาขบวนการฮั้วเลือกบอร์ด สปสช. โดยระบุว่าองค์กรพัฒนาเอกชนใช้ที่อยู่ซ้ำและสลับชื่อผู้สมัคร และกล่าวว่ามีการใช้เงินกองทุนสุขภาพของประชาชนมายาวนานกว่า 20 ปี ข้อกล่าวหานี้ยังไม่มีการพิสูจน์ในข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ZUWx6cEZwSXBqUkM1SVNPVklwQ2dUVVZTbnR3ZzZnQTFEem9BWDdJVjRwMnhKVzF6Tlk0RlZpV3FobTZnVU1SbFByV3ExNkE?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-19T06:44:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ข้อกล่าวหาเรื่องบอร์ด สปสช. เป็นการติดตามต่อเนื่องจากข่าวหลัก"
+    },
+    {
+      "id": "93f076d9",
+      "title": "ปชน. ค้านลดสัดส่วนประชาชนในบอร์ด สปสช. ชง 6 มาตรการอุ้มโรงพยาบาลขาดเงิน ไม่ต้องรอแก้พ.ร.บ.บัตรทอง",
+      "summary": "พรรคประชาชนคัดค้านการลดสัดส่วนประชาชนในบอร์ด สปสช. และเสนอ 6 มาตรการเพื่อช่วยโรงพยาบาลที่ขาดเงิน โดยไม่ต้องรอแก้ พ.ร.บ.บัตรทอง ข้อมูลในข่าวมีเพียงหัวข้อ รายละเอียดมาตรการไม่ปรากฏ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Tc0VEaVM1enBIMW9XWGNzZXdNeE5HZTZ6NlFGc082V2VXMVUyNlNneU56OVNqVVFBLVRBZ2dRUzdieTdDT3hxSEJfVndCcTlsUjBpcWNTblNXQ2s?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-19T06:39:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ประเด็นนโยบายบัตรทอง แต่เป็นความเห็นฝ่ายการเมืองและข้อมูลจำกัด"
+    },
+    {
+      "id": "9633f5b5",
+      "title": "‘ประกันสังคม’ พร้อมสู้คดี หลัง IRCP ฟ้องไม่จ่าย 336.6 ล้าน ชี้ยอดค่าปรับแซงเงินค้างจ่าย",
+      "summary": "สำนักงานประกันสังคมแถลงพร้อมสู้คดีหลังบริษัท IRCP ฟ้องเรียกเงินค้างจ่าย 336.6 ล้านบาท โดยระบุว่ายอดค่าปรับสูงกว่าเงินค้างจ่ายแล้ว ประเด็นนี้เกี่ยวข้องกับระบบสวัสดิการผู้ประกันตน",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12YW1YZTFjMWIwdF9ITF9BSGdmR3d2VHBFYmFYbkE3ZG9LODFobUh6TkVTUUlRd1gyTjJsU2taaHpoV3JsUFJzSHNGSXRsa0QzY3hr?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-19T04:43:00Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวกับระบบประกันสังคมและสิทธิผู้ประกันตน มีจำนวนเงินชัดเจน"
+    },
+    {
+      "id": "a46efc04",
+      "title": "‘นิกร โสมกลาง’ รมว.พม. เร่งยกระดับกำกับดูแลสมาคมฌาปนกิจสงเคราะห์ ปรับกฎหมาย–สร้างฐานข้อมูลกลาง คุ้มครองสิทธิสมาชิกกว่า 11 ล้านคน . เมื่อวันที่ 17 ธันวาคม 2569 นายนิกร โสมกลาง รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (รมว.พม.) เปิดเผยว่า กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (พม.) โดย กรมกิจการสตรีและสถาบันครอบครัว (สค.) เดินหน้ายกระดับการกำกับดูแลสมาคมฌาปนกิจสงเคราะห์และการฌาปนกิจสงเคราะห์ภาครัฐอย่างเป็นระบบ ผ่านการปรับปรุงกฎหมาย บูรณาการแก้ไขปัญหาในพื้นที่ และพัฒนาระบบฐานข้อมูลกลาง เพื่อสร้างความโปร่งใส ตรวจสอบได้ และคุ้มครองสิทธิของสมาชิกกว่า 11 ล้านคน ประกอบด้วยสมาชิกสมาคมฌาปนกิจสงเคราะห์ประมาณ 7 ล้านคน และสมาชิกการฌาปนกิจสงเคราะห์ภาครัฐประมาณ 3.5 ล้านคน . นายนิกร กล่าวว่า วันนี้ มีการประชุมเกี่ยวกับสถานการณ์สมาคมฌาปนกิจสงเคราะห์ พบว่า ข้อมูล ณ วันที่ 31 มีนาคม 2569 มีสมาคมฌาปนกิจสงเคราะห์จดทะเบียนสะสม 4,889 แห่ง คงเหลือดำเนินการอยู่ 3,851 แห่ง และยกเลิกสะสม 1,038 แห่ง ทั้งนี้ จากการวิเคราะห์สมาคมฌาปนกิจสงเคราะห์ใน 9 จังหวัด พบว่าปัญหาหลักไม่ได้เกิดจากการทุจริต",
+      "summary": "รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมฯ เปิดเผยเมื่อวันที่ 17 ธันวาคม 2569 ว่าจะยกระดับการกำกับดูแลสมาคมฌาปนกิจสงเคราะห์ ปรับปรุงกฎหมาย และพัฒนาฐานข้อมูลกลาง ข้อมูล ณ 31 มีนาคม 2569 มีสมาคมจดทะเบียนสะสม 4,889 แห่ง คงดำเนินการ 3,851 แห่ง เพื่อคุ้มครองสมาชิกกว่า 11 ล้านคน",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1KRFNKeTVWWEM0M2d5ZHQtemJ5LTd0RGlZVHhWY21WOExHUVNOVmJBd0dUMXhCVVdNSzRILXpzUHFKZjlQUmd0Y0c1MllkTHNydWU2eGxkV0JoMUhIbjctMU9FSXZoVHFibFNreVZYd1c?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-20T02:06:54Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวกับการคุ้มครองสมาชิกที่เป็นประชาชนทั่วไป แต่เป็นการกำกับดูแลเชิงระบบ"
+    },
+    {
+      "id": "36665a2e",
+      "title": "เพจเฟซบุ๊ก “น้องมิน” เป็นตัวแทน ธ.ก.ส. ให้บริการสินเชื่อปลดหนี้นอกระบบ",
+      "summary": "ศูนย์ต่อต้านข่าวปลอมประเทศไทยเตือนกรณีเพจเฟซบุ๊ก “น้องมิน” อ้างเป็นตัวแทนของธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ให้บริการสินเชื่อปลดหนี้นอกระบบ ประชาชนควรตรวจสอบข้อมูลจากช่องทางทางการของธนาคารก่อนดำเนินการใด ๆ",
+      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQRUs1QVVrN3phVzl6Z2NhOXhtcjhEWXlvam5mbEpkeHg4cHFpWkpQMTZZQkZPdXZKemFlZHVVLWYwVk5yYzNIY1ZhN05TQWdqb2VjT1hyckpDRUs0MFdnd045N01Gdm5QajRRd2k0cXNsNFJjUE9lejhZcnpjVzZ6cWZwNnFJNXNVRDc0enVSWWhmMzdDbTQzQ29TZmhyTU9oV1hqWkI4ZEdTWk9LMTdEWndlbjV4WjU4aW1VM2tkd3Q3SWt2MHc4emhTcXByWW1qbGJqTHNxR3czaWk0TFc2M3I0QVV0OXd6YnZWcHJlMThqYzlCc1F4eEhaTTFTVnVBRElQVW9vLVZmRUFYZ0xTdUx2bUdJMmVLZXV0dWVHbEd1UTBxREJxSHdwSQ?oc=5",
+      "source": "ศูนย์ต่อต้านข่าวปลอม ประเทศไทย",
+      "published_at": "2026-12-19T06:30:54Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวกับหนี้นอกระบบของเกษตรกรและประชาชนฐานราก แต่เป็นข่าวเตือนภัยเรื่องเพจปลอม"
+    },
+    {
+      "id": "f743b83a",
+      "title": "“หมอสนั่น” ย้อนเล่ามติบอร์ด สปสช. เคาะค่าตรวจไวรัสตับอักเสบซี 400 บาท ใครรับผิดชอบ?",
+      "summary": "ผศ.นพ.สนั่น วิสุทธิศักดิ์ชัย ที่ปรึกษาผู้อำนวยการโรงพยาบาลศิริราช ย้อนเล่ามติบอร์ด สปสช. ที่กำหนดค่าตรวจไวรัสตับอักเสบซีที่ 400 บาท และตั้งคำถามถึงผู้รับผิดชอบ โดยอ้างการต่อรองกับบริษัท โพสต์ผ่านเฟซบุ๊กเมื่อวันที่ 20 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40669",
+      "source": "Hfocus",
+      "published_at": "2026-12-20T05:18:04Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับค่าบริการตรวจรักษาภายใต้ สปสช. แต่เป็นการอภิปรายและย้อนเหตุการณ์"
+    },
+    {
+      "id": "05da978f",
+      "title": "วีระยุทธ-วิโรจน์ ลุยอยุธยา ถกปมปากท้อง จับตารัฐบาลแก้กฎหมาย ส่อพิรุธยึดบอร์ด สปสช.",
+      "summary": "นายวีระยุทธและนายวิโรจน์ลงพื้นที่จังหวัดพระนครศรีอยุธยาเพื่อหารือปัญหาปากท้องของประชาชน พร้อมจับตารัฐบาลแก้ไขกฎหมายที่อาจส่อพิรุธในการควบคุมคณะกรรมการ สปสช. เนื้อหาไม่ระบุจำนวนผู้เข้าร่วมหรือรายละเอียดกิจกรรม",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12eFBvbGZlUUw5ZGVHMnVFWjVBQTBCOG0tMUdKbzlqX0NUUlZTclF0LUJPUjdCR1NkVFc2ejMyRU5rQ0hVVENrWFM1WDc5Ul96aHIza0p1TmlxOVFD?oc=5",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-19T14:09:00Z",
+      "category": "health",
+      "provinces": [
+        "พระนครศรีอยุธยา"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "มีการลงพื้นที่และเกี่ยวกับปากท้อง แต่ประเด็นหลักเป็นการเมือง"
+    },
+    {
+      "id": "4e1d84a3",
+      "title": "แฉขบวนการ ‘ฮั้ว NGO’ ยึดบอร์ด สปสช. เกาะกินเงินสุขภาพ ยันร่าง พ.ร.บ.บัตรทองสร้างธรรมาภิบาล",
+      "summary": "มีการกล่าวหาถึงขบวนการที่เข้าครอบงำบอร์ด สปสช. และยืนยันว่าร่าง พ.ร.บ.บัตรทองจะสร้างธรรมาภิบาล เนื้อหาในข้อมูลที่ได้รับมีเพียงหัวข้อ ไม่มีหลักฐานหรือรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oazJtOTAzSG1mUng3TDgyZlJZa3hCbm9adFZzTUVVS0lTSmI3djlvcUd1cm5TTUZJd3hkUk55WGlKcXgyOHJlZ3k1d3hyRTM4TmJV?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-19T10:39:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อกล่าวหาและความเห็น ยังไม่มีข้อมูลยืนยัน"
+    },
+    {
+      "id": "33072cc9",
+      "title": "พบมีการสั่งการให้ อสม. กดเห็นด้วยกับร่างแก้ไข พ.ร.บ. บัตรทอง",
+      "summary": "กรมประชาสัมพันธ์รายงานว่าพบการสั่งการให้อาสาสมัครสาธารณสุขประจำหมู่บ้าน (อสม.) กดแสดงความเห็นสนับสนุนร่างแก้ไขพระราชบัญญัติบัตรทอง เนื้อหาสั้นและไม่ระบุรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qcHB3VkQxNk9zWkllUGo4ZDd2eW1nVm1talNTTVRlQkV4MUlsaUZKVkxNaUc1NHVibi1Jd0JmSXRVZ2ZYNHBPc3VFbjFPcjNYekxZeGhoOHFXRHN2RGhfczZkZG5oSWF1d1M1V0kxelhqdmdOZUE?oc=5",
+      "source": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-19T08:57:42Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการแก้กฎหมายบัตรทอง แต่เป็นรายงานสั้นและมีประเด็นความถูกต้องที่ต้องตรวจสอบ"
+    },
+    {
+      "id": "36d2664e",
+      "title": "หมอวี เปิดปมบอร์ด สปสช. ข้องใจ!ใช้ที่อยู่เดียวเลือกกันเอง ย้ำกติกาคือปัญหา อย่าคว่ำร่าง ถามสังคม ควรแก้หรือไม่?",
+      "summary": "หมอวี เปิดประเด็นการเลือกกรรมการบอร์ด สปสช. ที่ใช้ที่อยู่เดียวกันและเลือกกันเอง โดยเห็นว่าปัญหาอยู่ที่กติกา และขอให้ไม่คว่ำร่างกฎหมาย พร้อมตั้งคำถามให้สังคมร่วมพิจารณาว่าควรแก้ไขหรือไม่ เป็นความเห็นของผู้พูด",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42WHBVaTh3TFVMVGFUM3NKMFRrODR3aDdJUW5kNVdJTHNGaTJNOU4taXV6b0cxdWdLQzFWR0QtUk5xUUZtMWZFUkFtVTI2d0hRYzRDbFVCVQ?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-20T02:46:04Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับบริหารหลักประกันสุขภาพ แต่เป็นความเห็นและการวิจารณ์"
+    },
+    {
+      "id": "057bbb9b",
+      "title": "“วีระยุทธ” ปลุกสมาชิก ปชน. ช่วยกันต่อสู้-ชวนจับตาแก้กฎหมายส่อพิรุธยึดบอร์ด สปสช.",
+      "summary": "นายวีระยุทธกระตุ้นสมาชิกพรรคประชาชนให้ร่วมจับตาการแก้ไขกฎหมายที่อาจทำให้รัฐบาลควบคุมคณะกรรมการสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) โดยไม่มีตัวเลขหรือกำหนดเวลาในเนื้อหา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tY0lFMzJKNElDeWh4aVNheEotRWY5c3RrVkVWZXNTZzJyMmZKM3loTDZjRjZUaUFmekZkcUtkR3FpWEV4ckdubFNRb3pkaFZmTUY0b04ySVJfTXM?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-19T12:33:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับการกำกับดูแลระบบบัตรทอง แต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "d5ce49ae",
+      "title": "ประกันสังคม แจงปมบริจาครถ ยันไม่ถึง 100 คัน มีระเบียบรองรับ อายุการใช้งานเกิน 8 ปี",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีบริจาครถยนต์ให้วัด ยืนยันจำนวนไม่ถึง 100 คัน และดำเนินการตามระเบียบที่รองรับ ซึ่งกำหนดให้รถต้องมีอายุการใช้งานเกิน 8 ปี",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5kcUotbXViZ1JqQnBMeTFmMjY0WlBmbGNqeDFOZnVZUnYtYm50QkNuc0FzWnBBdUpJYlB0a1hFd28zcFMzeW1kY3ByQk5XLVhRS2hUeVFNMk5NdTJDRWNjaS0tUQ?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-19T12:04:04Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข่าวติดตามเรื่องเดียวกับข่าวอื่น เกี่ยวกับกองทุนประกันสังคม"
+    },
+    {
+      "id": "9eca724a",
+      "title": "ประกันสังคม แจงข้อเท็จจริงกรณีบริจาครถยนต์ให้วัด ยืนยันไม่ถึง 100 คัน-มีระเบียบรองรับ",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีบริจาครถยนต์ให้วัด ยืนยันจำนวนไม่ถึง 100 คัน และดำเนินการตามระเบียบที่รองรับ ซึ่งกำหนดให้รถต้องมีอายุการใช้งานเกิน 8 ปี",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5haFRDaTlmNVhVVkEyODc2Ykt3WHE2YVFFb3dpVS1FUXk0TF9rM2pJcmpNNEs0bVk4Zy1kWmU2ajFCcnJ3dmRVUDl1eFlsYVQwbU01ZA?oc=5",
+      "source": "TNN",
+      "published_at": "2026-12-19T10:10:26Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับการบริหารกองทุนประกันสังคม ไม่กระทบประชาชนโดยตรง"
+    },
+    {
+      "id": "7fcf5f97",
+      "title": "อ้างรัฐบาลเพิ่มเบี้ยยังชีพผู้สูงอายุ 700 – 1,250 บาท ความจริงยังจ่าย 600 – 1,000 บาท",
+      "summary": "มีการอ้างว่ารัฐบาลเพิ่มเบี้ยยังชีพผู้สูงอายุเป็น 700 – 1,250 บาท แต่ข้อเท็จจริงยังจ่ายอยู่ที่ 600 – 1,000 บาท ข้อมูลในข่าวมีเพียงหัวข้อ ไม่มีรายละเอียดเงื่อนไขเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5aclcyak5uTHFKVllJNWpFbkJNazN4dk1KSFFPcDY0d3lzX1BXWWl6NkJsT3Zzcm9IZ3BsMjVNb2E0Z2QzbWZHRm9iSHA5SXhoQ1FGdzkwNFFUZw?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-19T04:24:07Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวกับเบี้ยยังชีพผู้สูงอายุโดยตรง แต่เป็นการตรวจสอบข้อมูลเพียงสั้น ๆ",
+      "first_seen": "2026-12-19"
+    },
+    {
+      "id": "092f49f5",
+      "title": "สมาคม ขรก.ส่วนท้องถิ่นฯ หนุน สปสช.รณรงค์บุคลากรใส่ใจสุขภาพ เสนอจัดคัดกรองโรคเชิงรุกถึงพื้นที่",
+      "summary": "สมาคมข้าราชการส่วนท้องถิ่นสนับสนุนการรณรงค์ของสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) ให้บุคลากรใส่ใจสุขภาพ และเสนอให้จัดกิจกรรมคัดกรองโรคเชิงรุกถึงพื้นที่ ข้อมูลในเนื้อหาจำกัด",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsZmtyNjJTazlHeHZlcXU2VHNSODFwWWxPLWV0MTJ6SUNRUVA2WU81UzZYR1RWNV9Nc21RaGlQYy02cWRkang1eEhSbDlGaHR4VFM0cHZpQm1NbVE?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-19T10:16:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับบริการคัดกรองสุขภาพ แต่ไม่ได้ระบุผลกระทบต่อประชาชนรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "cd644fe9",
+      "title": "“พาณิชย์” เปิดต้นทุนฝุ่น PM2.5 เสียหายเทียบ 3.89% ของ GDP ซ้ำเติมค่าครองชีพ",
+      "summary": "กระทรวงพาณิชย์เปิดเผยต้นทุนความเสียหายจากฝุ่น PM2.5 คิดเป็นราว 3.89% ของ GDP และระบุว่าซ้ำเติมค่าครองชีพของประชาชน เนื้อหาในสนิปเพ็ตมีจำกัด",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBPeFFSMDhrRC1iUGhTWnpJc3AzRWQyMlJMNDVxUnFNRkpYV0ZfQXl4b05XeW1MS1NqaVlYNFlMMmpCUi11UHBCQ19Tb2t3djRtUTlv?oc=5",
+      "source": "ข่าวหุ้นธุรกิจออนไลน์",
+      "published_at": "2026-12-19T06:27:14Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวกับค่าครองชีพและมีตัวเลขเปรียบเทียบ แต่เป็นภาพรวมเศรษฐกิจ"
+    },
+    {
+      "id": "d73f28f9",
+      "title": "วิกฤตฝุ่น ทุบเศรษฐกิจไทยเสียหายปีละ 1.4 ล้านล้านบาท ฉุดกำลังซื้อ–เพิ่มภาระค่าครองชีพ | The Better",
+      "summary": "รายงานประเมินว่าวิกฤตฝุ่น PM2.5 สร้างความเสียหายต่อเศรษฐกิจไทยราว 1.4 ล้านล้านบาทต่อปี ส่งผลให้กำลังซื้อลดลงและเพิ่มภาระค่าครองชีพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uU0FFV1plektfVDV1OWJNam9oY1BOVTU2UEVkemtWLXk1VW4wTVNiS2VseER5aGpWRHlWSXJVZ0ZVQ0NzRVNjUVh1bzlEeWI4SkVJcDh3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-19T04:54:03Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "ผลกระทบต่อค่าครองชีพมีตัวเลขประกอบ แต่เป็นภาพรวมเศรษฐกิจ"
+    },
+    {
+      "id": "58ac157b",
+      "title": "จันทบุรี อดีตทหารพรานรวมกลุ่มจัดทอดผ้าป่า นำเงินช่วยเหลืออดีตทหารที่เจ็บป่วย",
+      "summary": "อดีตทหารพรานในจังหวัดจันทบุรีรวมกลุ่มจัดกิจกรรมทอดผ้าป่า เพื่อนำเงินที่ได้ไปช่วยเหลืออดีตทหารที่เจ็บป่วย เป็นการช่วยเหลือกันเองในกลุ่มผู้เคยรับราชการ ไม่ปรากฏจำนวนเงินหรือระยะเวลาในข้อมูลที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1JZExlb0kxbm9Fc1FoZ1N6eFo2bmtkQUdkaldmeTR1RUNGUW5DSzJhdk1ja3RDQmNxZ2NnTkozeWNtLXZJVTBKSkFScWp0ZUZ6UEFSYw?oc=5",
+      "source": "ทอล์คนิวส์ ออนไลน์",
+      "published_at": "2026-12-20T04:47:58Z",
+      "category": "other",
+      "provinces": [
+        "จันทบุรี"
+      ],
+      "eastern": true,
+      "score": 45,
+      "why": "ช่วยเหลือกันเองในระดับชุมชน ไม่ใช่นโยบายรัฐ"
+    },
+    {
+      "id": "639746dd",
+      "title": "E-DUANG | รากฐาน ความคิด การเมือง เรื่อง กองทุน ประกันสังคม",
+      "summary": "บทความวิเคราะห์เชิงความคิดเห็นเกี่ยวกับรากฐานและการเมืองของกองทุนประกันสังคม",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UQTVkRG1JZkhzNGhMX1NPRVpBc1VBUmt4SGkyTlpmOURTNGFnTnpDTnliVFhnUndNM24wZUVGemlnN1V2WlpZY0VHdUJNN3ZQRDcxUFRMX3pEd21LUkdiU21VLUZpeHo4OTUzbWZR?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-20T00:36:56Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "บทวิเคราะห์ความเห็น ข้อมูลเชิงข่าวน้อย"
+    },
+    {
+      "id": "fae5157d",
+      "title": "มาร์ช จุฑาวุฒิ ใช้ชีวิต 1 วันตามค่าแรงขั้นต่ำ ทำให้เรียนรู้บทเรียนสำคัญ ดูชัด ๆ เกือบไม่รอด รูปที่ 6",
+      "summary": "มาร์ช จุฑาวุฒิ ทดลองใช้ชีวิต 1 วันตามค่าแรงขั้นต่ำ และเล่าบทเรียนที่ได้รับจากประสบการณ์ดังกล่าว โดยสรุปว่าเกือบไม่รอด เนื้อหาในสนิปเพ็ตมีจำกัด จึงไม่ปรากฏตัวเลขค่าใช้จ่ายหรือรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9yVmdsRkxVajFPOEFHODVhajJqcTd2dDBZY3FIMjk4VVdlSjFqU3g0VUR1RU5Ja19yd1M5Q0o5enYxTk02bVdBRGF4TUVEMW5fUGthMkpoU2JpQQ?oc=5",
+      "source": "kapook.com",
+      "published_at": "2026-12-19T17:30:04Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ประเด็นค่าแรงขั้นต่ำ แต่เป็นเนื้อหาบันเทิงและมีข้อมูลน้อย"
+    },
+    {
+      "id": "bbca2e3b",
+      "title": "ฝุ่น PM2.5 ซ้ำเติมเศรษฐกิจไทย เพิ่มต้นทุนสุขภาพ-ค่าครองชีพประชาชน",
+      "summary": "รายงานระบุว่าฝุ่น PM2.5 ส่งผลกระทบต่อเศรษฐกิจไทย โดยเพิ่มต้นทุนด้านสุขภาพและค่าครองชีพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1QajVEX0g0US12czRQQXU0NTlGVEFOOTdPcGRvRjAxYXpaTGNPeGhaajVUWEF1RlJPOWwyUndFWUR5blRuU2hYWEZjQXNmRHlWdGo4bHNBTmY?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-19T12:08:22Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับค่าครองชีพ แต่ข้อมูลในเนื้อข่าวจำกัด"
+    },
+    {
+      "id": "ed611b50",
+      "title": "KKP ชี้สต๊อกที่อยู่อาศัยกทม.–ปริมณฑลค้าง 2.1 แสนหน่วย ดันระยะระบายพุ่งแตะ 63 เดือน",
+      "summary": "ธนาคารเกียรตินาคินภัทร (KKP) ชี้ว่าสต๊อกที่อยู่อาศัยในกรุงเทพมหานครและปริมณฑลค้างอยู่ราว 2.1 แสนหน่วย ทำให้ระยะเวลาระบายสต๊อกเพิ่มขึ้นแตะ 63 เดือน ข้อมูลนี้เป็นภาพรวมตลาดอสังหาริมทรัพย์",
+      "url": "https://thaipublica.org/2026/12/kkp-highlights-bangkok-metropolitan-housing-inventory/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-19T06:53:00Z",
+      "category": "housing",
+      "provinces": [
+        "กรุงเทพมหานคร",
+        "นนทบุรี",
+        "ปทุมธานี",
+        "สมุทรปราการ",
+        "นครปฐม",
+        "สมุทรสาคร"
+      ],
+      "eastern": true,
+      "score": 45,
+      "why": "เกี่ยวกับตลาดที่อยู่อาศัยในภาพรวม ไม่ได้เน้นผู้มีรายได้น้อย"
+    }
+  ]
+}
