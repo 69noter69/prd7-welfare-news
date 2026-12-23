@@ -1,0 +1,852 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T06:54:46Z",
+  "window": {
+    "from": "2026-12-22T04:53:39Z",
+    "to": "2026-12-23T06:53:39Z"
+  },
+  "stats": {
+    "fetched": 265,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 24304,
+    "ai_output_tokens": 15794,
+    "cost_thb": 0.38,
+    "runs": 1,
+    "kept": 55,
+    "eastern": 1,
+    "national": 54,
+    "new": 52,
+    "followups": 3,
+    "sources": 26
+  },
+  "items": [
+    {
+      "id": "09952be3",
+      "title": "เปิดข้อวิจารณ์ แก้ไขร่าง พ.ร.บ.บัตรทอง ปรับสิทธิ-เปิดทางร่วมจ่าย",
+      "summary": "มีการเปิดข้อวิจารณ์ต่อร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) ซึ่งเกี่ยวข้องกับการปรับสิทธิการรักษาและการเปิดทางให้ร่วมจ่ายค่ารักษาพยาบาล ประเด็นนี้ส่งผลต่อผู้มีสิทธิบัตรทองทั่วประเทศ",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDUxYmd3YURUclBFSDJSdWU3cF9Vc0pWWU1DbFM2bldIa25NWXBQZkRBLVVfS2FJRUFZUUZfelRLUFE3MG9STXJ5NzY3Y1BReS1zS0puWV9LQk80ci0zREZJOHg0QTVHVzRCNXd2X1RvaHNUdVVDSjAxMmtZOGp2dVFwb3JlYkNLbkE?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-23T01:53:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "ร่างกฎหมายปรับสิทธิบัตรทองระดับประเทศ"
+    },
+    {
+      "id": "2a93e5f8",
+      "title": "โค้งสุดท้าย! เปิดรับฟังแก้ ‘พ.ร.บ.บัตรทอง’ ถึง 23 ธ.ค. เทียบฉบับเก่า-ใหม่ เจาะเหตุผล 2 ฝ่าย",
+      "summary": "มีการเปิดรับฟังความคิดเห็นเกี่ยวกับการแก้ไข พ.ร.บ.บัตรทอง จนถึงวันที่ 23 ธันวาคม โดยเปรียบเทียบฉบับเก่าและฉบับใหม่ พร้อมนำเสนอเหตุผลของทั้งสองฝ่าย",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9hckZWRWlaZlFQYlBDUFVPMkdVc0V5ampGbjE0UFZMUFEzSFFfWGVFczdkaHByMFg5cjNHY182UmxsS2RxS1NZR2VzS1JVTzZ3UW9RV0tjRQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-22T06:45:19Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "กำหนดเวลารับฟังความคิดเห็นนโยบายระดับชาติ"
+    },
+    {
+      "id": "4f84da70",
+      "title": "นายกฯลั่นไม่ยกเลิกบัตรทอง มาไกลเพราะ รมว.สธ.ชื่อ “อนุทิน” ยันไม่มีร่วมจ่าย",
+      "summary": "นายกรัฐมนตรีอนุทิน ชาญวีรกูล ประกาศจุดยืนรัฐบาลไม่ยกเลิกโครงการ 30 บาทรักษาทุกโรค และยืนยันจะไม่มีการร่วมจ่าย พร้อมระบุจะต่อยอดให้ครอบคลุมการรองรับสังคมผู้สูงอายุ ประกาศเมื่อวันที่ 22 ธ.ค. 2569 ที่ทำเนียบรัฐบาล",
+      "url": "https://www.hfocus.org/content/2026/12/40700",
+      "source": "Hfocus",
+      "published_at": "2026-12-22T13:08:23Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "จุดยืนนายกฯ ยืนยันบัตรทองและไม่มีร่วมจ่ายทั่วประเทศ"
+    },
+    {
+      "id": "90959ebe",
+      "title": "นายกฯ ยันรัฐบาลไม่ยกเลิกบัตรทอง ลั่น 30 บาทรักษาทุกโรค เกิดในยุค รมว.สธ. ชื่ออนุทิน",
+      "summary": "นายกรัฐมนตรียืนยันว่ารัฐบาลไม่ยกเลิกบัตรทอง และยืนยันว่าระบบ 30 บาทรักษาทุกโรคเกิดขึ้นในยุคที่นายอนุทิน ชาญวีรกูล เป็นรัฐมนตรีว่าการกระทรวงสาธารณสุข เป็นการยืนยันนโยบายหลักประกันสุขภาพที่ประชาชนทั่วประเทศใช้สิทธิ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1jMmhtWHJ5WDdoWEQwcm1YRXdaV19xZkxMemJfVExjQU5tenJhNmFNZmp6cnVldzRyamJ3Z2gxODFleFFfNmo5VTNiRnlxR2ZralVjU3p4TFJpN3M?oc=5",
+      "source": "thaipost.net",
+      "published_at": "2026-12-22T13:07:27Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "ยืนยันนโยบายบัตรทองระดับชาติ"
+    },
+    {
+      "id": "e5ede143",
+      "title": "รัฐบาลไม่ยกเลิกบัตรทอง “อนุทิน” ลั่น 30 บาทรักษาทุกโรค เกิดในสมัยนั่ง รมว.สธ.",
+      "summary": "นายกรัฐมนตรียืนยันว่ารัฐบาลไม่มีนโยบายยกเลิกบัตรทอง โดยนายอนุทิน ชาญวีรกูล ย้ำว่าระบบ 30 บาทรักษาทุกโรคเกิดขึ้นในสมัยที่ดำรงตำแหน่งรัฐมนตรีว่าการกระทรวงสาธารณสุข ประเด็นนี้เกี่ยวข้องโดยตรงกับผู้มีรายได้น้อยที่ใช้สิทธิบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42V2ozUV9tQzduWnlqbHR1MWlFU3J0NUY3WVBUYVJqT3h3dGJzQnpWZUZkdm9ncEIzY3phZjRfZy1ha1JZaGltdDMtN2M3bGdCVXdBOHJNT1hYQkE?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-22T11:47:37Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "ยืนยันนโยบายหลักประกันสุขภาพระดับชาติ"
+    },
+    {
+      "id": "99c4b12d",
+      "title": "นำโด่ง! ไม่เห็นด้วย 55.33% โหวตร่างแก้ไข พ.ร.บ.บัตรทอง “พัฒนา” ปัดตอบพรรคเพื่อไทยค้าน!",
+      "summary": "ผลการโหวตความเห็นต่อร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) ล่าสุดระบุไม่เห็นด้วยร้อยละ 55.33 และเห็นด้วยร้อยละ 40.99 รัฐมนตรีว่าการกระทรวงสาธารณสุขไม่ตอบประเด็นที่พรรคเพื่อไทยคัดค้าน และระบุว่าการรับฟังความเห็นสิ้นสุดในวันนี้ (23 ธันวาคม 2569)",
+      "url": "https://www.hfocus.org/content/2026/12/40704",
+      "source": "Hfocus",
+      "published_at": "2026-12-23T05:38:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "ผลรับฟังความเห็นและกำหนดปิดรับฟังความเห็นภายในวัน"
+    },
+    {
+      "id": "91c381dd",
+      "title": "**บีบหัวใจคนจน! คุณหญิงสุดารัตน์ค้านแก้กฎหมายบัตรทอง หวั่นย้อนยุคผู้ป่วยอนาถา คนมีเงินได้รักษาดีกว่า!** กลายเป็นอีกหนึ่งประเด็นที่สร้างความกังวลให้กับประชาชน หลังมีข้อเสนอแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ ซึ่งถูกตั้งข้อสังเกตว่าอาจนำไปสู่การแบ่งระดับสิทธิการรักษาพยาบาล และเปิดช่องให้ประชาชนต้องร่วมจ่ายค่ารักษาเพิ่มเติม ล่าสุด คุณหญิงสุดารัตน์ เกยุราพันธุ์ อดีตรัฐมนตรีว่าการกระทรวงสาธารณสุข ผู้มีบทบาทสำคัญในการขับเคลื่อนนโยบายหลักประกันสุขภาพถ้วนหน้าในสมัยรัฐบาลนายทักษิณ ชินวัตร ได้ออกมาแสดงจุดยืนคัดค้านข้อเสนอดังกล่าวอย่างชัดเจน คุณหญิงสุดารัตน์ระบุว่า หลักประกันสุขภาพถ้วนหน้าถูกจัดตั้งขึ้นเพื่อให้คนไทยทุกคน ไม่ว่าจะยากดีมีจน สามารถเข้าถึงการรักษาพยาบาลอย่างทัดเทียมและทั่วถึง แต่การบัญญัติคำว่า “สิทธิประโยชน์พื้นฐาน” ไว้ในร่างแก้ไขกฎหมาย อาจนำไปสู่การแบ่งระดับสิทธิการรักษา หรือสร้างเงื่อนไขให้ผู้ป่วยต้องจ่ายเงินเพิ่มเพื่อเข้าถึงการรักษาที่จำเป็น ซึ่งอาจทำให้คนยากจนต้องกลับไปอยู่ในสถานะผู้ป่วยอนาถาเช่นเดียวกับอดีตก่อนมีโครงการหลักประกันสุขภาพถ้วนหน้า คุณหญิงสุดารัตน์ประกาศ",
+      "summary": "คุณหญิงสุดารัตน์ เกยุราพันธุ์ อดีตรัฐมนตรีว่าการกระทรวงสาธารณสุข คัดค้านข้อเสนอแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ (บัตรทอง) โดยหวั่นว่าคำว่า สิทธิประโยชน์พื้นฐาน อาจนำไปสู่การแบ่งระดับสิทธิการรักษาและให้ประชาชนร่วมจ่ายค่ารักษา ซึ่งอาจทำให้ผู้มีรายได้น้อยกลับสู่สถานะผู้ป่วยอนาถา",
+      "url": "https://news.google.com/rss/articles/CBMiighBVV95cUxQOGVSRk40VWc0OW11eDNTdV9scDh6MURSRE9SZ0NxRFd0Nks0U1A3YVl1T1ZZZVl1eGdleEs0Rlh4Smt1WFNXd0JXVDk2ejVBT1dId2F3NnpiR19PZjNKY3hVUGtxYlNMUWlXanU2dUczdjA4UHZRbV9hcFE2Q3RYa2NQcTlBOWhDSUF3ZUhsMWtYV3NDSGRFcXNoQTRkZTAxLXJHMU11UjlvNzRLYmF1UUhHZTE5R3lXaHJyN040Yk5xZHhBQ2xnUG13c3dQNVdBT0ktdFdxVUw3bjh1SDVhZjdSLVdoeGU1RnBBWXRhQnhEREZGQUl5MTlqUzVkNC1PWkxwcXdtSDVTTzVMSjYySDY5bkl6M0NYY3I2QXJPODBJdnlLQ29kMGo1eHZKaFQzWmFXSDViaVFWa0JSbVU4ZXZBaXI0NU1sM1ZDcU1rM1MwTEFLVUtZeERuUjVISGJMZ1hhdkY5OTd6aTViMUtfX040RUdqeEN2dmhEQ2VOR1FaMVczMUI4ZVViUV80U3lVdWwtNURLaHluWGNGc1B5UTVEM3hsZkQxQkNZamFsQk9RdjZWd2dpRENSZW5lcEhIX190c2NYUjk4LTdsTmZMdUt0UE5VOTRUZk9YazdjNldpWVlkMmhiUEk0dDdZaFMzblptXzBkMm0tYkpxU3hwclAtcG5ndXNOeVVuVG1kZnpuc1YwbklpeEhZWm1SdVlFb2pxeUo1X0JRR0hESF8wUS1tY1BFaVVkbGcyMDR5VUZlNWxMVjNnZ3I0MlpyMTRyQ0F0NXFrZ3Vya3plZGc0QXpYS2lETjh0Yk9RbG40aVlpdTYycXd4MlNLZ0VlTmEtS1ZfMHhPVjkzTFNPaEZ0VFBOaUZaRlU4V0RZeTRRb0VFbEdnb1ZRLWZvdlBiNFRVR21SUjl0RXNFVm9vcHZQaXhTTGFDZUVOeU13VWdJajhEbHlFNHNXaVJJUG5QVERTeVh4aHYwckF0U3Btdl8xNzVOYmpURTRfYy1NNlZYWGVVamJqRmVoTngxVVY4MDhocjVYNmJsekxENmNGWm5vVGNxSXV4UlBQYTZOems1QUVoa3FucUJoblVSUVNCbUZpS0NTM2RLWnRfV3dtMU0tTVJNV2VRUGtGT185b2F1T3Fkb1cwekptVUQ2UVFkNFdFT0I2ejQwX3gtdnpNcm12WUl2TmdFWGRkSE51enktZ3FnWWo5aktlMUdiWlpESmVTUS16Wk1tZHVVSVpYNzFMWVJkMDd1cHc4M3hyU21mQ1hkUV8zQ09uYTdfZXNfdGJaRUtoRm54ZzM1Zm9FV0QxZ1Vmbm9MTm80R0ZWMWFYdTdCU1RFMlhxMWlDeGQ3X1RPcXJFeDd6UjhFUQ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-22T05:44:46Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "ข้อเสนอแก้กฎหมายบัตรทองกระทบสิทธิรักษาทั่วประเทศ",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "3d3c6763",
+      "title": "‘พัฒนา’ หนุนปรับระบบบัตรทอง ย้ำไม่ล้มสิทธิประชาชน ปิดฟังความเห็นวันนี้",
+      "summary": "นายพัฒนา รัฐมนตรีที่เกี่ยวข้องสนับสนุนการปรับระบบบัตรทอง และยืนยันว่าจะไม่ล้มสิทธิของประชาชน พร้อมระบุว่าการรับฟังความคิดเห็นต่อร่างแก้ไขกฎหมายจะปิดในวันนี้ (23 ธันวาคม 2569)",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HY0JtbS1yX0dWNF84MnBFWWNXaHlvMGZkZGl3VGdUOWJ6OEU1eHJOTGtfc1ktaDkxRnl1MVJQMERLMFZLZUd4T3VHUS1RTmp0SjJWN2hBN0xVbFlicExQQkRzSzlka2NWSUE?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-23T04:22:49Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดปิดรับฟังความเห็นและเป็นการแถลงของผู้มีอำนาจ"
+    },
+    {
+      "id": "9d723326",
+      "title": "“สุดารัตน์” ค้านแก้กฎหมายบัตรทอง หวั่นแบ่งชนชั้นผู้ป่วย ลั่นไม่ยอมให้คนจนกลับเป็น “ผู้ป่วยอนาถา”",
+      "summary": "นางสุดารัตน์ คัดค้านการแก้ไขกฎหมายบัตรทอง โดยเห็นว่าอาจแบ่งชนชั้นผู้ป่วยและทำให้ผู้มีรายได้น้อยกลับไปเป็นผู้ป่วยอนาถา ระบุไม่ยอมรับแนวทางดังกล่าว ข่าวนี้เป็นการแสดงความเห็นทางการเมือง ไม่มีการระบุตัวเลขหรือกำหนดเวลาในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE05akhmb0V3VHVKVWszSVVhLS1hblNnelgzdXltVWREZFNVQ21qTzJwTmNmSzJ5TVR0NXdoV0RZb0dpM0dsR3RHSzVmTTAtVm96dTgxSDc0ZE5GalZiYzlIVQ?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-22T20:22:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ประเด็นหลักประกันสุขภาพผู้มีรายได้น้อย แต่เป็นความเห็นฝ่ายค้าน"
+    },
+    {
+      "id": "96384596",
+      "title": "พรุ่งนี้วันสุดท้าย! UHosNet-แพทย์ ชวนปชช.ทำความเข้าใจ โหวตร่างแก้ไข 'พ.ร.บ.บัตรทอง'",
+      "summary": "ถึงวันสุดท้ายแล้ว กลุ่ม UHosNet และแพทย์ เชิญชวนประชาชนทำความเข้าใจร่างแก้ไขพระราชบัญญัติหลักประกันสุขภาพแห่งชาติ (บัตรทอง) ก่อนการลงมติ ร่างนี้เกี่ยวข้องกับสิทธิการรักษาพยาบาลของประชาชนทั่วประเทศ รวมถึงผู้มีรายได้น้อย",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1PM0ZIQURCME9jOTZuSTZmcHBrUTN4ODBxZGxFUDRURjM1eHhrNVdjRXptZ0VZVmlEN3F6aXlGcFRubjlJd25rR3BKWEJYZndoRE1EaExZVQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-22T10:28:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ร่างกฎหมายบัตรทองมีผลต่อสิทธิรักษาทั่วประเทศ มีกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "8569a037",
+      "title": "“เพื่อไทย” คัดค้าน Co-pay บัตรทอง ย้ำประชาชนต้องไม่แบกภาระสุขภาพ",
+      "summary": "พรรคเพื่อไทยคัดค้านการร่วมจ่าย (Co-pay) ภายใต้บัตรทอง และย้ำว่าประชาชนต้องไม่แบกภาระด้านสุขภาพ เป็นจุดยืนของพรรคต่อการแก้ไขกฎหมายบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjVllFenVzYURJWm1OZ3k2bzM3QU9kQV94SDF3YVlaR25ucmdsTmVNLW1hRnNiMWhGMmRrak55ZVN1U2NZdC15Sm9BSjluS2Q1ckQ3bVZPMmhwQ1E?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-22T09:19:17Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "จุดยืนพรรคการเมืองต่อนโยบายบัตรทองทั่วประเทศ"
+    },
+    {
+      "id": "6b640e50",
+      "title": "เพื่อไทย ย้ำจุดยืน! ค้านร่วมจ่ายบัตรทอง ลั่น ปชช. ต้องไม่ล้มละลายทางสุขภาพ",
+      "summary": "พรรคเพื่อไทยย้ำจุดยืนคัดค้านการให้ประชาชนร่วมจ่ายค่ารักษาภายใต้บัตรทอง โดยเห็นว่าประชาชนต้องไม่ล้มละลายทางสุขภาพ ข่าวระบุจุดยืนของพรรคการเมืองต่อการแก้ไขกฎหมายบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBvcGhleUxieVJzRkp3LXhiLWxSTmU0Y1RSNXZ2SFdQcjIwa0huUUVLX01pdFZhTGN5a0tpdzFtNTcycjRhMWhrVnFPSEl1azlWdkFj?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-22T08:44:45Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "จุดยืนพรรคการเมืองต่อการร่วมจ่ายในบัตรทองทั่วประเทศ"
+    },
+    {
+      "id": "8247e1d9",
+      "title": "‘เพื่อไทย’ ค้าน Co-pay บัตรทอง ย้ำประชาชนต้องไม่แบกภาระสุขภาพ หนุน ‘อ.เชน’ เดินหน้า 3 เรื่องใหญ่ แก้สารหนู-ฝุ่น-ปลาหมอคางดำ วันที่ 22 ธันวาคม 2569 ที่พรรคเพื่อไทย สำนักงานใหญ่ นายศึกษิษฏ์ ศรีจอมขวัญ รองเลขาธิการนายกรัฐมนตรีฝ่ายการเมือง และโฆษกพรรคเพื่อไทย แถลงข่าวประจำสัปดาห์ถึงการขับเคลื่อนนโยบายของ ศ.ดร.ยศชนัน วงศ์สวัสดิ์ รองนายกรัฐมนตรี และรัฐมนตรีว่าการกระทรวงการอุดมศึกษา วิทยาศาสตร์ วิจัยและนวัตกรรม ในการแก้ไข 3 ปัญหาสำคัญ ได้แก่ สารปนเปื้อนในแม่น้ำกก ฝุ่น PM2.5 และการแพร่ระบาดของปลาหมอคางดำ รวมถึงจุดยืนของพรรคในการแก้ไขกฎหมายบัตรทอง นายศึกษิษฏ์กล่าวว่า ปัญหาสารปนเปื้อนในแม่น้ำกก รัฐบาลเดินหน้าแก้ไขที่ต้นเหตุผ่าน 3 กลไก ทั้งการทูต ความมั่นคง และการควบคุมชายแดน โดยเมื่อวันที่ 18 ธันวาคม ที่ผ่านมา ศ.ดร.ยศชนันหารือกับเอกอัครราชทูตจีนประจำประเทศไทย พร้อมนำหลักฐานทางวิทยาศาสตร์ ทั้งพิกัดเหมือง ภาพถ่ายดาวเทียม ข้อมูลเจ้าของเหมืองและผู้รับซื้อแร่ รวมถึงผลตรวจสารหนูที่ชี้ว่ามีต้นทางจากเหมืองในรัฐฉานของเมียนมา เสนอให้จีนร่วมตรวจสอบเหมือง 5 แห่งที่ไม่มีระบบบำบัดน้ำเสีย ซึ่งเป็นต้นเหตุควา",
+      "summary": "โฆษกพรรคเพื่อไทย นายศึกษิษฏ์ ศรีจอมขวัญ แถลงข่าวเมื่อวันที่ 22 ธันวาคม 2569 คัดค้านการร่วมจ่าย (Co-pay) ภายใต้บัตรทอง โดยย้ำว่าประชาชนต้องไม่แบกภาระค่าใช้จ่ายด้านสุขภาพ พร้อมกล่าวถึงการขับเคลื่อนนโยบายของ ศ.ดร.ยศชนัน วงศ์สวัสดิ์ ในการแก้ปัญหาสารปนเปื้อนในแม่น้ำกก ฝุ่น PM2.5 และปลาหมอคางดำ",
+      "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxPS2NPZV9zdFZHYmhFNzYxTEIwWUU0ck13WF9vWjltWTlWTnVGOUdfanRFRnFKd2hUT20ybGRaYjg3VEg0Tlo0c2Yxb0UzN2diZXN2TUZEeHJjYk9lQUp0ZFRWeFowTGVmNkxzZGFIVnh0cVhqdkN5RnBiZjFyc2xnMVVrZWVEZXk5ak1URmtFWmZISG9BQVFUQk5sbWpJLXN1eFk1UEtaSWszWmRmazNYZnNNY0FxVVZOQ3NtcFA0T3JucGN6TnR1c0pFbzlRb2dmOFBLdzFGRjRsRFBkVkpra1ZlM3Q3TlJBZkw4NDhZbmRQbk9GWWFmdmJKYXVfVHZFeDNMWFdvYUxqeTFZTy10ajk5V1NBRUszWFF3U2V1dWxDNU5DUldueVFSSXhacEFtd2hvM2dZUGktdUJwclNTczNmVko2UlJwdHFlUDA0OUFlOGZJZno3MjBLSlZvcHgwelJtRDRMNHd4bjd6d1ZJYUZkOGl4RDh0V184QUxaMWpmRlREOVdnVHVsVUFMQUtpZGlfQXNnMGhGczVrMmwwVExmSDN4ZUJTU09tWUNpbUxuaTR5NUlDZUlyMjQtSG5sTElJSXVseERWWmlYTjkwa0xzRlN1THdyOHJmVHJic1VLUnM4VEVSZmhmVzVHRk1kT280UWU1RG93bGZHS2NRVTdBRmVOUDNtOENNX2h3QnFMbWJwZ2Y5eXhVWGRqSmY2X2NOMmRTekhoRWZoSEJQSzZieUVwLXN3SkJVOHR6RGItdmNaVkVkWWZ3MHNTS1p3d3dCTjhMWlg0bWVJQnVzYnNzUXpsS2RUSGM3UjRWZzVjQ0Jsdm5vVmtRTkczbXJPbzhHSGZuVy1pN056aUZTVzRmcUVMcUtjc0NFdng4STBjb25DMUg0Q0UtVlZHbFhadGs2QjBNYlBKZFhxbVQ0RU91TlBuUFFuOGx0dXFlbjlFN3NfNVVaRERpY3BxMFcxblVtOXJFeVlXNTl0WV8yaklDRmtWYlNQR3BXcUUzYU5TYkVpeC0temxpR19YSlo1YVBiNmRiWGdsS0FyRXNnY0NDLWRYNk9VeVl0NlFDcUtvalpFU0tNUngwQjhPUEtxVWxNRGZOcWt5eEtVTktZQkR6dmgwTFBCbEMtN2JUMVBUUjVUQ3d3RWhMNFB5bjRSVkp2ZXBhelpHb2o0T0s5QThaSEhyWi1VRGg3aTFBZmYzdw?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-22T08:25:16Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "จุดยืนพรรคการเมืองต่อนโยบายบัตรทองทั่วประเทศ"
+    },
+    {
+      "id": "f20e9628",
+      "title": "'หมอเลี้ยบ' ไม่เห็นด้วยแก้ พ.ร.บ.บัตรทอง ร่วมจ่ายทำชาวบ้านล้มละลาย",
+      "summary": "หมอเลี้ยบแสดงความไม่เห็นด้วยกับการแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) ในประเด็นการให้ผู้ป่วยร่วมจ่ายค่ารักษา โดยระบุว่าอาจทำให้ประชาชนล้มละลาย รายละเอียดจำนวนเงินและกำหนดเวลาไม่ปรากฏในข้อความ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDMUw0N3hLZWJZNkJ4NjVHQnVjWUxLUTBTODhrMVNnSFpEcVlib3h2cW5yNlZSZ0JzTmcxUnE0bDdPX2tGeFU5Y2VsRG1PLXhVMjNza19pOFFqbnc?oc=5",
+      "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "published_at": "2026-12-22T05:32:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ประเด็นนโยบายสุขภาพกระทบประชาชนรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "8c8a67ed",
+      "title": "กมธ.สธ.สว. เปิดปมปัญหา ทำต้องแก้บัตรทอง วอนศึกษาข้อมูลให้ถ่องแท้ ยันสิทธิเดิมยังอยู่-ไม่มีใครล้ม",
+      "summary": "คณะกรรมาธิการสาธารณสุข วุฒิสภา จัดสัมมนาเวทีบัตรทองเพื่ออธิบายเหตุผลของการแก้ไขกฎหมาย โดยนายประพนธ์ยืนยันว่าสิทธิเดิมของผู้มีสิทธิยังคงอยู่และไม่มีผู้ใดยกเลิกสิทธิ",
+      "url": "https://www.matichon.co.th/politics/news_6024039",
+      "source": "มติชน",
+      "published_at": "2026-12-23T06:47:30Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "การชี้แจงในเวทีรัฐสภาเกี่ยวกับสิทธิบัตรทองทั่วประเทศ"
+    },
+    {
+      "id": "ca67ff70",
+      "title": "เคลียร์ชัด\"นพ.ประพนธ์\"ยันแก้ กม.บัตรทอง เพื่อให้ รพ. อยู่รอด ลั่นไม่ล้ม30บาทย้ำสิทธิ",
+      "summary": "นายแพทย์ประพนธ์ ยืนยันว่าการแก้ไขกฎหมายบัตรทองมีวัตถุประสงค์เพื่อให้โรงพยาบาลอยู่รอดได้ และย้ำว่าจะไม่ยกเลิกนโยบายสามสิบบาทรักษาทุกโรค โดยยังคงรักษาสิทธิของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Wd3pzd1U0NlRDNzVFQ3VyZUkwWDBEbDIzSncxWm9aQnpRTFlnb0JueTFyLWlvWHMzS3VpVTdGc2l4QXdwY1IyeXlrdU9fOU1mdXNQLTZR?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-23T05:52:15Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "คำชี้แจงของผู้มีอำนาจต่อการแก้กฎหมายบัตรทองระดับประเทศ"
+    },
+    {
+      "id": "f5eb442d",
+      "title": "ศึกแก้ “บัตรทอง” สะเทือน 47 ล้านสิทธิ | เนชั่นทั่วไทย | 23 ธ.ค.69 | PART 1",
+      "summary": "รายการข่าวนำเสนอประเด็นการแก้ไขบัตรทองที่อาจกระทบผู้มีสิทธิกว่า 47 ล้านคน ออกอากาศวันที่ 23 ธันวาคม 2569 (ภาคแรก) เนื้อหาเป็นรายการข่าวที่ครอบคลุมประเด็นนโยบายบัตรทองโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5EX1ZQMFF6WW9CUGRoQVZaMGhKbG1DNTdodnZHT1dOT1pLSTdzdWQxWUFwS2dXcW1nQjBhLVJYOHdsVURDR1lPNUpuZzkyUG1BM1ZjRzNPOUFpY1BDakVxVWtuQzI?oc=5",
+      "source": "เนชั่นทีวี สถานีข่าว 24 ชั่วโมง",
+      "published_at": "2026-12-23T03:02:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ประเด็นกระทบผู้มีสิทธิ 47 ล้านคนทั่วประเทศ"
+    },
+    {
+      "id": "e81d625d",
+      "title": "กยศ.พึ่งไม่ได้แล้ว? “เด็กหลุดมหา’ลัย” เพียบ!! ไม่มีทุนเรียน “รัฐ-สถานศึกษา” ต้องกู้วิกฤต",
+      "summary": "มีรายงานว่านักศึกษาจำนวนมากหลุดจากระบบอุดมศึกษาเนื่องจากขาดทุนการเรียนจากรัฐและสถานศึกษา และต้องพึ่งการกู้ยืม โดยตั้งคำถามถึงบทบาทของกองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) ข่าวนี้ไม่ระบุตัวเลขจำนวนนักศึกษาที่หลุดจากระบบในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NMGozRWxSUnhvVEVNYy1xalJiVTRBblc5c29Cck0xOFdYQW9jOTB4X0E1RzktVmNTSnVUWVRBNHZOQ2RiQkFLWU1BbWt5OHdtOFRMa2hZVjFoY2s?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-22T14:19:00Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ผลกระทบต่อการเข้าถึงการศึกษาของผู้มีรายได้น้อย"
+    },
+    {
+      "id": "1198a56a",
+      "title": "‘สุดารัตน์’ ค้านร่างแก้ กม.บัตรทอง หวั่นแบ่งชั้นผู้ป่วย จี้ สปสช. จัดสรรงบฯตามต้นทุนจริง",
+      "summary": "คุณหญิงสุดารัตน์ คัดค้านร่างแก้ไขกฎหมายบัตรทอง โดยหวั่นว่าจะแบ่งชั้นผู้ป่วย และเรียกร้องให้ สปสช. จัดสรรงบประมาณตามต้นทุนจริง",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fN2VKTDVSOU9EV1VwS3lDUmJpOTlIQWxXU0lNNFY4SHlESURfNFlsWEtZQnNyRlRMMFRmQU53cElhdnFWRVlSUE9SaUJzV3hNZ2kyUEhRZjBOeHdK?oc=5",
+      "source": "ประชาชาติธุรกิจ",
+      "published_at": "2026-12-22T07:58:46Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "คัดค้านร่างกฎหมายบัตรทองและเรียกร้องงบตามต้นทุน"
+    },
+    {
+      "id": "4ce1d167",
+      "title": "คนเสื้อแดงเชียงใหม่ ประกาศพร้อมเคลื่อนไหวหากแก้กม.บัตรทอง ย้ำไม่เกี่ยวการเมือง แต่เป็นสิทธิขั้นพื้นฐาน",
+      "summary": "กลุ่มคนเสื้อแดงเชียงใหม่ประกาศพร้อมเคลื่อนไหวหากมีการแก้ไขกฎหมายบัตรทอง โดยยืนยันว่าเป็นประเด็นสิทธิขั้นพื้นฐานของประชาชน ไม่เกี่ยวข้องกับการเมือง",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBOLVM3MERUamYwbWNqd09XdlNvQjFlWTl1QXM5YWs4U012b3YtM0ZkSjk3cmdsQXBMbnN0dlZZZmhCdHBfNjUtSEZ0Z1NBLW55MW1tU3pfZGxRQQ?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-23T02:48:43Z",
+      "category": "health",
+      "provinces": [
+        "เชียงใหม่"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ผลกระทบต่อสิทธิบัตรทองในพื้นที่และการเคลื่อนไหวของประชาชน"
+    },
+    {
+      "id": "12881a39",
+      "title": "อนันต์ชัย ชี้ไม่ใช่แค่งบไม่พอ ปูดปัญหาเชิงโครงสร้าง ปมแก้พ.ร.บ.บัตรทอง",
+      "summary": "วุฒิสภาเห็นชอบรายงานศึกษาระบบหลักประกันสุขภาพแห่งชาติ ซึ่งระบุปัญหาเชิงโครงสร้าง 7 ด้าน และเสนอข้อเสนอเชิงนโยบายและกฎหมายต่อรัฐบาล โดยมีกำหนดหารือในวันที่ 23 ธันวาคม รวมถึงประเด็นงบประมาณโรงพยาบาลและห้าประเด็นที่สังคมโต้แย้งในการแก้ไขพระราชบัญญัติบัตรทอง",
+      "url": "https://www.hfocus.org/content/2026/12/40696",
+      "source": "Hfocus",
+      "published_at": "2026-12-22T10:59:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "รายงานทางการของวุฒิสภาพร้อมกำหนดการหารือ"
+    },
+    {
+      "id": "c7b7f08b",
+      "title": "'หน่อย' ลั่นไม่ยอม! แก้กฎหมายบัตรทอง แบ่งเกรดคนไข้ ดึงคนจนกลับไปเป็นผู้ป่วยอนาถา",
+      "summary": "นายหน่อยลั่นไม่เห็นด้วยกับการแก้กฎหมายบัตรทองที่แบ่งเกรดผู้ป่วย โดยหวั่นว่าจะทำให้ผู้มีรายได้น้อยกลับไปเป็นผู้ป่วยอนาถา",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE44OTRRXzdvVmNyVkd6S1BSQWZjYmx1T0pKSWhoQUpFSDF0Y2RvMkN4RVRpOHBlc1ZxWmRQOTZ5XzBYeFpxX3pUZFpwcjlKNE43c0ZYWHZPczY?oc=5",
+      "source": "thaipost.net",
+      "published_at": "2026-12-22T07:54:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "คัดค้านการแบ่งระดับผู้ป่วยในร่างแก้ไขกฎหมาย"
+    },
+    {
+      "id": "51fe8fdf",
+      "title": "ผ่าดราม่าแก้บัตรทอง ปมร้อน ร่วมจ่าย-รื้อบอร์ด สะเทือนผู้มีสิทธิ์ 47 ล้านคน",
+      "summary": "รายงานข่าววิเคราะห์ประเด็นร้อนจากการแก้ไขกฎหมายบัตรทอง ได้แก่ การร่วมจ่ายค่ารักษาและการปรับองค์ประกอบคณะกรรมการ ซึ่งอาจส่งผลกระทบต่อผู้มีสิทธิ์ประมาณ 47 ล้านคน เนื้อหาที่ได้รับมีเพียงหัวข้อข่าว ไม่มีรายละเอียดข้อเสนอฉบับเต็ม",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1USXpWZEpISWVvUWlEWDFqTTRGV2RnVGR4d2hWYjdFcnJJbEFOUTlVbXZGaV9waE1OOGFyYVQ3bU5TMVMxR2lWcGducnBMWE9tV0VWek5Kdw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-22T05:31:35Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "กระทบผู้มีสิทธิ์บัตรทองจำนวนมาก แต่เนื้อหาจำกัด",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "79e7527c",
+      "title": "‘สว.เทวฤทธิ์’ คัดค้านแนบร่างแก้ กม.บัตรทอง ส่ง ครม. ชี้ตัดภาค ปชช. เพิ่มผู้ให้บริการ เสี่ยงผลประโยชน์ทับซ้อน",
+      "summary": "วุฒิสมาชิกเทวฤทธิ์ คัดค้านการแนบร่างแก้ไขกฎหมายบัตรทองเพื่อส่งให้คณะรัฐมนตรี โดยชี้ว่าร่างดังกล่าวตัดสัดส่วนภาคประชาชนออก และเพิ่มผู้ให้บริการ ซึ่งอาจเกิดความขัดแย้งทางผลประโยชน์ ไม่มีข้อมูลตัวเลขหรือกำหนดเวลาในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xZUNDUldJSk11dHZFLXo4Y2FQMW5hRk8zMlhBcXhNczRNRVR6Q3pCdV9jaHVldWNRdXM0WnFpcFVDdmpPbHBLZWhROXF4b2pIY3BBajEybGhpTHc?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-22T06:03:14Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "ร่างแก้กฎหมายบัตรทองที่กำลังเข้าสู่ขั้นตอนรัฐบาล",
+      "first_seen": "2026-12-22"
+    },
+    {
+      "id": "39db16f0",
+      "title": "นายกฯ ยังอุบ \"ช้อปดีมีคืน\" ย้ำของขวัญปีใหม่ 70 ต้องไม่ฝืนวินัยการคลัง เน้นดูแลสวัสดิการประชาชนทุกระดับ",
+      "summary": "นายกรัฐมนตรียังไม่เปิดเผยรายละเอียดโครงการ \"ช้อปดีมีคืน\" และย้ำว่าของขวัญปีใหม่ 70 ต้องไม่ฝืนวินัยทางการคลัง โดยเน้นดูแลสวัสดิการประชาชนทุกระดับ ยังไม่มีการระบุวงเงินหรือกลุ่มเป้าหมายในข่าวนี้",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4wM3dTVzFmUUU5czNVQTA3S2ZFSmhVZ2FlRF90Q3NldmJWQlltcFI5TnAyNTVDbFB0QXR2WEhCNVNTUEZ6OFZDS1Z3?oc=5",
+      "source": "RYT9",
+      "published_at": "2026-12-22T11:02:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เกี่ยวข้องกับมาตรการแจกเงิน/สวัสดิการระดับชาติ"
+    },
+    {
+      "id": "f22cb7f7",
+      "title": "เพื่อไทยเบรกแก้กฎหมายบัตรทอง! ‘หมอเลี้ยบ’ ค้านร่วมจ่าย ชี้ต้องวางยุทธศาสตร์ก่อนแก้ไข",
+      "summary": "พรรคเพื่อไทยชะลอการแก้ไขกฎหมายบัตรทอง โดยนายหมอเลี้ยบคัดค้านการร่วมจ่าย และเห็นว่าต้องวางยุทธศาสตร์ก่อนการแก้ไข ข่าวระบุจุดยืนของพรรคและผู้เกี่ยวข้องต่อการปฏิรูปกฎหมายบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9rSXMxa3RLcXY3eF9nWUE0MDBUVzdhN3hPaW9memc5QXQwNEhwNmlCbUNPR18zOUd2dGQ4OFMxRE5qdXh4a21ZNW5IMEt3MTM5T2tzalRGQQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-22T09:59:31Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มีการชะลอการแก้กฎหมายและจุดยืนที่ชัดเจนของพรรค"
+    },
+    {
+      "id": "17c6e3ef",
+      "title": "บัตรทองกำลังถูกเปลี่ยนกติกา? พท.ค้านร่วมจ่าย -“อนุทิน”ยันไม่แตะสิทธิ ปชช.",
+      "summary": "พรรคเพื่อไทยคัดค้านการร่วมจ่ายในการแก้ไขกฎหมายบัตรทอง ขณะที่นายอนุทินยืนยันว่าจะไม่กระทบสิทธิของประชาชน ไม่มีข้อมูลตัวเลขหรือกำหนดเวลาในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4SkJsc2kxNkJ0ZUlYWDRFdF9YSElnU1NiNkItdUp3N1BXdFlQZlRRYlJoVzBCSHNOeVVmd1J6bHFSOGx3Q1pOSFRlOVNqSHhqdnVSOW1mdndDMmVYUWRfNw?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-22T20:09:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "ความเห็นฝ่ายการเมืองและรัฐมนตรีต่อประเด็นบัตรทอง"
+    },
+    {
+      "id": "6a8f936b",
+      "title": "พรุ่งนี้! ประกันสังคม หารือ สปสช. ชงเพิ่มหน่วยบริการ-ปลดล็อกสำรองจ่าย ค่าฝากครรภ์",
+      "summary": "สำนักงานประกันสังคมมีหนังสือถึงสำนักงานหลักประกันสุขภาพแห่งชาติ ขอหารือเรื่องการจัดบริการฝากครรภ์ เพื่อขยายหน่วยบริการและปลดล็อกการสำรองจ่ายค่าฝากครรภ์สำหรับผู้ประกันตน กำหนดประชุมวันที่ 23 ธ.ค. 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40698",
+      "source": "Hfocus",
+      "published_at": "2026-12-22T12:30:53Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 74,
+      "why": "มาตรการขยายบริการฝากครรภ์และการสำรองจ่ายสำหรับผู้ประกันตน"
+    },
+    {
+      "id": "2e0b8ecf",
+      "title": "ศุภจี จัดไทยช่วยไทย 40 วัน ลดราคาสินค้าสูงสุด 80% เซฟค่าครองชีพ 4,800 ล.",
+      "summary": "รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงพาณิชย์เป็นประธานเปิดงาน 'ไทยช่วยไทย New Year Mega Sale 2027' ซึ่งมีการลดราคาสินค้าสูงสุดร้อยละ 80 ระยะเวลา 40 วัน โดยประมาณการช่วยลดค่าครองชีพของประชาชนได้ 4,800 ล้านบาท",
+      "url": "https://www.khaosod.co.th/economics/news_10510734",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-23T05:22:19Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการลดราคาสินค้าช่วยค่าครองชีพระดับประเทศ"
+    },
+    {
+      "id": "d7dbc40d",
+      "title": "“หมออนุกูล” โต้ “หมอเลี้ยบ”ปมแก้พ.ร.บ.บัตรทอง 25 ปียังไม่เห็นปัญหาจริงหรือ? ชี้ต้องแก้ธรรมาภิบาล",
+      "summary": "อดีตประธานชมรมโรงพยาบาลศูนย์และโรงพยาบาลทั่วไปโต้แย้งนายแพทย์ที่คัดค้านการแก้กฎหมายบัตรทอง โดยระบุว่าต้องแก้ปัญหาธรรมาภิบาลควบคู่กับการเติมเงิน และยืนยันร่างใหม่ไม่เก็บค่ารักษา 20% แต่เพิ่มทางเลือกให้ร่วมจ่ายเฉพาะบริการนอกสิทธิประโยชน์หลัก",
+      "url": "https://www.hfocus.org/content/2026/12/40702",
+      "source": "Hfocus",
+      "published_at": "2026-12-23T02:32:58Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ชี้แจงสาระสำคัญของร่างแก้ไขกฎหมายบัตรทองเรื่องการร่วมจ่าย"
+    },
+    {
+      "id": "d7bbbf54",
+      "title": "‘ธอส.’ กางแผนปี 70 ตั้งเป้าสินเชื่อปล่อยใหม่ 2.51 แสนล้าน ช่วยคนไทยมีบ้าน . \"ธอส.\" กางแผนปี 2570 ตั้งเป้าปล่อยสินเชื่อใหม่รวม 251,818 ล้านบาท โต 2.04% พร้อมผลักดันยอดสินเชื่อคงค้างสู่ระดับ 2.045 ล้านล้านบาท โดยจัดสรรสินเชื่อตามนโยบายรัฐสำหรับผู้มีรายได้น้อยและปานกลางสูงถึง 65% ของเป้าหมาย พร้อมขยายสู่อาชีพอิสระ ผู้สูงอายุ และสินเชื่อ ESG . นายมหัทธนะ อัมพรพิสิฏฐ์ กรรมการผู้จัดการธนาคารอาคารสงเคราะห์ (ธอส.) เปิดเผยในงานแถลงข่าวผลการดำเนินงาน G H BANK BEYOND : FROM VISION TO TRANSFORMATION (One Year of Change, One Future Beyond) ว่า ธอส. ได้กำหนดแผนงานปี 2570 ให้เป็นปีแห่งการวางรากฐานที่มั่นคง และต่อยอดการพลิกโฉมองค์กรอย่างเต็มรูปแบบ ภายใต้ยุทธศาสตร์ \"One G H BANK: A Year of Transformation\" . ทั้งนี้ ในปี 2570 ธอส. ได้ตั้งเป้าหมาย ปล่อยสินเชื่อใหม่รวมอยู่ที่ 251,818 ล้านบาท ซึ่งเติบโตเพิ่มขึ้น 2.04% เมื่อเทียบกับเป้าหมายของปีก่อนหน้า พร้อมตั้งเป้าผลักดัน ยอดสินเชื่อคงค้างรวมให้ก้าวสู่ระดับ 2.045 ล้านล้านบาท . สำหรับโครงสร้างเป้าหมายสินเชื่อปล่อยใหม่ได้ถูกจัดสรรอย่างครอบคลุมเพื่อตอบโจทย",
+      "summary": "ธนาคารอาคารสงเคราะห์ (ธอส.) ตั้งเป้าปล่อยสินเชื่อใหม่ปี 2570 รวม 251,818 ล้านบาท เพิ่มขึ้น 2.04% และผลักดันยอดสินเชื่อคงค้างสู่ 2.045 ล้านล้านบาท โดยจัดสรรสินเชื่อตามนโยบายรัฐสำหรับผู้มีรายได้น้อยและปานกลางไม่น้อยกว่า 65% ของเป้าหมาย พร้อมขยายไปยังอาชีพอิสระ ผู้สูงอายุ และสินเชื่อ ESG",
+      "url": "https://news.google.com/rss/articles/CBMipwdBVV95cUxNdm8yYU9aRDV5emo5ZmFYNXAtT2JvSTFpcGxlTDRUR0xXa3E2aDhYUmd1N3YwVjZ6RUxxYWNsR2R4Zy0xbkpqMHRQRnJiT1FjUGQxSVRCZVhPQ1JOMGlXY05aLVcydl9OcnJLY1JQT010aU1hdGpoLUhDM01fYlRXOWNzYnRJOHlHU2NReGp4T2RrWmw5ZUtRR2lvZk5wUWVCaElSVU1VS00wYWQ1SzloX2lkUlE0RktzM25ZbVZWZkE2RTV6VzQ4RDMyRm90NHRybUE4V2hjVm9Dc1kza3loWU5yVmY2VXRpTFJZTGxxUlh0VUtpdDBLTVMzaUxyOTd5MGVoTEwwb2J0TzdrWnBhM0s2NmRhRjZ2cEZTbVotUG1TZzlNN1lmVl90UVRBVmtjanFzVkstelhOVzZmX3hxUmZmOWExd25iZ1NqZDNjNXdLalVGUWI3b1NNa3g4MlJuT1B5RkluRHJUcl8xUFdUUTNQeFl5X3ZnaGZRZXRsMklrMXV5bEpPem0xSl9hdjBGTWN3RjVTVzBHbmtQTlYxQmxuTGoxTjlQSWh6SXhKR1dnR3FIUURoWEtYSFBXVjJJMUxQQl90SF8yNm40b2tnQWU4ZDh3cFM2enF3TkZXYWVrdE9TXzBCQ085dnAtdGhmQXljQW9BTm93MDdsMGdZS2pycjF4Z1NsTHNYZ3JVdGhPTUNCbE5hT0gwS0c0MFZneVVLUGlFZjFQdHdoU0x1WG9JUGRsYlloR0FvVGFsUkdMTGIyM3VUSGxHZ3ZjR2t1WW0zaUM4dmRZb1F1ZUpCN0luMXMxdy0tR25IUjNKaWpLZjM5bURxeEdEckVmX3RHUTBkb3JvRzJIcGxvT3Rkd2gwRklDRlRTVlltUnVOTUR2cEV4VUZISS0zTzdISlUwVlhMV0dxNEE0ZER5dVMxMDJUMkhjclhscVN2eXJ3SjF3cXdLam5TOFNnbWpGMWRubVpoU3N0enYwaUpNTktRSDNDdnNNVnpzVnRveUNoSjY2RVlNZzFrRHoyb193ZnJHWnBTY0MxVlZLenF1WVVlS1dCbHJYWEZQdGYyb2hCY0dHTkNQUDNEQmhBWHY4aUIydUFYQ0lCV0NRQlJpbDk4Y3lxUVFIc3dla0RESThzWnVXNmRZUkU5N1B2cDlmOGxkc25jYzVRMUpjalBVVDdoN29La2Z3TEJZdzRxSTdvVVcyeWdWc3pTaF9ZRXo3U2JrZ2lzQWRLaw?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-23T02:32:31Z",
+      "category": "housing",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "สินเชื่อบ้านสำหรับผู้มีรายได้น้อย มีเป้าหมายตัวเลขชัดเจน"
+    },
+    {
+      "id": "bf8abb0a",
+      "title": "ออมสิน เปิดผลงานปี 69 สร้างประโยชน์ให้คนไทยกว่า 3.3 ล้านราย คิดเป็นเม็ดเงิน 19,800 ลบ.",
+      "summary": "ธนาคารออมสินเปิดผลการดำเนินงานปี 2569 ระบุว่าสร้างประโยชน์แก่คนไทยกว่า 3.3 ล้านราย คิดเป็นมูลค่า 19,800 ล้านบาท ผ่านการลดต้นทุนการเงิน ลดภาระหนี้ ส่งเสริมการออม และสนับสนุนการเข้าถึงทุน",
+      "url": "https://thaipublica.org/2026/12/gsb-impact-for-all-lives-pr-22122026/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-22T12:14:39Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการลดภาระหนี้และเข้าถึงทุนของรัฐ มีตัวเลขผลกระทบชัดเจน"
+    },
+    {
+      "id": "cbda263c",
+      "title": "‘หมอเอกภพ’ ใช้ AI เจาะเครือข่ายบอร์ด สปสช.! ตั้งคำถามค้านรื้อกฎหมายบัตรทอง เพราะอะไร?",
+      "summary": "โฆษกรัฐบาล นพ.เอกภพ เพียรพิเศษ โพสต์ผ่านเฟซบุ๊กเมื่อ 22 ธ.ค. 2569 ตั้งคำถามเกี่ยวกับความเชื่อมโยงของกรรมการบอร์ด สปสช. กับองค์กรพัฒนาเอกชน โดยใช้เครื่องมือ AI วิเคราะห์ และระบุว่าการปรับโครงสร้างบอร์ดตามร่างแก้ไข พ.ร.บ.บัตรทอง อาจส่งผลกระทบ",
+      "url": "https://www.hfocus.org/content/2026/12/40697",
+      "source": "Hfocus",
+      "published_at": "2026-12-22T12:06:29Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวกับการปรับโครงสร้างบอร์ด สปสช. ตามร่างกฎหมายบัตรทอง"
+    },
+    {
+      "id": "56f13cd7",
+      "title": "ประธาน อสส. ขอรัฐไม่ชี้นำ อสม. ปมแก้กฎหมายบัตรทอง ค้านร่วมจ่าย ห่วงประชาชนกลับสู่สิทธิอนาถา",
+      "summary": "ประธาน อสส. ขอให้รัฐไม่ชี้นำ อสม. ในประเด็นการแก้ไขกฎหมายบัตรทอง โดยคัดค้านการร่วมจ่าย และห่วงว่าประชาชนจะกลับสู่สิทธิอนาถา ไม่มีข้อมูลตัวเลขหรือกำหนดเวลาในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9vemZ2UzlhM0o3TXVuX3ZXZzNUMzNqc0ZkRGYxcUo0UndXZGtjeHQ1VG41TkJZbHVQWnluR3NSMnEtdzdld2kzclU5WDdMZEhlTkpWQUVUVUZOQUl0TWJzd3M2S2hFWS1jNWc?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-22T10:38:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นเดียวกับข่าวความเห็นอาสาสมัครสาธารณสุข"
+    },
+    {
+      "id": "f0aac607",
+      "title": "ประธานชมรม อสส. ขอรัฐ ไม่ชี้นำ อสม. แก้ กม.บัตรทอง ห่วง ปชช. กลับสู่สิทธิอนาถา",
+      "summary": "ประธานชมรมอาสาสมัครสาธารณสุขขอให้รัฐไม่ชี้นำการแสดงความเห็นของ อสม. ต่อการแก้ไขกฎหมายบัตรทอง และแสดงความห่วงใยว่าประชาชนอาจต้องกลับไปใช้สิทธิอนาถา ไม่มีข้อมูลตัวเลขหรือกำหนดเวลาในเนื้อหาที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfeW1qem4zNlJiZXNxRzl0WklGVjE3cnFhbFU0S19ZbWtVakpEdS1LVWEyX2FOTEpGUGFiNlVycW1XOVVQeDFMb0JGOHhEVzdJVVFJLU5fMTFGaE0?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-22T10:28:07Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ความเห็นของภาคส่วนที่เกี่ยวข้องกับบริการสุขภาพชุมชน"
+    },
+    {
+      "id": "553ce375",
+      "title": "3 ล้านล้านบาท 24 ปี ‘บัตรทอง’ หวงแหนอดีต VS โจทย์เปลี่ยนผ่าน - ‘เพื่อไทย’ ชิงเสนอ ‘ทางแพร่งที่ 3’",
+      "summary": "บทความของ spacebar.th วิเคราะห์การใช้งบประมาณบัตรทองกว่า 3 ล้านล้านบาทในรอบ 24 ปี ระหว่างการรักษาระบบเดิมกับโจทย์การเปลี่ยนผ่าน และรายงานว่าพรรคเพื่อไทยเสนอ 'ทางแพร่งที่ 3' ข้อมูลรายละเอียดของข้อเสนอไม่ปรากฏในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05YnRmeVMyR01ONWpNT2M4cWJnSmN5WGdKY054VjRsNncta2hDekowNW4xVHNDaVl1Wkc5S05xSzh6OC1PdHRSOGhzaEdxVWdGdkJTVW9WOHlCM0JyUllCa0ZueUl0OExpdWtmbXB3?oc=5",
+      "source": "spacebar.th",
+      "published_at": "2026-12-22T09:46:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีตัวเลขงบประมาณและข้อเสนอของพรรคการเมือง"
+    },
+    {
+      "id": "89e9e151",
+      "title": "เพื่อไทย ขยับ ค้าน ร่วมจ่าย ชี้ขัดหลักการบัตรทองชัดเจน หวั่นปชช.ล้มละลายทางสุขภาพ",
+      "summary": "พรรคเพื่อไทยแสดงจุดยืนคัดค้านการให้ร่วมจ่ายค่ารักษาภายใต้บัตรทอง โดยระบุว่าขัดกับหลักการของระบบอย่างชัดเจนและอาจทำให้ประชาชนล้มละลายทางสุขภาพ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ObS0yQVVneEE0eVdCRzlRT3dlRmZ4VkhmN0tzRGZ2ZW1qcGZRZy05MnhNdlJkZVA0M1p4SnVlMFBQSThpSzhyZ3FBanctWW9IclJ1LTNmSjNTOGpQ?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-22T07:31:05Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "จุดยืนพรรคการเมืองต่อการร่วมจ่ายในบัตรทอง"
+    },
+    {
+      "id": "cefe6ce0",
+      "title": "คนขอนแก่นค้านร่วมจ่ายบัตรทอง ชี้ซ้ำเติมคนหาเช้ากินค่ำ หวั่นป่วยหนักไม่มีเงินรักษา",
+      "summary": "ประชาชนในจังหวัดขอนแก่นคัดค้านการให้ร่วมจ่ายภายใต้บัตรทอง โดยเห็นว่าจะซ้ำเติมผู้มีรายได้น้อยและอาจทำให้ผู้ป่วยหนักไม่มีเงินรักษา",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5TOUFBalpQUV9XVTJHR1o1b1oyR2FhaVBHandTTHVwWnlva3BVRzl6c25qMHRLQkdwUnVsemNPNGdQYkVhYUNJVDM2S1lIN09UUzBPOA?oc=5",
+      "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "published_at": "2026-12-22T08:19:58Z",
+      "category": "health",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "ผลกระทบต่อผู้มีรายได้น้อยในระดับจังหวัด"
+    },
+    {
+      "id": "54b43090",
+      "title": "สปส.เลื่อนประชุม สปสช. ปมค่าฝากครรภ์ผู้ประกันตน \"ประกันสังคมก้าวหน้า\" เพิ่งรู้ว่าโดนเท",
+      "summary": "สำนักงานประกันสังคมเลื่อนการประชุมกับสำนักงานหลักประกันสุขภาพแห่งชาติเรื่องค่าฝากครรภ์ของผู้ประกันตน โดยอ้างว่าผู้บริหารติดภารกิจด่วน และยังไม่มีกำหนดนัดใหม่ ทางกลุ่มประกันสังคมก้าวหน้าระบุจะทำหนังสือขอหารือโดยตรงเพราะหวั่นสิทธิผู้ประกันตนล่าช้า",
+      "url": "https://www.hfocus.org/content/2026/12/40705",
+      "source": "Hfocus",
+      "published_at": "2026-12-23T06:06:13Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "การเลื่อนประชุมกระทบความคืบหน้าสิทธิฝากครรภ์"
+    },
+    {
+      "id": "3a45d635",
+      "title": "ไม่แก้ก็เจ๊ง? 25 ปีบัตรทองกับวิกฤตเรื้อรัง เปิดมุมมอง ‘หมอมานพ’ ทำไมถึงเวลายกเครื่อง",
+      "summary": "บทความของ thestandard.co นำเสนอมุมมองของหมอมานพเกี่ยวกับวิกฤตเรื้อรังของระบบบัตรทองที่ดำเนินมากว่า 25 ปี และเหตุผลที่เห็นว่าถึงเวลาต้องปรับปรุงระบบ ข้อมูลรายละเอียดเพิ่มเติมไม่ปรากฏในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBkSkF1UjVWQ0RNM1dkYXdVc3ZrUC0zZzltbTYtcTQ1Q0NXMHF3ZVRqODRIbFQtcDRZbUdfUjZBYU8yVDhWNFFkcVF1X21ORjlwakowYUw4MnFSc1hNRkQtTVVLeUk5TTBROTNZbA?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-22T08:33:31Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "วิเคราะห์และความเห็นเกี่ยวกับการปฏิรูปบัตรทอง"
+    },
+    {
+      "id": "07bf8e12",
+      "title": "‘หมอเลี้ยบ’ ค้านแก้กฎหมายบัตรทอง ชู VAT 7.5% อุ้มโรงพยาบาล",
+      "summary": "หมอเลี้ยบคัดค้านการแก้กฎหมายบัตรทอง และเสนอให้ใช้รายได้จากภาษีมูลค่าเพิ่มร้อยละ 7.5 เพื่อช่วยสนับสนุนโรงพยาบาล ข้อความไม่ระบุจำนวนเงินหรือรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zNi05Z2gzT3JMcG9DNHh6VWY2V2lvSWY3aTJZN1V3QzdIRW80Sl9JY2k2dlp1WDNMYmNWVDg1SmpGcldGUXRvUDNqVTdkQUU3U0k0Z2h0X3l4RGoxeGNJ?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-22T07:11:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ความเห็นเชิงนโยบายที่เกี่ยวกับการเงินโรงพยาบาลและบัตรทอง"
+    },
+    {
+      "id": "9bf4e0fe",
+      "title": "คุณหญิงสุดารัตน์ค้านแก้กฎหมายบัตรทอง หวั่นย้อนยุคผู้ป่วยอนาถา คนมีเงินได้รักษาดีกว่า! @NEWS1",
+      "summary": "คุณหญิงสุดารัตน์แสดงความคัดค้านการแก้ไขกฎหมายบัตรทอง โดยระบุความกังวลว่าจะทำให้ระบบย้อนกลับไปสู่การรักษาผู้ป่วยอนาถา และผู้มีเงินจะได้รับการรักษาที่ดีกว่า",
+      "url": "https://news.google.com/rss/articles/CBMilAhBVV95cUxNdFREbzZISmNFSnBPcENfZklQRF9PdXY0TlVFSVZ6X3JkNkJicW1EZG5uNE5tTnNHajFkRl9Kc3oyaEpBUE1aZk03R0VJekc1cHBXYjd3ZnFQUkdEbVp2eXo5dS1XX19XLW5valZFaE1tVHNESVFZU1NfY0kxal9WVm9kLTVpNWpUaURpdlBIWm9ZVjR1V1pYZTNPdWthcmhROW5xM0lyS1BLN04yLV91b0N0MXJfdnlCN1JpcFU0V0VrWjFBTTc0cFZRQTI4UEQ3Zk5rYlJrT2JvdU16dU5RRWM4allobXJGV3VoeVJOY3dGdVY0TE1ZYjJTSzE0cGZVZkZhZ01BQ3BHODFfUk1ndS1VTEVfZDRxTXBqd09Xd3E2Qkt3aWtBaTFHeHcxaTU0WVFWYnM0Q2dFYVhqTHN5MnNyVEdYV1lOdHhIZEwzeW5kS205RWFCNGIzUkhqX2gyeVZXX01LZzlqRC1QcnM3Qm43Y0hQNm55V3R0NkU0SGtfR0paNEpQWERvcWpmbUZkQUg2aHRGakYwRmFCVnhjZ3N2ODBXdlR1cGNCS0RUWnhaRVhBSUl5a3VsVEltdVlJMmpYMW9pQjJMZkdfYndPQ1FzQmVQZXdEUmstMVJUQkZadzBQMm1STl9zZ2xxZndGc2F4RU9KdlVKY2NEcG1KM1lxaml0VWZzMmlEVEtLMkdWYVU0dkl4d3c5Ty1qdVRXbmRjVHhfYkpjTGNuRm5yODJ2WldSbTRTWVg3YVpacnI3U09uQjl4bkJKSEVPdG5iQ1g3S1ZfQnNMTGJJLUFjcFgzUEItcllEOURpamNzN0NhQnU3UDlaWDBhVkxXVG5SOVh4cmxXWC1pS2U3UXBhUlFZbHlXbF9LVFlVSGtmYkRaVGdWdkY3OTBZLU5LNmkyQkxRTWlYSlZaQlE5VzJnQ1Z4ZnVHU2dqbUJfNWFLOGpGWGVFWHp2cVNKZXVlREItdHhVYmtad2dleDByN3JkMkF3aV9wRW1iWTY0R3p6YzlTdG9MV1FHX2wwNWp1VE9JM3AxVFVqWFRaYU01dHJfeXNHeWdyTzYtUnBLYkRWVS1lQXhrVDkyQlpza0hTM0E4b2ltak81ODhlVUFzUVlSczZIaDQ5ZVlUa1dkNnR2VXJHLUE2TWtwVnBUYWxuaFhuQTRsNUxya3VaRU00UDNNSlBtWVhRMGZMU21ZRkQ2VUxUQXJabFdNUEg4REYtSXRXaWZld2l5YU5pNFpCZ1FRMlBsWkdScERVMnV1UmZlZ0toTF94c2xYNDJpVWNPN28xek5hM25XTFBjaTkwLW9WQ0xnUHdtbEt2UFJJZnNJSzBjMVFrSDduUFZEX1dxRDh1YzVQX1RhM3RyczJEck5FSjg4akM?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-22T05:19:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ความเห็นฝ่ายค้านต่อประเด็นบัตรทอง มีผลต่อการถกเถียงสาธารณะ"
+    },
+    {
+      "id": "251551c8",
+      "title": "นายกฯพบ ‘เตีย บัญ’ ถกปักปันเขตแดน-ฟื้นสัมพันธ์-ไฟเขียวสินเชื่อดอกเบี้ยต่ำ 6,000 ล้าน ช่วย SMEs 5 จว.ใต้",
+      "summary": "นายกรัฐมนตรีระบุไม่เลิกบัตรทอง และจะต่อยอดรองรับสังคมผู้สูงอายุ ในรายงานเดียวกันมติคณะรัฐมนตรีอนุมัติสินเชื่อดอกเบี้ยต่ำ 6,000 ล้านบาท ช่วยผู้ประกอบการ SMEs และรายย่อยใน 5 จังหวัดภาคใต้ โดยข่าวมีหลายประเด็นปนกัน ส่วนที่เกี่ยวข้องกับผู้มีรายได้น้อยคือการยืนยันสิทธิบัตรทองและสินเชื่อรายย่อย",
+      "url": "https://thaipublica.org/2026/12/anutin-cabinet-22-12-2569/",
+      "source": "ThaiPublica",
+      "published_at": "2026-12-22T15:13:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "มีประเด็นบัตรทองและสินเชื่อรายย่อยแต่ปนหลายเรื่อง"
+    },
+    {
+      "id": "81963246",
+      "title": "ปมทวงหนี้นอกระบบ",
+      "summary": "มีการพูดถึงประเด็นการทวงหนี้นอกระบบ ซึ่งเป็นปัญหาที่กระทบประชาชนที่มีรายได้น้อยและเข้าถึงสินเชื่อในระบบได้ยาก อย่างไรก็ตาม เนื้อหาข่าวที่ให้มามีเพียงหัวข้อ จึงไม่ทราบรายละเอียดมาตรการหรือผู้เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNczJKSG56bmZPRjFXS1R3MW1RZi1VYnFuTmtzaXJxRXd5UHVlVjRMbFN1bkE4OERSSmRCc2FObHJ5ZlM1c19JeHJvNGxCNzB3SlZNakdYcWdXdThKMElMbDVLaXVVTFl5VHNfMTJObndTeXJtYXIxQk55bGJFTmdCaDBrN19fdS1Ub3ZYLVpUOGd0SlVRNHJZWnpTQTR1S3dRZEpJTnZ4bk0xM29FWkt3ZjRFOFNZZFJLRVpQaUdHNmZraDFRQjhSUktEX0ZlSTdmNEdRT3ZrcGhUUFg4dTVucXloS2xOZVVGanhkdFRMejQ1NjlRZ2VUVXBOMVJFaXREUkdZQXpDeTdpUXlhMHc?oc=5",
+      "source": "Workpoint TV",
+      "published_at": "2026-12-22T10:46:56Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับภาระหนี้ แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "faacc48e",
+      "title": "บัตรทองมาถึงทางแพร่ง หมอเลี้ยบเสนอ 4 ทางออก ก่อนคิดให้ประชาชนร่วมจ่าย",
+      "summary": "หมอเลี้ยบเสนอทางออก 4 แนวทางสำหรับบัตรทองซึ่งกำลังเผชิญทางแพร่ง ก่อนที่จะพิจารณาให้ประชาชนร่วมจ่าย ข้อมูลรายละเอียดของแต่ละทางออกไม่ปรากฏในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE94ci1zLXlVTy1kelg2UElwdEJUa0NDd3BRX3NUblFZYVFRUjlaZC1OX0lXUlZkZXhadEtYMVFIb241ZlRQcy1OalU3Tmt2U2Q5eXgyUzdtSjEzMEhodDVYVXVVYzRfOF92cFRkNGNJRlZwNzJzdE9TRXJB?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-22T08:48:48Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อเสนอแนวทางปฏิรูป ยังไม่มีมาตรการที่ตัดสินใจแล้ว"
+    },
+    {
+      "id": "1f0f6ef6",
+      "title": "“หมอเลี้ยบ” เบรก “แก้กฎหมายบัตรทอง” ห่วงเสี่ยงจุดชนวนความขัดแย้งรอบใหม่ในสังคม",
+      "summary": "หมอเลี้ยบเรียกร้องให้หยุดการแก้กฎหมายบัตรทอง โดยห่วงว่าจะก่อให้เกิดความขัดแย้งรอบใหม่ในสังคม ข้อความไม่ระบุรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5xRTZaX25iM21zaTctRVE1bDJDdFplaFRPZFFseElOODYwNzhLRm9VYVV6LXY4ODBBMjYyNzAxX1RwbFZHZVkwX3djVHBBbXBGQXBEUGVka2owUjg?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-22T08:17:12Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นเกี่ยวกับการแก้บัตรทอง ไม่มีมาตรการที่ชัดเจน"
+    },
+    {
+      "id": "f4f4d86f",
+      "title": "“หมอเหรียญทอง” ฟันธง! ค้านแก้ พ.ร.บ.บัตรทอง สุดท้าย รพ.รัฐง่อยเปลี้ย เอกชนได้ประโยชน์",
+      "summary": "นายแพทย์เหรียญทองคัดค้านการแก้ไข พ.ร.บ.บัตรทอง โดยระบุว่าอาจทำให้โรงพยาบาลรัฐอ่อนแอและเอกชนได้ประโยชน์ ข้อความไม่มีตัวเลขหรือกำหนดเวลา",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55bEZybmVBSF94eXk2NG5RcXRrY2Jibl85TEdrRTNRTzQyMjh5T0d1b3FFSzR4Y1J2S1QxNlg2Y1UwWTNJMmtCeTgwaFlsYlh6OWZCZG9DVQ?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-22T08:04:44Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นเชิงวิพากษ์ต่อการแก้กฎหมายบัตรทอง"
+    },
+    {
+      "id": "e54853df",
+      "title": "\"สุรพงษ์\"เสนอ “ทางแพร่งที่ 3” ชี้ยังไม่ควรแก้ พ.ร.บ.บัตรทอง จี้ผ่าตัดโครงสร้างระบบสุขภาพทั้งระบบ",
+      "summary": "นายสุรพงษ์เสนอแนวทางที่สามเพื่อแก้ปัญหาระบบสุขภาพ โดยเห็นว่ายังไม่ควรแก้ไข พ.ร.บ.บัตรทอง และควรปรับโครงสร้างระบบสุขภาพทั้งระบบ รายละเอียดข้อเสนอไม่ปรากฏในข้อความ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5raDU0bFphc3A3SWdRVWdUSk9nOGNtRkRPNDlJQzU2THVCWFBNRHdndGFlYm5jRno5cDdMa1pKcXZQUW0yak12YXUzcGM4cnpOb216NEJB?oc=5",
+      "source": "THE BETTER",
+      "published_at": "2026-12-22T07:30:13Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นเชิงนโยบายต่อการปฏิรูประบบสุขภาพ"
+    },
+    {
+      "id": "b9141b39",
+      "title": "‘วิโรจน์’ ชี้แก้งบบัตรทองไม่พอ ควรเก็บภาษีเพิ่ม แนะสำนักงบฯ หารือกับ สปสช.",
+      "summary": "นายวิโรจน์ เสนอความเห็นว่างบประมาณบัตรทองที่แก้ไขยังไม่เพียงพอ และควรพิจารณาเก็บภาษีเพิ่มเติม พร้อมแนะนำให้สำนักงบประมาณหารือกับสำนักงานหลักประกันสุขภาพแห่งชาติ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1IR2MwUHREZm5sdW5NVlVVM2hCTXhDdUF2TVhoSHQ5d09feEN1d1otdmFyUVVKMVkxNkxSbkVja0dqVzgtLXZpcXV4eGEtNlBOa05j?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-23T06:44:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ความเห็นเรื่องงบบัตรทอง เป็นข้อเสนอเชิงนโยบาย"
+    },
+    {
+      "id": "bec92575",
+      "title": "E-DUANG | กระบวนท่า การเมือง เพื่อไทย ในความซับซ้อน ของ บัตรทอง",
+      "summary": "บทวิเคราะห์การเมืองเรื่องท่าทีของพรรคเพื่อไทยต่อประเด็นบัตรทอง โดยวิเคราะห์ความซับซ้อนทางการเมืองของประเด็นนี้ เป็นความเห็นเชิงวิเคราะห์ ไม่ใช่ข้อเท็จจริงเชิงนโยบาย",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fX1pJNUZPRjRhWHhlVlBuVWthMzdkNDFYbTlTOG5kVTl1TFRfMXgxLWdzbFBnMG9nZjF1bm40VVExT2NvZFphMTFSaTZCR01kVGRWd09aWkhpbGh2OTZ0cTNUUHBtUQ?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-23T00:31:41Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "บทวิเคราะห์ความเห็นทางการเมือง"
+    },
+    {
+      "id": "f99c9386",
+      "title": "ฉะเชิงเทราจัดใหญ่วันคนพิการสากล! รองผู้ว่าฯ เปิดงาน ชูศักยภาพคนพิการกว่า 2.6 หมื่นคน",
+      "summary": "ฉะเชิงเทราจัดงานวันคนพิการสากล โดยมีรองผู้ว่าราชการจังหวัดเป็นประธานเปิดงาน และเน้นการแสดงศักยภาพของคนพิการในจังหวัดซึ่งมีจำนวนกว่า 26,000 คน ข้อมูลที่ได้รับมีเพียงหัวข้อข่าว ไม่มีรายละเอียดกิจกรรมหรือมาตรการสนับสนุน",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54and1dy1oZW5iM0ZIU1lXdWtBM1I5UU5UcWpybmRRNjg1cjV1STdfYkhQekNiYXRCaUxPTVAwcGliMjluSVZ0SWpTYnB1Q1E?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-22T11:30:40Z",
+      "category": "disability",
+      "provinces": [
+        "ฉะเชิงเทรา"
+      ],
+      "eastern": true,
+      "score": 55,
+      "why": "กิจกรรมระดับจังหวัดเกี่ยวกับคนพิการ เนื้อหาจำกัด"
+    },
+    {
+      "id": "be5ea0ae",
+      "title": "เทียบ ร่าง พ.ร.บ.บัตรทอง I ตรงประเด็น",
+      "summary": "เว็บไซต์ The Active นำเสนอการเปรียบเทียบเนื้อหาร่าง พ.ร.บ.บัตรทอง ฉบับที่ I โดยเน้นประเด็นสำคัญ ข้อความที่ให้มาไม่มีรายละเอียดของเนื้อหาที่เปรียบเทียบ",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwNVBveUl1azhza0doUTB5djdZeXp3U3NYby1kd2piYnFIemhiX0NleHBYY1RCOHY3c3JtNXF0Z0hpcXJyQzVXMTJVUV9SalVCNmRmZ2dHUU82NUpCX2N5NENIajU?oc=5",
+      "source": "The Active",
+      "published_at": "2026-12-22T09:27:27Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นเนื้อหาเกี่ยวกับร่างกฎหมายบัตรทอง แต่ข้อมูลในสรุปมีจำกัด"
+    },
+    {
+      "id": "6332008b",
+      "title": "สภาเทคนิคการแพทย์ เสนอ สปสช. ปรับเกณฑ์ ‘คลินิกปฐมภูมิ’ 9 ข้อ เพิ่มศักยภาพตรวจแล็บ",
+      "summary": "สภาเทคนิคการแพทย์เสนอให้ สปสช. ปรับเกณฑ์คลินิกปฐมภูมิ 9 ข้อ เพื่อเพิ่มศักยภาพการตรวจทางห้องปฏิบัติการ ข้อความไม่ระบุรายละเอียดของแต่ละข้อหรือกำหนดเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1RRVp2YU1iRldYWVJ4Nm5vX044akN4ZVRrVG5WeTVEbjFiMk4wZHlYM0hRV2RJVDZPRlcwZjdfX3pTZ1JSOEc3U1F3UGYtTGFTMW9SR0ktUjJQZ1E?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-22T07:03:24Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อเสนอเชิงเทคนิคต่อบริการปฐมภูมิ ไม่ใช่มาตรการที่ประกาศใช้"
+    },
+    {
+      "id": "c04c4bad",
+      "title": "เปิด 6 ข้อถกเถียงสำคัญ! ควรแก้ \"กฎหมายบัตรทอง\" หรือไม่?",
+      "summary": "posttoday นำเสนอประเด็นถกเถียงเกี่ยวกับการแก้ไขกฎหมายบัตรทองจำนวน 6 ข้อ เนื้อหาเต็มของแต่ละข้อไม่ปรากฏในข้อมูลที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9tWm8zTmZtVjNaVkktT0lIUWY0VXhIN0gxaTJheENWWDlFWHlzSE4tT0duQVZ1UDNfNW9vS25xRVhrRHA2T0lCRnY4ZFJ1b1p6Zmd5QkpB?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-22T10:00:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เป็นการรวบรวมประเด็นถกเถียงเชิงวิเคราะห์ ไม่มีมาตรการที่ตัดสินแล้ว"
+    },
+    {
+      "id": "86c43d7a",
+      "title": "สา‘สุขอุบลฯ เข้ารับเกียรติบัตรจากสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เขต 10 อุบลราชธานี",
+      "summary": "สาธารณสุขจังหวัดอุบลราชธานีเข้ารับเกียรติบัตรจากสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เขต 10 อุบลราชธานี เป็นข่าวการรับรางวัลการดำเนินงานของหน่วยบริการ มีผลต่อระบบบัตรทองในพื้นที่ แต่ไม่มีมาตรการใหม่ที่กระทบประชาชนโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pN2ZEakYwZkxsa2tRT1JmYlFIcVUzMTN0VWNmcGJfX2VYOURPdTB1cUZQRW05WVVlbVFFcFdnUlp5X05vMXRRVlNUQ0trdl9BelR4NU9wVV9XQQ?oc=5",
+      "source": "สำนัก สารนิเทศ",
+      "published_at": "2026-12-22T18:32:48Z",
+      "category": "health",
+      "provinces": [
+        "อุบลราชธานี"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข่าวการรับเกียรติบัตรระดับพื้นที่ ไม่ใช่มาตรการใหม่"
+    }
+  ]
+}
