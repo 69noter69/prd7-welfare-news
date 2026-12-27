@@ -1,0 +1,744 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T06:52:49Z",
+  "window": {
+    "from": "2026-12-26T04:51:50Z",
+    "to": "2026-12-27T06:51:50Z"
+  },
+  "stats": {
+    "fetched": 207,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 18001,
+    "ai_output_tokens": 14596,
+    "cost_thb": 0.33,
+    "runs": 1,
+    "kept": 48,
+    "eastern": 0,
+    "national": 48,
+    "new": 48,
+    "followups": 0,
+    "sources": 31
+  },
+  "items": [
+    {
+      "id": "94dbef46",
+      "title": "💳 คลังเตือนผู้ได้สิทธิบัตรสวัสดิการแห่งรัฐกว่า 3 แสนราย ยืนยันตัวตนให้เสร็จภายใน 12 ม.ค. 2570",
+      "summary": "กระทรวงการคลังเตือนผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐกว่า 3 แสนราย ให้ยืนยันตัวตนให้เสร็จภายในวันที่ 12 มกราคม 2570 ข่าวนี้รายงานโดยสื่อท้องถิ่นขอนแก่น",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA0Z2dERXVFTFg1NGRMWVMyLXJ3dWpGRjJxRWZ6NFJxR1lnSTgzTkl3R01iUUZMSUx4eHN1WjQwQlRiRkxjU1lWd3NrRUNYaHVkVUhmOA?oc=5",
+      "source": "ขอนแก่นลิงก์ Khon Kaen Link",
+      "published_at": "2026-12-27T02:20:56Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายสวัสดิการแห่งชาติพร้อมกำหนดเวลาที่ส่งผลต่อผู้รับสิทธิโดยตรง"
+    },
+    {
+      "id": "85d886c9",
+      "title": "‘คลัง’ เร่งผู้ได้สิทธิ ‘บัตรสวัสดิการแห่งรัฐ’ 3 แสนราย ยืนยันตัวตน e-KYC ก่อน 12 ม.ค. 70",
+      "summary": "กระทรวงการคลังเร่งให้ผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐจำนวน 3 แสนราย ยืนยันตัวตนผ่านระบบ e-KYC ให้แล้วเสร็จภายในวันที่ 12 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5ubEQ5Sm5YT0FmUnZ3QmFiZXFtNWlLR2ZfTmRkM3JfcER2TkxjZFVTZEVLOWZsRlhZbU1DbWczYmxVcXFCNTd3UnBWUGUzM1k1d3hhejRYd2tkTlc3ejJLR0hwcXppejg?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-26T09:59:59Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เป็นนโยบายสวัสดิการแห่งชาติพร้อมกำหนดเวลาที่กระทบผู้รับสิทธิโดยตรง"
+    },
+    {
+      "id": "6486222d",
+      "title": "บัตรสวัสดิการแห่งรัฐ 2569 เตือน 298,320 ราย ยืนยันตัวตน e-KYC ก่อน 12 ม.ค. 70",
+      "summary": "กระทรวงการคลังเตือนผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐ 298,320 ราย ให้ยืนยันตัวตนผ่านระบบ e-KYC ให้เสร็จก่อนวันที่ 12 มกราคม 2570 โดยหลายสื่อรายงานข่าวนี้ตรงกัน",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CN2J5WkpraHVYTlVSNG15SmkxcW16QlZNUE1vNWI0RUdVYzFVZFdjNlN6VzNJaldyR08yOFhsUlR5a2wzbUY5RFd2c0U?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-26T09:43:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายสวัสดิการแห่งชาติพร้อมกำหนดเวลาที่ส่งผลต่อผู้รับสิทธิโดยตรง"
+    },
+    {
+      "id": "d87365b8",
+      "title": "บัตรสวัสดิการแห่งรัฐ ผู้ผ่านเกณฑ์รีบด่วน! ยืนยันตัวตน e-KYC ภายใน 12 ม.ค. 70",
+      "summary": "ผู้ที่ผ่านเกณฑ์บัตรสวัสดิการแห่งรัฐได้รับการเตือนให้ยืนยันตัวตนผ่านระบบ e-KYC ให้เสร็จภายในวันที่ 12 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxMDhjZExPVlJVM00xQ3d6bnNPRXRwZXYtWWNzc1lzYzBGLXh6bkU0U01rTkx1cVpPTXJNNWUwU21lamMxc1E3cGtzWW1MNExoLTcwUw?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-12-26T09:32:01Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายสวัสดิการแห่งชาติพร้อมกำหนดเวลาที่กระทบผู้รับสิทธิโดยตรง"
+    },
+    {
+      "id": "3fbf6d36",
+      "title": "บัตรสวัสดิการแห่งรัฐ 2569 เตือนผู้ที่ได้รับสิทธิอีก 298,320 ราย รีบยืนยันตัวตน (e-KYC)",
+      "summary": "บัตรสวัสดิการแห่งรัฐปี 2569 เตือนผู้ที่ได้รับสิทธิอีก 298,320 ราย ให้รีบยืนยันตัวตนผ่านระบบ e-KYC โดยไม่ระบุกำหนดเวลาในข้อมูลที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jMko3SWRyd3E4NVc4LXJydC1jQzB5eVMtbkJfMDRDYUNNaXUtbS05U3lnTXFsRkNBdmlHT2tyXzlTdkRiU1o3TU8tMm1sSWNOVElCamxKWk1CcXc?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-26T09:00:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "นโยบายสวัสดิการแห่งชาติที่กระทบการได้รับเงินของผู้มีรายได้น้อยโดยตรง"
+    },
+    {
+      "id": "93a67d90",
+      "title": "ด่วน คลังขีดเส้นผู้มีสิทธิบัตรสวัสดิการแห่งรัฐ 3 แสนราย รีบยืนยันตัวตนภายใน 12 ม.ค. 70",
+      "summary": "กระทรวงการคลังเตือนผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐจำนวนกว่า 3 แสนราย ให้รีบยืนยันตัวตนภายในวันที่ 12 มกราคม 2570 มิฉะนั้นอาจกระทบต่อสิทธิ์ที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9BZkY4VHZnZTVUbXNaeTItVW9jMDZqVDhPLXRpeUowU0p2emxncTQ2UU9YNUMzMmFhc21fUjhnNnotZkpzQWs1LW9PNEY1bVNkUUhn?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-26T07:30:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เป็นนโยบายสวัสดิการแห่งชาติที่กระทบการได้รับเงินของประชาชนโดยตรงพร้อมกำหนดเวลา"
+    },
+    {
+      "id": "7cb9d6c7",
+      "title": "คลังเร่ง 3 แสนราย ยืนยันตัวตน “บัตรสวัสดิการแห่งรัฐ” ภายใน 12 ม.ค. 70",
+      "summary": "กระทรวงการคลังเร่งให้ผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐจำนวน 3 แสนราย ยืนยันตัวตนให้เสร็จภายในวันที่ 12 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LaTF3M2FWYks5TFlnNjc2UURPZU0zekR6aXpkWnVIUkRmSkZic2lsNGNDX09yMG5FLUMxQnJCTXdCN2l4RGlnbWxCRGQzV0dsd00w?oc=5",
+      "source": "ข่าวหุ้นธุรกิจออนไลน์",
+      "published_at": "2026-12-26T07:14:54Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 90,
+      "why": "เป็นนโยบายสวัสดิการแห่งชาติพร้อมกำหนดเวลาที่กระทบผู้รับสิทธิโดยตรง"
+    },
+    {
+      "id": "7b10e1a4",
+      "title": "ธ.ก.ส. ช่วยน้ำท่วม 67 จังหวัด ปล่อยกู้สูงสุด 5 แสนบาท – พักหนี้ 1 ปี",
+      "summary": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ให้ความช่วยเหลือผู้ประสบอุทกภัยในพื้นที่ 67 จังหวัด โดยปล่อยสินเชื่อวงเงินสูงสุด 500,000 บาท และพักชำระหนี้เป็นเวลา 1 ปี",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9FWXd0VnJvb20tRkYxMGNRYjdGVTJDckVTQV8tbE14aHZ6bDNNSE1fSk9FSnlOdEdjcmxaMHVxVjRmZnBMMWkzQzZFLVpWdjZvOTVSMg?oc=5",
+      "source": "วารสารการเงินธนาคาร",
+      "published_at": "2026-12-26T08:38:00Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "มาตรการช่วยเหลือหนี้และสินเชื่อครอบคลุมหลายจังหวัด"
+    },
+    {
+      "id": "50f306c2",
+      "title": "คลังเตือน 2.98 แสนราย เร่งยืนยันตัวตนบัตรสวัสดิการฯ ก่อนหมดเขต 12 ม.ค. 70",
+      "summary": "กระทรวงการคลังเตือนผู้ถือบัตรสวัสดิการจำนวน 2.98 แสนราย ให้เร่งยืนยันตัวตนก่อนหมดเขตวันที่ 12 มกราคม 2570 มิฉะนั้นอาจถูกตัดสิทธิ์",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XX21vQk5ZQ3FtcnowNzRyV19HYmh2Qm83anpBcnU3Wmh2VkRfWHBPbWZDY0E1U1Q5emhvLVlXR0FHLV9VLWg1cWFFazUtbGRMcVlxeEJyRDI?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-27T04:44:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ระบุจำนวนผู้ได้รับผลกระทบและกำหนดเวลา"
+    },
+    {
+      "id": "c86a4508",
+      "title": "คลังเตือน 3 แสนราย ยืนยันตัวตนบัตรสวัสดิการฯ ภายใน 12 ม.ค.",
+      "summary": "คลังเตือนผู้ถือบัตรสวัสดิการประมาณ 3 แสนรายให้ยืนยันตัวตนภายในวันที่ 12 มกราคม 2570 เพื่อคงสิทธิ์การรับสวัสดิการต่อเนื่อง",
+      "url": "https://news.google.com/rss/articles/CBMijwVBVV95cUxOb0RVSE1RdWE5RWhaTWpabDk5VzFXVnpJSkQtM0xYQmp1WWpVQXlBOTRpRFM3R0E3T0V5dXhubUNrNlJNUGZGTmVRSGkzSm1aOVdHQ1dqRUVaSGFzanNQaHdsdklpSy16YUxwbUdyOFRoTlYySHFpYXVLZWRjZU1pRGFtdUUySExjbTRTYnZxck91ZWI0ZnJ5Nl9QMmpYdWZtUGV0OGVYLW95Z2lZYTd3UktYN3p4TUVzZjJINDVoWlF3Mkx5Umh0WXlRM2VqemVaYUotWjNNQV9iRFlYZ1ppTVJDNTZ4ZXBmZUxGX0pFenFSWnY3bWt0Tk9CZzJabnBFdUZpVVNURDhuUVd5NEZTMlVGVUs3VkF3MlpGS2xKM2pxbmtIdEM0azdhNmNhRjk4QVdxMGNVRkl2dDhkaC1oNjRBeVFIa1FoY25mejBSbWNyUEx4YzR1bXpTRDNobFFid1JfTURRbm93YmVFTDUzYnhXcmFpUVByalF0WUEteWFsbFZmTzdQLUkwNnBsdzVpbWhPYldTSDJGVnV2ZXJKRWU2NkR3TEtrTGF5dUJBUmlnWW9Ha3VPZzQzMU12UDRfYU9LbDEtNjlCdHpfUU91SzhyeTV5MW9MUEt0Y3pVc21naWdER2hLdnIzUGtiZVhYUXR2dzEtTms5YVpTQ0xDUkxYOWF6Q0h5U1BaLTEybzhLblpNNTc4cmJqRy0yRTVqdU56QlluNWdYN3FqcVJZaGZTUjJmSzVrbmpTTVY3d0ZhUEVfczdTV0lVTVpOZ2cxRmhCUnlSa3VyakM0eWVTOEp0Qk9ENVBiVGNzeVJ5dmlyLTlmOF8zbldfZ1FmT3FRaGhWa1RET1NYNTd6Njg4?oc=5",
+      "source": "ททบ. 5",
+      "published_at": "2026-12-27T03:41:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "การเตือนกำหนดเวลาจากหน่วยงานรัฐ"
+    },
+    {
+      "id": "0ff427ab",
+      "title": "บัตรสวัสดิการแห่งรัฐ 2569 เร่งยืนยันตัวตนภายใน 12 ม.ค. 70 เช็กวิธีที่นี่",
+      "summary": "บัตรสวัสดิการแห่งรัฐ ปี 2569 ผู้ได้รับสิทธิต้องยืนยันตัวตนภายในวันที่ 12 มกราคม 2570 มิฉะนั้นอาจเสี่ยงพลาดสิทธิ์ สื่อได้เผยแพร่วิธีการตรวจสอบและยืนยันตัวตนไว้แล้ว",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBUVDlVd3BuOEhRMGRibk5JMkcyUDFzTmlCZ0tGX2YtQmxJNFVvVmN4dFd5YXV0Z0pKVWxOSEpjV3YzZElYdklCUnRzSzhWb2V6Y19fQQ?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-12-27T01:56:51Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "กำหนดเวลาชัดเจนกับผู้ถือบัตรสวัสดิการ"
+    },
+    {
+      "id": "04aab293",
+      "title": "4 ประเด็นต้องรู้ จากร่าง พ.ร.บ. แก้ไขกฎหมายบัตรทอง",
+      "summary": "บีบีซีไทยนำเสนอ 4 ประเด็นสำคัญจากร่างพระราชบัญญัติแก้ไขกฎหมายบัตรทอง ซึ่งเป็นการปรับกรอบกฎหมายของระบบหลักประกันสุขภาพแห่งชาติที่ประชาชนรายได้น้อยใช้บริการ รายละเอียดเนื้อหาในข่าวนี้มีจำกัด",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SUXZWNTF2cklrU2NoYl9LTEd2Y3RDV04zSFFjbGd1MEF3TXpKS1Rxei12VGlBTUhVX2xIZlV3ZHN2SWh4alNQUWdDT0hSQ2p6alFoakZlWk53UG_SAWBBVV95cUxQaTVoQV82Z25XallUNVBfSXRNUlBSRFlydm1NQjEyUkpwWmFSWi16eWhvZ201aW12T3NHN1RwcTlreUh0NmRBRzl4cDNCSm0wQm10dmV1WWlkdWtyWFg0NVQ?oc=5",
+      "source": "BBC",
+      "published_at": "2026-12-26T11:04:56Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ร่างกฎหมายแก้ไขระบบบัตรทองโดยตรง"
+    },
+    {
+      "id": "6b53517e",
+      "title": "ธ.ก.ส. อุ้มน้ำท่วมช่วยลูกค้าเกษตรกร อัดสินเชื่อเยียวยา 5 แสน ดอกเบี้ย 0% 6 เดือนแรก-พักหนี้สูงสุด 12 เดือน",
+      "summary": "ธ.ก.ส. ให้สินเชื่อเยียวยาเกษตรกรที่ได้รับผลกระทบจากน้ำท่วม วงเงินสูงสุด 5 แสนบาท ดอกเบี้ย 0% ในหกเดือนแรก และพักชำระหนี้สูงสุด 12 เดือน ข่าวไม่ได้ระบุพื้นที่เฉพาะที่ได้รับผลกระทบ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UeUxyQWpCQmp3YVJxSkZjcEhmMThrRkJwOUlibGxZeXBneHVmMWYwcVcxQWZ1TW91QVNmUFd4M29mMjBlZi11VEt0ODZTdTJ5dTNTS00zX2EtSjA?oc=5",
+      "source": "Matichon Online",
+      "published_at": "2026-12-26T09:04:17Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการช่วยเหลือเกษตรกรที่ได้รับผลกระทบจากภัยพิบัติพร้อมเงื่อนไขดอกเบี้ยและระยะเวลาชัดเจน"
+    },
+    {
+      "id": "90c8a082",
+      "title": "ธ.ก.ส.ปล่อยกู้เกษตรกรเยียวยาน้ำท่วมสูงสุด 5 แสนบาท พักหนี้สูงสุด 12 เดือน",
+      "summary": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ให้สินเชื่อเยียวยาแก่เกษตรกรที่ได้รับผลกระทบจากน้ำท่วม วงเงินสูงสุด 5 แสนบาท พร้อมพักชำระหนี้สูงสุด 12 เดือน ข่าวไม่ได้ระบุพื้นที่เฉพาะที่ได้รับผลกระทบ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MSWFsX055azQtVzNQOFNyc1BnajVTb2loMEFLMXEyaUhYVmFYRzlKaTFnVVo2QTNxZFdIZWtjN0ljdElKR3I3a1UtTnhKOVBhblAxMk9TNFFuZlJUSXc?oc=5",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-26T08:43:00Z",
+      "category": "farmers",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการช่วยเหลือเกษตรกรที่ได้รับผลกระทบจากภัยพิบัติพร้อมวงเงินและระยะเวลาชัดเจน"
+    },
+    {
+      "id": "5575fdca",
+      "title": "เช็กด่วน! บัตรคนจน 3 แสนรายเสี่ยงพลาดสิทธิ จี้ยืนยันตัวตนภายใน 12 ม.ค. 70",
+      "summary": "ผู้ถือบัตรสวัสดิการประมาณ 3 แสนรายเสี่ยงพลาดสิทธิ์ หากไม่ยืนยันตัวตนภายในวันที่ 12 มกราคม 2570 ผู้จัดการออนไลน์เผยแพร่ข่าวเตือนให้ดำเนินการโดยเร็ว",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1iU0d3QURmcDBwck9YYzBLalMza1BIVUhNX1o5QWY4OW5fMERwOVppdGtwdF9iSjZReXk0bFlTeVp1c2k0Q1p3RGhDaW1wUVdBaXhYV3RWYmVCVHVlT1ZYcnBpQno?oc=5",
+      "source": "ผู้จัดการออนไลน์",
+      "published_at": "2026-12-26T08:07:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ระบุจำนวนผู้เสี่ยงและกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "7baec43f",
+      "title": "ด่วน! คลังเตือนผู้ถือบัตรคนจน 3 แสนราย รีบยืนยันตัวตนก่อนหมดเขต | มุมข่าว",
+      "summary": "กระทรวงการคลังเตือนผู้ถือบัตรสวัสดิการประมาณ 3 แสนราย ให้รีบยืนยันตัวตนก่อนหมดเขต เพื่อป้องกันการสูญเสียสิทธิ์",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBwUnNjV2RWbnpyc1RjV1cyaDR5LXM5S2RyRTJjZmoxNm5Idkw4TkNXdE11YlA3VGMydUdpWnpHYmVjNGI1NVNId2FIMmpzYXh0dTZSeWFB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-26T08:06:12Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ระบุจำนวนผู้ได้รับผลกระทบและกำหนดเวลา"
+    },
+    {
+      "id": "01f31c2c",
+      "title": "คลังเตือน \"ผู้ได้สิทธิบัตรสวัสดิการฯ\" เร่งยืนยันตัวตนก่อน 12 ม.ค.2570",
+      "summary": "กระทรวงการคลังเตือนผู้ได้รับสิทธิบัตรสวัสดิการให้เร่งยืนยันตัวตนก่อนวันที่ 12 มกราคม 2570 เพื่อให้ยังคงได้รับสิทธิ์ต่อเนื่อง",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9zVHFVbnVsUmoybl9pQnBJT3RUbFNzX0toNm5TUzhyLXI4YVRFdXVkd2J5Ym5BZnFTTW1Tc3QwN3FZOTJ0V2lzWmV1aUdTLWtqcFJ6SGJXRk4?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-26T07:04:09Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "การแจ้งเตือนกำหนดเวลาจากหน่วยงานรัฐ"
+    },
+    {
+      "id": "7160c9b0",
+      "title": "7,459 ราย ยังไม่ได้เงิน กยศ. สภาผู้บริโภค เร่งติดตามหวั่นเด็กเสียโอกาสเรียน",
+      "summary": "สภาองค์กรของผู้บริโภคเร่งติดตามผู้กู้ยืมเงินกองทุนเงินให้กู้ยืมเพื่อการศึกษา (กยศ.) จำนวน 7,459 ราย ที่ยังไม่ได้รับเงิน โดยเกรงว่านักศึกษาจะเสียโอกาสในการเรียน",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE55QXlzcVpiWnlmNjJjc0N3TC1iZE9TUmNfNGZyeVVhS21fa29JaXNwaTZUd250M2pzSlpLQ3N1SFFway1mQ09oX3N6bFZvUXZ0aEFvdk9kTGZkN05qbnFONVdn?oc=5",
+      "source": "สภาองค์กรของผู้บริโภค",
+      "published_at": "2026-12-27T01:03:16Z",
+      "category": "education",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 82,
+      "why": "กระทบการศึกษาของนักเรียนรายได้น้อยโดยตรง มีจำนวนผู้ได้รับผลกระทบ"
+    },
+    {
+      "id": "3cac8799",
+      "title": "จี้ทุกพรรคยื่นร่างแก้ พ.ร.บ.บัตรทอง แข่งกันอย่างเท่าเทียม คง ม. 5 เน้นแก้โครงสร้างบอร์ด",
+      "summary": "นายหมอสนั่นเรียกร้องให้ทุกพรรคการเมืองยื่นร่างแก้ไข พ.ร.บ.บัตรทองเข้าสู่สภาในแนวทางเดียวกัน โดยคงมาตรา 5 และเน้นปรับโครงสร้างบอร์ด สปสช. เพื่อไม่ให้พรรคใดได้เปรียบ พร้อมระบุว่าไม่ควรนำเรื่องสุขภาพมาเป็นประเด็นทางการเมือง",
+      "url": "https://www.hfocus.org/content/2026/12/40748",
+      "source": "Hfocus",
+      "published_at": "2026-12-27T03:08:09Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "การแก้กฎหมายที่กระทบสิทธิการรักษาของประชาชน"
+    },
+    {
+      "id": "13c79872",
+      "title": "สปสช. แจ้งหน่วยนวัตกรรม ปรับระบบยืนยันตัวตน FVS รัศมีไม่เกิน 200 เมตร เริ่ม 28 ธ.ค. 69",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) แจ้งให้หน่วยนวัตกรรมปรับระบบยืนยันตัวตนแบบ FVS โดยกำหนดให้การยืนยันตัวตนทำได้ในรัศมีไม่เกิน 200 เมตร และเริ่มใช้ตั้งแต่วันที่ 28 ธันวาคม 2569",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTkxmNXFOa0hRNW9PdGRLbFBlNXNGdmpXU05IYm1YMDM0ajlZaWxpTEJWV0FWV0xzRUJ0VS1OSlhrRGUyakhiWkRZWmpfMEJzYllIYVRadGVRUHM?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-26T19:07:36Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีวันเริ่มใช้และเงื่อนไขการยืนยันตัวตนชัดเจน"
+    },
+    {
+      "id": "5510f39a",
+      "title": "เงินชราภาพ ประกันสังคม หายไปไหน? หลังเช็กเงินสมทบ แอป SSO+ ยอดลดลง",
+      "summary": "มีรายงานว่ายอดเงินชราภาพของประกันสังคมในแอป SSO+ ปรากฏว่าลดลงหลังผู้ใช้เช็กยอดเงินสมทบ ประเด็นนี้ส่งผลต่อผู้ประกันตนที่เตรียมรับเงินชราภาพในอนาคต ข้อมูลในสนามข่าวยังไม่ระบุจำนวนเงินหรือสาเหตุที่แน่ชัด",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zYmw5LTRtOXZwdUQ0bFJHMHRuYnVndXAwTEpibHR3S2RMN1M1Vk0xZjN4R3pvUENqdVJxdy1qOU5RelV3NnpyYm1XdFBSOTJGRlR0NzRlaGV5SUgxQWoyQkFaUzN1QQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-26T06:27:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "ประเด็นเงินชราภาพของผู้ประกันตนทั่วประเทศ"
+    },
+    {
+      "id": "7d6d042b",
+      "title": "สปสช. แจ้งหน่วยบริการนวัตกรรม 7 นางฟ้าปรับระบบยืนยันตัวตน (FVS) เริ่ม 28 ธ.ค. 2569",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) แจ้งหน่วยบริการนวัตกรรม 7 นางฟ้าให้เตรียมความพร้อมรองรับการปรับระบบยืนยันตัวตน (FVS) โดยกลับมาใช้เงื่อนไขตรวจสอบพิกัดระยะห่างจากที่ตั้งหน่วยบริการไม่เกิน 200 เมตร ตั้งแต่วันจันทร์ที่ 28 ธันวาคม 2569 เพื่อป้องกันการยืนยันตัวตนนอกหน่วยบริการ",
+      "url": "https://www.hfocus.org/content/2026/12/40746",
+      "source": "Hfocus",
+      "published_at": "2026-12-26T09:32:05Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีผลต่อการใช้สิทธิบัตรทองโดยตรงและมีวันเริ่มชัดเจน"
+    },
+    {
+      "id": "896b4606",
+      "title": "สปสช. ดีเดย์ 28 ธ.ค. นวัตกรรม 7 นางฟ้าบังคับสแกนหน้าในรัศมี 200 เมตร",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) กำหนดเริ่มใช้ระบบนวัตกรรมยืนยันตัวตนด้วยการสแกนใบหน้าในวันที่ 28 ธันวาคม โดยกำหนดให้การสแกนต้องทำในรัศมีไม่เกิน 200 เมตร เพื่อใช้กับหน่วยบริการที่เข้าร่วมโครงการ",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1OSFphWk13Wm5lbzc3UVhwWjBkNVRPNGxNWmtoSW5EeEcxaTRWTlZRTVA0SnRNVGoxWF9MX1o2ZVE1MVpYNWhxeXBWcG1OLXNLODhiazlIRjVJMjhQeThrc2k3bGZnV2JkWFE?oc=5",
+      "source": "มติชนออนไลน์",
+      "published_at": "2026-12-26T08:26:52Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการใหม่มีวันเริ่มชัดเจนและกระทบผู้ใช้บัตรทอง"
+    },
+    {
+      "id": "7c1099e8",
+      "title": "อย่าเพิ่งตกใจ เงินชราภาพใน SSO+ ลดลง ประกันสังคมออกโรงชี้แจงแล้ว | มุมข่าว",
+      "summary": "ประกันสังคมออกมาชี้แจงกรณียอดเงินชราภาพในแอป SSO+ ที่ปรากฏว่าลดลง เพื่อคลายความกังวลของผู้ประกันตน เนื้อหาในสนามข่าวยังไม่ระบุรายละเอียดคำชี้แจงหรือจำนวนเงินที่เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8wam5oZjJzamhOcTFyMkdZZ1RrdjBCT3F5bWhHcW1Zanl4WHFSMzhDZkh4WmJZYXNndHFaX0x5R3JLbjN3QV9PQUNUN0pxZHFoaWZEZDVR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-26T07:41:10Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "เป็นการชี้แจงต่อประเด็นเงินชราภาพของผู้ประกันตน"
+    },
+    {
+      "id": "767d259e",
+      "title": "รัฐบาลยกระดับ “หมอข้างบ้าน” ส่งท้ายปี 27-28 ธ.ค. นี้ เปิดเพิ่มอีก 5 ชุมชน ดึงหมอออนไลน์เสิร์ฟสิทธิบัตรทองถึงหน้าบ้าน พร้อมตั้งเป้าปีหน้า ขยายเพิ่มอีก 60 แห่ง อ่านข่าวเพิ่มเติม >> https://www.fm91bkk.com/newsarticle/84324",
+      "summary": "รัฐบาลยกระดับโครงการ “หมอข้างบ้าน” โดยเปิดเพิ่ม 5 ชุมชนในวันที่ 27–28 ธันวาคม 2569 เพื่อให้บริการแพทย์ออนไลน์สำหรับผู้มีสิทธิบัตรทองถึงหน้าบ้าน และตั้งเป้าขยายเพิ่มอีก 60 แห่งในปีถัดไป",
+      "url": "https://news.google.com/rss/articles/CBMikgdBVV95cUxOa0tFR2RIZFRVNDR4YkgyMkJCMGo0TUF5ZFRjT2FCbDlyT3hWbEtNX3I4REpyUUZjMDhrdnpUTDdTTUZLU1Q2SU92Q2ZsbDZJZXNrSW1IbDFUa0JJajc1LXFzZzBJRExZY082OFQ5Vjk1S29kOEhSNndMRzhWY2VwVGxqaDBqRjRZRTNQNHFSb0kwYmpZdGhPV3ZDZTZvNDUtQ0RnSXZLdllob1d2cDNPYXVhSE13Q2tJVEdLYmRyc1N0T19kMjE5WmUtX2VwaTdVdUM5dTVUWlFLdE94Mk9FLTlTM1ZDTFJ0RVZBdVRqZ2pCTkFjLUYtVnFfUC1lRnpfR1J0RV9SNEFieDlsandtYkhGNGFjcmlBbldhWHZBTHVDbVJNaG91OHNYbFdwbXNObENTaE9LN2pzcGk5U1dJd2xXdlJfTTNvVUM5UUwtT01GY2FpSS10YXhvTFA1VmZ4OEUwcTNoZnVVbzUzTWlUUlhDWThCR1Q1aVZyLVY2TlN6TExZSjdOVGdReWo2d0RJNE8tdG9tTDlFYUk5enVuSDdhRTlydEV2ejFWSjZ2Y2xFYWViSVBQcklqZlhJU2JJYV9xNHB5Z04wUXB6Y090alUwbjhNV0R1R2h2b1c0MjZlUlRkWUw4ZExHYmp2Y29OM3V3V2VtcHUtc3UyUHR3WWR3S1daUEFtVTdidmZzQWR4eHIwWHp2QlFLaWROcWpscVJnTFNTWGg3M3laVTI4dFJfdDFaV1QtOEhvZUk2azB1R21Md3NsbjlBcGxpR1lsakhjOGFoamNlOXJtTDVBWmU2SHk2a01ONF95OG14dDREMURWYXF5ZF9nSVEteDdHNm5OeW1oV0QwRHVuNmxnbWwyVUc0VFJCYUh0TnNnbEZFdDdKcXBsVloyODU3OTFMWXpuVlBOWUlkbldsWWU1cDR0c2tSTXdHOWFQQmp1SzM4Z1dNdGtxazZBSHA4cHJDV3J2Q0tHYzZGYy12NHR6UlRZZGM2VWdUb0JJbGRsQ1BHaXNHelBxNzNZNXFYelg2LUNEeHlkb2tjdFNhRy1QXzRoajRqajdmYlRQSGtWbV94R0E0VEJkMmlOLXBUOENUaXR3WWU1OUlwNERYX2E3TGVBcWZ2U0tCWllQbll5M2pIY0t1Y0ZON25UVXJsbHlLLTNCUWVlWThnLWxMOTdDZXFSTnNvYjJ2RFB3M3dtcmhtUQ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-26T17:10:47Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "ข่าวซ้ำจากแหล่งอื่น มีกำหนดเวลาและเป้าหมายชัดเจน"
+    },
+    {
+      "id": "11d47c88",
+      "title": "รัฐบาลยกระดับ “หมอข้างบ้าน” ส่งท้ายปี 27-28 ธ.ค. นี้ เปิดเพิ่มอีก 5 ชุมชน ดึงหมอออนไลน์เสิร์ฟสิทธิบัตรทองถึงหน้าบ้าน พร้อมตั้งเป้าปีหน้า ขยายเพิ่มอีก 60 แห่ง | สวพ.FM91",
+      "summary": "รัฐบาลยกระดับโครงการ “หมอข้างบ้าน” โดยเปิดเพิ่ม 5 ชุมชนในวันที่ 27–28 ธันวาคม 2569 เพื่อให้บริการแพทย์ออนไลน์สำหรับผู้มีสิทธิบัตรทองถึงหน้าบ้าน และตั้งเป้าขยายเพิ่มอีก 60 แห่งในปีถัดไป",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0TWlTOUNRQVV2VVpza3MzTlFVd1o3ZkU0bG9KZHZSdElmR1c3blpfRjl6LXZyR202eFRRSHBVQjhtRno4ejNQNHRIVUdEODNobXBJU1VR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-26T16:56:03Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 76,
+      "why": "บริการสุขภาพถึงชุมชน มีกำหนดเวลาและเป้าหมายชัดเจน"
+    },
+    {
+      "id": "bfd2c05d",
+      "title": "เจาะแนวคิด ‘หมออนุกูล’ แก้ พ.ร.บ.บัตรทอง มุ่งจ่ายค่ารักษาสะท้อนต้นทุน ไม่เกี่ยวกับปชช. ย้ำตัดคำร่วมจ่ายได้",
+      "summary": "นายอนุกูลเสนอแนวคิดแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) โดยมุ่งให้การจ่ายค่ารักษาสะท้อนต้นทุนจริง และระบุว่าไม่เกี่ยวข้องกับการเก็บเงินจากประชาชน พร้อมยืนยันว่าสามารถตัดคำว่าร่วมจ่ายออกจากกฎหมายได้ เป็นข้อเสนอแก้ไขกฎหมายที่มีผลต่อสิทธิการรักษาโดยตรง",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6028360",
+      "source": "มติชน",
+      "published_at": "2026-12-27T06:14:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เสนอแก้กฎหมายบัตรทองและเรื่องการร่วมจ่าย"
+    },
+    {
+      "id": "fc27f9df",
+      "title": "เด็จพี่ สะกิด อนุทิน หลังสื่อมอบฉายาเช้าชุม เย็นชิม ชี้ต้องวัดกันที่ผลงาน ทวงคำมั่นบัตรทอง 47 ล้านคน",
+      "summary": "นายพร้อมพงศ์ นพฤทธิ์ อดีตโฆษกพรรคเพื่อไทย กล่าวเมื่อวันที่ 27 ธันวาคม 2569 ทวงคำมั่นของนายกรัฐมนตรีอนุทิน ชาญวีรกูล ให้ผู้มีสิทธิบัตรทองราว 47 ล้านคนไม่ถูกตัดสิทธิและไม่ต้องร่วมจ่าย พร้อมตั้งคำถามถึงสถานะการฟื้นตัวของโรงพยาบาล 559 แห่งที่มีเงินบำรุงติดลบ",
+      "url": "https://www.khaosod.co.th/politics/news_10514728",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-27T04:33:59Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เกี่ยวกับสิทธิบัตรทองและการเงินโรงพยาบาลทั่วประเทศ"
+    },
+    {
+      "id": "e6db6c88",
+      "title": "เด็จพี่ ชี้ปชช.วัดรบ.ที่ผลงาน ไม่ใช่ฉายา ทวง อนุทิน คำมั่นบัตรทอง 47ล้านคน ต้องไม่โดนตัดสิทธิ",
+      "summary": "นายพร้อมพงศ์ นพฤทธิ์ อดีตโฆษกพรรคเพื่อไทย ระบุว่าประชาชนควรประเมินรัฐบาลจากผลงาน ไม่ใช่จากฉายา และทวงคำมั่นของนายกรัฐมนตรีว่าผู้มีสิทธิบัตรทอง 47 ล้านคนต้องไม่ถูกตัดสิทธิ",
+      "url": "https://www.matichon.co.th/politics/news_6028364",
+      "source": "มติชน",
+      "published_at": "2026-12-27T04:38:06Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวกับสิทธิบัตรทองของประชาชนจำนวนมาก"
+    },
+    {
+      "id": "f14d2c83",
+      "title": "สกลธี ย้ำ แก้ไม่ใช่เลิก ดันปรับโครงสร้างบัตรทอง จี้ตั้งคำถามรัฐบาล ถมงบหมื่นล้านไหวถึงเมื่อไหร่?",
+      "summary": "นายสกลธี ย้ำว่าเป็นการแก้ไขไม่ใช่การยกเลิกระบบบัตรทอง และสนับสนุนการปรับโครงสร้าง พร้อมตั้งคำถามต่อรัฐบาลถึงความสามารถในการจัดงบประมาณหลักหมื่นล้านบาทให้ระบบดังกล่าว เป็นการแสดงความเห็นทางการเมืองที่เกี่ยวข้องกับนโยบายบัตรทองโดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wODQ3c2c4U3NiMldvS01FVG1HYVVrLUV0dVVpZ3pILWdKTEtoazNRZXZyd19oaFdDTC1hdkFsWUoyMVJSTE9CRkxsbUc1TWpqMGRMellVdw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-27T03:11:18Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "นโยบายบัตรทองและงบประมาณ แต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "0143bb0d",
+      "title": "วิธียกเลิกสิทธิบัตรสวัสดิการแห่งรัฐ บัตรคนจน ผ่าน 3 ช่องทาง เช็กขั้นตอนที่นี่",
+      "summary": "รายงานวิธียกเลิกสิทธิบัตรสวัสดิการแห่งรัฐ หรือบัตรคนจน ผ่านสามช่องทาง พร้อมแนะนำขั้นตอนสำหรับผู้ที่ประสงค์ยกเลิกสิทธิ์ ข่าวไม่ได้ระบุรายละเอียดเพิ่มเติมเกี่ยวกับระยะเวลาหรือเงื่อนไขการดำเนินการในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82cEltLWh2UWphSzlHbEZtakxoSThGZ3J5X3p6STN3cW5UbHBUV0J2eUZZTVhoMFFzUW5ZNnR4LTVLN01qV3Y4eGlfeU1HNUNxQXhPRDJvWWRQVnFQ?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-27T01:08:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ข้อมูลขั้นตอนการใช้สิทธิที่เกี่ยวข้องโดยตรงกับผู้มีรายได้น้อย"
+    },
+    {
+      "id": "4ba8688e",
+      "title": "‘นพ.สนั่น’ เปิดปมแก้ พ.ร.บ.บัตรทอง ย้ำขอคงมาตรา 5 เดิม ทวงคำถามที่ไร้คนตอบ แต่เลี่ยงไปโจมตีเรื่องอื่น ๆ",
+      "summary": "นพ.สนั่น ออกมาเปิดประเด็นการแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) และยืนยันขอคงมาตรา 5 ไว้ตามเดิม พร้อมตั้งคำถามที่ยังไม่ได้รับคำตอบจากผู้เกี่ยวข้อง",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uTEloU2hPT2k5QUpTenV1SGJSaHFRWjk2YUNBekZ0cVZ0YTFEOFRjbHd0d3B4ZDFMQ2YyV3A1ZG1ZX0NxVGVUVnlDVWdLSkxsbUNj?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-26T05:02:12Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นแก้กฎหมายบัตรทองโดยตรง"
+    },
+    {
+      "id": "a25d238f",
+      "title": "ปฐมภูมิรูปแบบใหม่เริ่มเห็นผล! สสจ.ขอนแก่นเสนอแก้ระเบียบ สธ.–มหาดไทย ปลดล็อกข้ามสังกัด",
+      "summary": "สำนักงานสาธารณสุขจังหวัดขอนแก่นเปิดเผยการขับเคลื่อนระบบบริการสุขภาพปฐมภูมิรูปแบบใหม่ในพื้นที่นำร่อง 3 อำเภอ โดยใช้ระบบ HIS ติดตามผลงานและพัฒนาทีมสหวิชาชีพ พร้อมเสนอให้กระทรวงสาธารณสุขและกระทรวงมหาดไทยเร่งทำข้อตกลงแก้ระเบียบการเบิกจ่ายระหว่างหน่วยบริการต่างสังกัด เมื่อวันที่ 22 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40749",
+      "source": "Hfocus",
+      "published_at": "2026-12-27T03:47:18Z",
+      "category": "health",
+      "provinces": [
+        "ขอนแก่น"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "บริการปฐมภูมิในพื้นที่ มีผลต่อการเข้าถึงบริการสุขภาพ"
+    },
+    {
+      "id": "0c0cab37",
+      "title": "บ้านมีผู้สูงอายุอย่าพลาด! เปิด 5 สิทธิจากรัฐ ช่วยเหลือหลักหมื่นบาท ที่หลายคนยังไม่รู้",
+      "summary": "เนื้อหาแนะนำให้ครัวเรือนที่มีผู้สูงอายุตรวจสอบสิทธิ์ช่วยเหลือจากรัฐ 5 รายการ ซึ่งมีมูลค่าช่วยเหลือหลักหมื่นบาท อย่างไรก็ตาม ข่าวนี้ไม่ระบุรายละเอียดของแต่ละสิทธิ์ในเนื้อหาที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zVXFlOExQOG10N1M3MWNxSDY5WmtCeGZ5emhCR1phR2xfcUQ0dnQxYVhSQ2lhUWx4dlprdXZ4OXFVVWQwZEpSSmQ1NGw?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-26T12:38:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "สิทธิผู้สูงอายุแต่ข้อมูลรายละเอียดไม่ครบ"
+    },
+    {
+      "id": "42e86cf2",
+      "title": "มันเป็นปัญหาเชิงระบบ!! \"หมอสนั่น\" แจงวิธีสปสช.จ่ายเงินคืนรพ. สวนปาก \"วิโรจน์\" ไม่ต่าง NGO ยกตัวเลขทางบัญชี มาตีความไม่ขาดทุน ซัดพรรคส้มเอาคนไม่รู้จริงมาแสดงความเห็น!?",
+      "summary": "นายสนั่นชี้แจงวิธีการที่ สปสช. จ่ายเงินคืนให้โรงพยาบาล และโต้แย้งความเห็นของนายวิโรจน์ที่ว่าโรงพยาบาลขาดทุน โดยระบุว่าเป็นปัญหาเชิงระบบและการตีความจากตัวเลขบัญชี เป็นการโต้เถียงทางการเมืองเกี่ยวกับการเงินบัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9oZk52cnZyVmllOTR2VVRIR3BWYnZaR2o4Q1lYTVY2SGI0TVZlV0lZVl9sZGVSc0JBalBFUl9JQm0tR1IxSnkyQ2VFaUxBblU?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-12-27T05:42:09Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับการจ่ายเงินระบบบัตรทอง แต่เป็นการโต้เถียง"
+    },
+    {
+      "id": "308130ca",
+      "title": "'หมอวรงค์' ชง 'สส.-สว.' มาใช้บัตรทองเหมือนประชาชน จะได้รับทราบปัญหานี้แท้จริง",
+      "summary": "นายหมอวรงค์เสนอให้สมาชิกสภาผู้แทนราษฎรและสมาชิกวุฒิสภาใช้สิทธิบัตรทองเช่นเดียวกับประชาชน เพื่อให้ได้รับทราบปัญหาการใช้บริการอย่างแท้จริง เป็นข้อเสนอความเห็นของบุคคลหนึ่ง",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SblNzZlpCeHV3NENYS2c5WWVPSUZHV2d5VkRQWmZCYlBRTlBhMGo0QVlwYks4bFlvNUdkeVVSaUhma1FSUWlGS0NESF9SNk5IOUo2TTk5aDNmTHc?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-27T02:58:21Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับระบบบัตรทอง แต่เป็นความเห็นส่วนบุคคล"
+    },
+    {
+      "id": "5c6864c8",
+      "title": "เฉลิมพร กาง 6 จุดพลาด'บัตรทอง' จนเริ่มไปต่อไม่ไหว-เจอทางตัน?",
+      "summary": "เฉลิมพร นำเสนอประเด็นข้อบกพร่อง 6 จุดของระบบบัตรทอง ซึ่งอาจทำให้ระบบดำเนินการต่อไปได้ยาก บทความเป็นการวิเคราะห์และแสดงความเห็นเกี่ยวกับปัญหาของระบบ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5aM1JJUUdjTGh1LU5EcWtyNnhfa243eVhCRjNydlhOYzltS1RrU3oyWGVwQTVwbmc2eTcwTWNzM0NSUzZObmVXU1BDeTFScndMVGtadi1B?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-26T08:37:19Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับบัตรทองแต่เป็นความเห็นเชิงวิเคราะห์"
+    },
+    {
+      "id": "5142f67d",
+      "title": "ปัญหาบัตรทอง 2.65 แสนล้าน ‘เงินไม่พอ’ ขาดทุน หรือระบบไม่ดี",
+      "summary": "มีการตั้งประเด็นว่าระบบบัตรทองมีงบประมาณราว 2.65 แสนล้านบาทและเกิดปัญหาการขาดทุนหรือไม่ โดยเนื้อหาข่าวมีเพียงหัวข้อ รายละเอียดเพิ่มเติมไม่ปรากฏ",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMGdWZ0RPcGFCT0JGUEhCTHNjUVJRNVc1ZndFSEFoejlRTDZyY0NpUGNkMHpWdDFHRG93ajQyWlVkQ3VDemttVWw5b1BWT0Q1bExUWkdVOVlJQXNEY21scElCMnNhMGlSeThuZk92Yml3N21QTEttTEl1STREMXY3eEpsYkYzTGts?oc=5",
+      "source": "spacebar.th",
+      "published_at": "2026-12-26T08:16:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นการเงินบัตรทอง แต่ข้อมูลจำกัดเพียงหัวข้อ"
+    },
+    {
+      "id": "157de5ad",
+      "title": "ถอดรหัสสูตรพลิกกำไร \"รพ.น่าน” ปลดล็อกวิกฤตบัตรทอง กำไร 300 ล้าน",
+      "summary": "บทความถอดรหัสแนวทางที่โรงพยาบาลน่านสามารถพลิกผลประกอบการจากขาดทุนมาเป็นกำไรประมาณ 300 ล้านบาท ท่ามกลางวิกฤตระบบบัตรทอง เนื้อหาเป็นการวิเคราะห์การบริหารจัดการของโรงพยาบาลรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5malRaUnBUZEhGV0lxOU5MUzdTRll0TG5wNFNxSkFHZHRhQzRSd1MxZmlOc2JNWVdGWkVpdjVrdFVSR0gtMWhyeUtWTnNNTTI3YkZv?oc=5",
+      "source": "posttoday",
+      "published_at": "2026-12-27T04:17:00Z",
+      "category": "health",
+      "provinces": [
+        "น่าน"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ผลกระทบต่อระบบบัตรทองในระดับจังหวัด"
+    },
+    {
+      "id": "9e04fd5a",
+      "title": "คนไทยปักหมุดภาคเหนือเที่ยวปีใหม่ ค่าครองชีพ-น้ำมันแพงบีบลดวันเดินทาง",
+      "summary": "ผลสำรวจหรือข่าวระบุว่าคนไทยวางแผนเดินทางท่องเที่ยวภาคเหนือช่วงปีใหม่ แต่ค่าครองชีพและราคาน้ำมันที่สูงขึ้นทำให้หลายคนลดจำนวนวันเดินทาง สะท้อนผลกระทบของค่าใช้จ่ายต่อครัวเรือน",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMQTFwM0dlS21YU0tXVk9BaTVETlJaMFNrUlFNTDNvY2otRGVYR2NpRUl1VDFvWDA5aTlTeGN1cjRSaHRNM1YzaXZZcGZOVnV3SG9zNjhfWTVISEh3UnR1RGc0ZXd4REZQOUhwMG45MEo?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-27T03:37:36Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "สะท้อนผลกระทบค่าครองชีพต่อประชาชน แต่ไม่มีมาตรการ"
+    },
+    {
+      "id": "7fd6b527",
+      "title": "KSS มองบวกหุ้นโรงพยาบาล รับประกันสังคมยกระดับสิทธิปี 70 ชู BDMS-PR9-BCH เด่น | ข่าวหุ้นธุรกิจ",
+      "summary": "บทวิเคราะห์หุ้นจากข่าวธุรกิจระบุว่า KSS มองบวกต่อหุ้นกลุ่มโรงพยาบาล โดยเชื่อว่าการยกระดับสิทธิประโยชน์ของกองทุนประกันสังคมในปี 2570 จะเป็นปัจจัยสนับสนุน และเน้นหุ้น BDMS PR9 และ BCH ว่าโดดเด่น เนื้อหาเป็นมุมมองด้านการลงทุนเป็นหลัก",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BSEtQRDBUQmRrOHJvX1RVdFMyWmdSTUhlUDNTOG1aam1EaXVLc0hIcm5rckxzMmg1Umd5NU85SmRBUFpfdkFjVWtoeTZ5SWx5WUdsOGNFUHdHUGF6WjBoYTlaN3BNQ1JwUnI3SkV2MnVVU3JRRk9oOTJ3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-27T02:16:43Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องทางอ้อมกับสิทธิประกันสังคม แต่เป็นข่าวหุ้น"
+    },
+    {
+      "id": "bad9d6cc",
+      "title": "รวบตึงดราม่า \"แก้กม.บัตรทอง\" ยันไม่ได้ลดสิทธิการรักษา แต่เป็นการเพิ่มทางเลือก",
+      "summary": "มีรายงานว่ารัฐบาลชี้แจงกรณีการแก้ไขกฎหมายบัตรทองที่มีการถกเถียง โดยยืนยันว่าไม่ได้ลดสิทธิการรักษา แต่เป็นการเพิ่มทางเลือกให้ประชาชน ทั้งนี้เนื้อหาข่าวฉบับนี้มีเพียงหัวข้อ รายละเอียดเพิ่มเติมไม่ปรากฏ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mOEl3QkhoMzJvdTE5U1hFN3R1N2lkQmVxUTZfRExvTTNJTnlSLU9mRmpLNm5ILUx3dFhGaGNrMW5OeWVpMWtwQTRIeGVFN2FreWw5cmhR?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-26T12:59:47Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "ข้อถกเถียงเรื่องสิทธิบัตรทอง แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "d95fdbc5",
+      "title": "‘บัตรทอง’ เปลี่ยน เขย่าอำนาจใหม่ ใครได้ ใครเสีย ใครเสี่ยง!",
+      "summary": "บทความวิเคราะห์การเปลี่ยนแปลงของระบบบัตรทอง และผลกระทบต่อการกระจายอำนาจ โดยระบุว่าใครจะได้ ใครจะเสีย และใครมีความเสี่ยง เป็นการวิเคราะห์เชิงนโยบายทั่วไป",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43dGhtT3QwUHpJMmU1TWE1b1Z0RnFoY0huWFlFQlNwVzIxV0U2bDVJbVZEWHVJdGhXWUZiQXZlTmJYR0x6WTdqS0tWNXpTRFdJYTJiY0ktWE9DNmpCMGk2WG93ZHNhd0ctVllrYlgzVFk3Wms?oc=5",
+      "source": "spacebar.th",
+      "published_at": "2026-12-27T06:06:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "การเปลี่ยนแปลงบัตรทอง แต่รายละเอียดจำกัด"
+    },
+    {
+      "id": "db389327",
+      "title": "สัญญาณเตือนรัฐบาล คะแนนเศรษฐกิจ-ค่าครองชีพต่ำ ดัชนีการเมืองไทยธ.ค. เหลือ 3.43",
+      "summary": "ดัชนีการเมืองไทยประจำเดือนธันวาคมลดลงเหลือ 3.43 คะแนน โดยมีคะแนนด้านเศรษฐกิจและค่าครองชีพอยู่ในระดับต่ำ ซึ่งเป็นสัญญาณเตือนต่อรัฐบาล ข้อมูลในสนามข่าวไม่ระบุรายละเอียดวิธีการคำนวณดัชนี",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFAzcWdhQnI2M1M2bUFzS2J6a3FQWTJpc1FQYmNmYmVTSnNtYUxFanlicUFVamhmT3RxX0FuUGI0d3RXWko4Tk80bU5ZekFtMzJfSm03c0d3QQ?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-27T05:17:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "สะท้อนความกังวลค่าครองชีพ เป็นการวิเคราะห์เชิงความเห็น"
+    },
+    {
+      "id": "de566f96",
+      "title": "\"พร้อมพงศ์\" สะกิด'อนุทิน'เช้าชุมเย็นชิม วัดที่ผลงาน ทวงบัตรทอง47ล้านคน",
+      "summary": "นายพร้อมพงศ์เรียกร้องให้นายอนุทินประเมินการทำงานจากผลงานจริง โดยกล่าวถึงการทวงถามเรื่องบัตรทองซึ่งมีผู้ใช้สิทธิราว 47 ล้านคน เป็นประเด็นการเมืองที่เกี่ยวข้องกับผู้ใช้บัตรทอง",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1DRDgzU2d1UW45SWdRbFdwZU5DYVc0N2NNdTFRaEZIRlR2Z2Jia2g0Z2dLaHZOTjZqTUh1VTZiZWloNEREVXk1djJqeVNBb2dOaFBEQ2lldw?oc=5",
+      "source": "อมรินทร์ทีวี ช่อง 34",
+      "published_at": "2026-12-27T04:18:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "กล่าวถึงผู้ใช้บัตรทองแต่เป็นประเด็นการเมือง"
+    },
+    {
+      "id": "1566f12d",
+      "title": "บัตรทองยังไงก็ล่มสลาย! | TOJO NEWS",
+      "summary": "บัตรทองยังไงก็ล่มสลาย! | TOJO NEWS LINE TODAY",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ReWFJclZRc3hqZGYya2J6YWtFLWplbWtoUE5LYlh1M1JZbU9vQUhBOFcxR29aLWd6UEVfalBRUXpSbkcwbkx2ck5DaWE1VWI4ZEU4YlRn?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-26T15:43:42Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับบัตรทองแต่เป็นข้อความความเห็นเชิงวิพากษ์ ไม่มีข้อมูลข้อเท็จจริงในเนื้อหาที่ให้มา"
+    },
+    {
+      "id": "97e0406b",
+      "title": "ประกันสังคมแจงรีโนเวตห้องประชุมเก่า 25 ปี จำเป็นต้องปรับปรุง หลังถูกจี้กรณีงบ 16 ล้าน",
+      "summary": "สำนักงานประกันสังคมชี้แจงกรณีปรับปรุงห้องประชุมที่ใช้มา 25 ปี หลังถูกตั้งคำถามเรื่องงบประมาณเกือบ 16 ล้านบาท รวมถึงราคาโต๊ะประชุมและโคมไฟ สปส.ระบุพร้อมรับข้อเสนอแนะและเตรียมส่งข้อมูลให้ฝ่ายตรวจสอบ",
+      "url": "https://www.hfocus.org/content/2026/12/40744",
+      "source": "Hfocus",
+      "published_at": "2026-12-26T07:19:59Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับการใช้งบของหน่วยงานสวัสดิการ เป็นประเด็นรอง"
+    },
+    {
+      "id": "8c6080d2",
+      "title": "‘ข้าราชการไทย’ ที่มี ภาระชำระหนี้ต่อรายได้ (Debt Service Ratio: DSR) เยอะกว่า ‘เกษตรกร’ อีก?",
+      "summary": "บทความนำเสนอข้อมูลเปรียบเทียบภาระชำระหนี้ต่อรายได้ (DSR) ของข้าราชการไทยกับเกษตรกร โดยตั้งคำถามว่าภาระหนี้ของข้าราชการอาจสูงกว่าเกษตรกร เป็นการวิเคราะห์ข้อมูลหนี้ครัวเรือนในภาพรวม",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeG5oTGRyWUhhTHNMMXNJMmxtMTlaTFRpSU5ZckphVERfQ3pVN2pQME1HNTYyUmVXTURBOVRlNHAwWE5yUV9IZmktdFFHRlM0c0txT2NTcy1kRXFITFQtNmVtNzBxRXBad0VOc0V0Y2ZKc0FJME5YUW9iWjlHQUdHU0ZmeXlNdElPWndoR2JB?oc=5",
+      "source": "Brand Inside",
+      "published_at": "2026-12-26T05:00:18Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวกับหนี้ครัวเรือนของเกษตรกรเป็นส่วนหนึ่ง"
+    }
+  ]
+}
