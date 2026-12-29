@@ -1,0 +1,673 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:54:59Z",
+  "window": {
+    "from": "2026-12-28T05:53:52Z",
+    "to": "2026-12-29T07:53:52Z"
+  },
+  "stats": {
+    "fetched": 210,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 21075,
+    "ai_output_tokens": 16104,
+    "cost_thb": 0.37,
+    "runs": 1,
+    "kept": 43,
+    "eastern": 2,
+    "national": 41,
+    "new": 39,
+    "followups": 4,
+    "sources": 29
+  },
+  "items": [
+    {
+      "id": "b82fcf23",
+      "title": "ธ.ก.ส. ช่วยน้ำท่วม 67 จังหวัด ปล่อยกู้สูงสุด 5 แสนบาท – พักหนี้ 1 ปี | การเงินธนาคาร",
+      "summary": "ธนาคารเพื่อการเกษตรและสหกรณ์การเกษตร (ธ.ก.ส.) ออกมาตรการช่วยเหลือผู้ประสบอุทกภัยใน 67 จังหวัด โดยปล่อยกู้สูงสุด 500,000 บาท และพักชำระหนี้ 1 ปี",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JRy1Fcy1XWUhsLWY1Z1piSTNGVlc1SjJSUTRBVWpvZ051RUVvWkNtSjNIa3B6ZUU4S1JuMUNYTFhsUDNkN0R3U0hkbzJ1bGpqT1NCRmVR?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-29T00:37:17Z",
+      "category": "disaster",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 88,
+      "why": "มาตรการช่วยเหลือผู้ประสบภัยที่ระบุวงเงินและระยะเวลาชัดเจน"
+    },
+    {
+      "id": "cfac07a1",
+      "title": "นิกร โสมกลาง รมว.พม. ปักหมุด อ.พิมาย ขยายโครงการ 30 บาทรักษาทุกที่ \"หมอข้างบ้าน\" ช่วยดูแลสุขภาพกลุ่มเปราะบาง - ปชช. พร้อมตั้งเป้าปี 70 ผุดห้องพยาบาลชุมชนทั่วประเทศกว่า 60 แห่ง . วันที่ 28 ธันวาคม 2569 นายนิกร โสมกลาง รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (รมว.พม.) ลงพื้นที่จังหวัดนครราชสีมา เพื่อเปิดโครงการ 30 บาทรักษาทุกที่ \"หมอข้างบ้าน\" ห้องพยาบาลชุมชน บ้านเอื้ออาทรนครราชสีมา (พิมาย) ณ โครงการบ้านเอื้ออาทรนครราชสีมา (พิมาย) ตำบลในเมือง อำเภอพิมาย โดยมี นายทวีพงษ์ วิชัยดิษฐ ผู้ว่าการการเคหะแห่งชาติ , ทพ.อรรถพร ลิ้มปัญญาเลิศ รองเลขาธิการสำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) , คณะผู้บริหารกระทรวง พม. , ผู้แทนหน่วยงานท้องถิ่น และประชาชนในพื้นที่ เข้าร่วม โอกาสนี้ รมว.พม. ได้เยี่ยมชมห้องพยาบาลชุมชน พร้อมรับฟังข้อมูลและชมการสาธิตขั้นตอนการให้บริการ และการสาธิตการพบแพทย์ผ่านระบบการแพทย์ทางไกล (Telemedicine) อีกทั้งได้พบปะพูดคุยให้กำลังใจพี่น้องประชาชนผู้อาศัยในโครงการบ้านเอื้ออาทรนครราชสีมา (พิมาย) . นายนิกร กล่าวว่า กระทรวง พม. มุ่งขับเคลื่อนนโยบายรัฐบาลในการลดความเหล",
+      "summary": "รัฐมนตรีว่าการกระทรวงพัฒนาสังคมและความมั่นคงของมนุษย์ ลงพื้นที่อำเภอพิมาย จังหวัดนครราชสีมา เปิดโครงการ 30 บาทรักษาทุกที่ \"หมอข้างบ้าน\" ห้องพยาบาลชุมชนในโครงการบ้านเอื้ออาทรนครราชสีมา (พิมาย) เพื่อดูแลสุขภาพกลุ่มเปราะบาง มีการสาธิตการพบแพทย์ผ่านระบบ Telemedicine และตั้งเป้าเพิ่มห้องพยาบาลชุมชนทั่วประเทศกว่า 60 แห่งภายในปี 2570",
+      "url": "https://news.google.com/rss/articles/CBMiuwdBVV95cUxOaUNOaGFSQ1ZuSzZWdWROWUd3b0lRRVRlU2ZSb2lnZXJNLU1fcTNJNXptWTFqdmlScEUzSTV1dmNDem8wbTk3ejUxUEZZZDdBT1RCTWhBMFpQN2luUTEzeV9IT2xvWjJhSVV2X2R3eHc4ak1lMmZGM1FBeEFwdzNwUzdIQzdmallLcy1ma3Y2V1lxRWNTWHpUSjZPUEpmWHZweW85RHZOOF9Hd0drOTFXck1uUWpNbVd1R1h0d1p2MV9hTzJ1Z0VvNGJlSTlBeF9DdmlwcWpub25KX1VKTjg4VUxtSHByZHdsd2xpOHJwOGkwQm1fTDMyODlhZFgxTFYydUQzTU9WRTVud1dLNzFKU2M3YzJoR0liT3Z6TlMtc0EtUkxyRkhFX3UwT3lWNWFfMmY2c3dCcEhqYi14Q21WU1l3d1U4aC1aQmg2dzNtRHdaRTZ0NVpfUG84dEg0cUJ3OGUzYUtZbkkwZnNydHMtbUpCOUlHa1VMNVltbkdFZ2tNaG15R3JBVmxzeTFyQjBwbmduU0VFdmVYQ3lzNUhwTE5uLUZiMWUwYnpoaHhKNC1oX1VrdF9IdGlrTEwySHhmR3RMaGpKRl9aZFB4Q2FSbTZHM2RuV281TjY5V1A4alZjVWZEOE9xcHJNbWtVVVkyLUxpeUxLYlhlQTNHWjN1aVc1Y1J1NEFXVUJxdTUyR0JLOGRwZlh6RG1TSFd5eVltRHN1UDVYU1FtdXdDUmRRZlRZYnc3OXEwSlNUa3Z3X3hRWkZVT19ISTQyc2NRNEMyYzVsZ1d3SkxZdldwMXU5M2xDY1JuYk1lQ2VUak5RcnBoR2doQk9vbXAyNnZfZWRiQUZnU3BnNTFYaURDaGowWEVfZy1VcFJVNkNNdVdmbnVFcmNpNUxlQVZsWDZha2NyYjFacy1URDM1U3dkX2JDRllyaWZqSF9vdWdKSy1hZWMydVo0SHgzR0hFU01oWlVLdEJoR3ZKY2RtTmhNdXR6am5xVks0aDVvTjdkYXVIeEdXU3ZTeGlFelJacWlGdzRyaUJva0ljSGtDT1pwcWQ4V1Z3YmpWUzJ2dUUyRXZwVmtWRGJQQUV5NEs0OENKLUIzdlpZMzFBQS03Y2dibW9LejRQVWV0b3drMzJudDV3MU9ZQWpJZlJiekgxQk0zWS1EV0xzeTZUckVXZm9XM2Z6S2Y0ZkkyeTRsX1NQSDdoSzVHR3dYQ2hpWllKQ1U1RmN6T3cyNFNyM0lZTWhrbjZYSHUzb1hlU0NiN3g0?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-29T01:36:46Z",
+      "category": "health",
+      "provinces": [
+        "นครราชสีมา"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการสุขภาพกลุ่มเปราะบาง มีผลต่อประชาชนโดยตรง"
+    },
+    {
+      "id": "88aae3bd",
+      "title": "พม. เปิดโครงการ \"หมอข้างบ้าน\" บ้านเอื้ออาทรพิมาย ชู 30 บาทรักษาทุกที่ 42 กลุ่มโรค",
+      "summary": "กระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เปิดโครงการ หมอข้างบ้าน ที่บ้านเอื้ออาทรพิมาย โดยให้บริการรักษาพยาบาลในราคา 30 บาทในทุกสถานพยาบาล ครอบคลุม 42 กลุ่มโรค เพื่อดูแลประชาชนรายได้น้อยในชุมชน",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9nRm52SVY5Rk90eFVycmVKTWtkVkFaYzdYNlhORmJ3bnRvNWhJM3QxVmdzSnRoUjBfOTE2VUg5SXJOU1N5ODM1OXJmbzdCelpSa21XaHBFNjhZbzFBMU5jWXplSHNqMWM?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-28T07:50:11Z",
+      "category": "health",
+      "provinces": [
+        "นครราชสีมา"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "โครงการบริการสุขภาพราคา 30 บาทที่มีผลต่อประชาชนในพื้นที่"
+    },
+    {
+      "id": "fc3a94e5",
+      "title": "“สกลธี” เปิดร่างแก้ พ.ร.บ.บัตรทอง กมธ.สธ. ชูคงสิทธิเดิม เปิดจ่ายสมทบส่วนเกิน-ปรับโครงสร้างบอร์ด",
+      "summary": "นายสกลธี เปิดเผยร่างแก้ไข พ.ร.บ.หลักประกันสุขภาพแห่งชาติ (บัตรทอง) ต่อคณะกรรมาธิการด้านสาธารณสุข โดยยืนยันคงสิทธิประโยชน์เดิม พร้อมเสนอให้เปิดให้มีการจ่ายเงินสมทบส่วนเกิน และปรับโครงสร้างคณะกรรมการบอร์ด ข้อมูลจำนวนเงินและกำหนดเวลาไม่ปรากฏในเนื้อข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB1NEVQRlZIQlo5T3lrdENJaXkzNkRDbkVULXJGTU5KcE9KNlZRY1lSQkVlamx4cGR1OWJXdktQMS1iYkJkU1N2RlZHMmR3eDFFdHlaVFF4NA?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-28T06:40:57Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ร่างกฎหมายที่กระทบสิทธิบัตรทองของประชาชนโดยตรง"
+    },
+    {
+      "id": "ddcce6f9",
+      "title": "ชาวโคราชเฮ! “นิกร” รมว.พม. ปักหมุด อ.พิมาย ขยายโครงการ 30 บาทรักษาทุกที่ \"หมอข้างบ้าน\" ช่วยดูแลสุขภาพกลุ่มเปราะบาง - ปชช. พร้อมตั้งเป้าปี 70 ผุดห้องพยาบาลชุมชนทั่วประเทศกว่า 60 แห่ง",
+      "summary": "นายนิกร รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ ประกาศขยายโครงการ หมอข้างบ้าน ที่อำเภอพิมาย เพื่อดูแลสุขภาพกลุ่มเปราะบางและประชาชน และตั้งเป้าปี 2570 จัดตั้งห้องพยาบาลชุมชนทั่วประเทศกว่า 60 แห่ง ข่าวไม่ได้ระบุงบประมาณหรือวันเริ่มดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRGh2b1NkdThFVFBOY0hQTWNDLUVHSGdMY1NOWGxNM0JWN0lDZDZXMDlPbVVZM1hNMmphellLbVFaU044TlFzV0UwTHY4RnpnU3c?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-28T07:59:55Z",
+      "category": "health",
+      "provinces": [
+        "นครราชสีมา"
+      ],
+      "eastern": false,
+      "score": 84,
+      "why": "ประกาศขยายโครงการบริการสุขภาพเพื่อกลุ่มเปราะบางพร้อมเป้าหมายระดับประเทศ"
+    },
+    {
+      "id": "712880f2",
+      "title": "“นิกร” รมว.พม. เปิดสถานธนานุเคราะห์ สาขา 48 จ.นครปฐม ขยายโอกาสประชาชนเข้าถึงแหล่งเงินทุนรัฐ ลดพึ่งพาหนี้นอกระบบ ชูโปรโมชัน “จำนำปุ๊บ ฟรีดอกเบี้ยปั๊บ” 1 เดือน ตั้งเป้าขยายครบ 51 สาขา ภายในปี 2570",
+      "summary": "นายนิกร รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ เปิดสถานธนานุเคราะห์สาขา 48 จังหวัดนครปฐม เพื่อให้ประชาชนเข้าถึงแหล่งเงินทุนของรัฐและลดการพึ่งพาหนี้นอกระบบ มีโปรโมชัน “จำนำปุ๊บ ฟรีดอกเบี้ยปั๊บ” เป็นเวลา 1 เดือน และตั้งเป้าขยายให้ครบ 51 สาขาภายในปี 2570",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vejRydUhOTTBiV3lxVHJmeklPbHRBRnIzTENpV1c1RUsyOUUzcUZGdTZzVkpnSTN0N21yc285TE96eEtLaFRpcDgzSnRmMWpydEFvRDhmX18tZTh3R3RUX0g0MFFHQ0lpbXc?oc=5",
+      "source": "nationtv.tv",
+      "published_at": "2026-12-29T02:21:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "นครปฐม"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการช่วยเหลือค่าครองชีพและลดหนี้นอกระบบ มีเป้าหมายและระยะเวลาชัดเจน"
+    },
+    {
+      "id": "2792b605",
+      "title": "‘นพ.พินัย’ เปิดปมงบ ‘7 นางฟ้า’ พุ่ง 7 พันล้าน จี้เปิดที่มาเงินส่วนเกิน หวั่นกระทบงบสุขภาพอื่น",
+      "summary": "นพ.พินัย อนุกรรมการ สปสช.เขต 13 เปิดข้อมูลงบบริการนวัตกรรม 7 นางฟ้า ปี 68 ตั้งไว้ 2,180 ล้านบาท แต่ใช้จริงแตะ 7,000 ล้านบาท ปี 69 เกลี่ยงบจากกองทุนอื่นเติมกว่า 1,800 ล้านบาท พบเบิกจ่ายผิดพลาดต้องเรียกคืน 93.77 ล้านบาท และตั้งคำถามต่อประสิทธิภาพในการลดความแออัดของโรงพยาบาลรัฐ",
+      "url": "https://www.hfocus.org/content/2026/12/40781",
+      "source": "Hfocus",
+      "published_at": "2026-12-29T06:06:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "งบสุขภาพระดับชาติและผลต่อโรงพยาบาลรัฐ"
+    },
+    {
+      "id": "887e607d",
+      "title": "พาณิชย์ยะลายกสินค้าจำเป็นบุกตลาดเบตง ภายใต้โครงการ \"ไทยช่วยไทย ลดค่าครองชีพเพื่อชาวยะลา\"",
+      "summary": "สำนักงานพาณิชย์จังหวัดยะลาจัดกิจกรรมนำสินค้าจำเป็นออกจำหน่ายในตลาดเบตง ภายใต้โครงการ \"ไทยช่วยไทย ลดค่าครองชีพเพื่อชาวยะลา\" เพื่อช่วยบรรเทาภาระค่าครองชีพของประชาชนในพื้นที่ ทั้งนี้ยังไม่ปรากฏรายละเอียดด้านราคาและระยะเวลาดำเนินโครงการในเนื้อข่าว",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10UjlmZ0xrRmo0ZG13M25oV3BpOVM0bE16TEFVbkpBZWtTZmlqeHE2M2JIZWRjMkZKeEJaV3NkaXEwSWdtOFQ2UHhxMkRhcUIzckc1QU04dXA?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-28T12:43:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ยะลา"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการลดค่าครองชีพระดับจังหวัด"
+    },
+    {
+      "id": "b2cf3258",
+      "title": "ชาวโคราชเฮ! “นิกร” รมว.พม. ปักหมุด อ.พิมาย ขยายโครงการ 30 บาทรักษาทุกที่ 'หมอข้างบ้าน' ช่วยดูแลสุขภาพกลุ่มเปราะบาง - ปชช.",
+      "summary": "รัฐมนตรีว่าการกระทรวงการพัฒนาสังคมและความมั่นคงของมนุษย์ (นายนิกร) ประกาศขยายโครงการ 30 บาทรักษาทุกที่ ในรูปแบบ “หมอข้างบ้าน” ที่อำเภอพิมาย จังหวัดนครราชสีมา เพื่อดูแลสุขภาพของกลุ่มเปราะบางและประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Ib0ZqaFBSc3lIbEtUMnFRM1ZUSFlrR3JpY2dQREhvVFhtZG5vY2tpYmZhRUpEVGFUMDh5a0c5SnQ2YXBKbVFZSkJWSVZxNjE3NW1CcFI0SGRKSWNGckh4VXhLejlMVTZDdlRSeTZn?oc=5",
+      "source": "Head Topics",
+      "published_at": "2026-12-28T09:13:00Z",
+      "category": "health",
+      "provinces": [
+        "นครราชสีมา"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการเฉพาะพื้นที่ที่ส่งผลต่อกลุ่มเปราะบางโดยตรง"
+    },
+    {
+      "id": "0c0cab37",
+      "title": "เปิด 5 สิทธิ รัฐช่วยผู้สูงอายุ 2,000-60,000 บาท ที่คนไม่ค่อยรู้!",
+      "summary": "รายงานสรุปห้าสิทธิที่รัฐให้ความช่วยเหลือผู้สูงอายุ ซึ่งมีมูลค่าตั้งแต่ 2,000 ถึง 60,000 บาท โดยเน้นสิทธิที่ประชาชนส่วนใหญ่ยังไม่ทราบ ข่าวไม่ได้ระบุรายละเอียดเงื่อนไขการรับสิทธิและกำหนดการแต่ละรายการในส่วนที่แสดงมา",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0zVXFlOExQOG10N1M3MWNxSDY5WmtCeGZ5emhCR1phR2xfcUQ0dnQxYVhSQ2lhUWx4dlprdXZ4OXFVVWQwZEpSSmQ1NGw?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-28T06:42:00Z",
+      "category": "elderly",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มีสิทธิสวัสดิการผู้สูงอายุพร้อมมูลค่าเงินที่ชัดเจน",
+      "first_seen": "2026-12-27"
+    },
+    {
+      "id": "e8c51d7c",
+      "title": "ครม. เคาะคงเป้าเงินเฟ้อปี 70 ที่ 1-3% รับมือวิกฤตพลังงาน-ดูแลค่าครองชีพ",
+      "summary": "คณะรัฐมนตรีมีมติคงเป้าหมายอัตราเงินเฟ้อของปี 2570 ไว้ที่ร้อยละ 1 ถึง 3 เพื่อรับมือวิกฤตพลังงานและดูแลค่าครองชีพของประชาชน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLVVzU3RFWm5RWTliVXQwYWFNRmJTS1M5M1VjNVR3c2U2Mzg0Q0NEQk9SakdpZ2dLZEtwek13NDdyWVpaZ0F6Q1dGZGMwMG1yR2JrTEF3?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-29T07:30:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการดูแลค่าครองชีพระดับชาติ"
+    },
+    {
+      "id": "e356d5f3",
+      "title": "คลัง รัดเข็มขัดรายจ่ายรัฐ 6 ด้าน บีบงบเหลือ 18% ต่อจีดีพี ชงทบทวนสิทธิรักษาขรก.บรรจุใหม่",
+      "summary": "กระทรวงการคลังเตรียมมาตรการรัดเข็มขัดด้านการใช้จ่ายภาครัฐ โดยตั้งเป้าลดงบประมาณรายจ่ายให้เหลือร้อยละ 18 ของผลิตภัณฑ์มวลรวมในประเทศ ผ่านการดำเนินการ 6 ด้าน และมีการเสนอให้ทบทวนสิทธิการรักษาพยาบาลของข้าราชการที่บรรจุใหม่ ซึ่งอาจส่งผลต่อสวัสดิการภาครัฐ",
+      "url": "https://www.matichon.co.th/economy/news_6030597",
+      "source": "มติชน",
+      "published_at": "2026-12-29T06:24:45Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "มาตรการปรับลดงบและสวัสดิการภาครัฐ"
+    },
+    {
+      "id": "7d865cf8",
+      "title": "‘ของขวัญปีใหม่’ สิทธิของประชาชน ‘ไม่นับหนึ่งใหม่’ เร่งรัฐยกระดับนโยบายสู่สวัสดิการสังคมที่เข้าถึงได้จริง",
+      "summary": "ประเด็น 'ของขวัญปีใหม่' ในฐานะสิทธิของประชาชน ระบุว่าภาครัฐควรเร่งยกระดับนโยบายสู่สวัสดิการสังคมที่เข้าถึงได้จริง รายงานข่าวนี้ไม่ระบุตัวเลขงบประมาณหรือมาตรการเฉพาะ จึงเป็นข้อเรียกร้องเชิงนโยบายทั่วไป",
+      "url": "https://news.google.com/rss/articles/CBMihgpBVV95cUxNTjJCWnpkX1RVMkZoTE9nVHM3UlNZajR3Q2htZTV0YXNUQk9ISGFXYkVEMXptWGN4bWhGODJyYnZqVENjYmVYQ1ZQajFPdU5pUEhFdFpST1RsVE85ekV0bXo3a1pKUVdlSWlWbGtHbGoxSTE3MFRNVVh3bUNNUWlZLUhvYThabS0tVzNFOHpUbEFNVmhocVdhem5XVEhsNXpCaTRnMlppY2YyMm1aMVRaWW01LXFtakRCV2t5STU4NEZaZlcwWURNVUQ1enJlV3kzRkVaUTZyRmMybWIxTFVfZTVpZ043ZVFMSEVsUUI4RWsxZThhOHN4Zm1wVmN1N2JxQzg2TzhCc0FFbGsyVTl5WHRxRjRwX3FKQUxfT1F4WGtqSVVHMlgxWEt2TUNjUW1RN09XWVU3RWtVN1o0RlQzZEN6d1FEUEFObV9IMng5NjI0cFF2OUttMjc0Tzc1T0ZyMEl0OTZjTDdXc1Z4SXFSM2ZzSThGUmFnN0ZDSDd1VGN1Uzc0QkNoZnQxVzlMRWFKb2pPMnJ1eUVzcHF6T0VTQ05oS09JTmVjYmh4ZUFTWGlsOHUyQ0ZaZ2EtRHc2R2JFRHVyQWpUemRRQXVFX09PcVd0OGpHYk1WNlVONGlOOTFOZzBEOXNSNEkwbzNoanhQdWJUMmJfOXNYdXJRSE94M01qa1VnZmxxVXM2WHdyQXJSRXVaYTZkbzUxbkRYN0JXb1dRd3luTVRRbWloaXhvVVoyeGZJbFhYeHA1cExvUkpsMVJFLXFwdnJZNW1LNjBkZ253R3FmS0YzaV9xWkw0anhjdWo0bkF5Q0FBNThQU2lzZXVEQXJQRmxVeW9vNW1DUy10Wm5FTGR6aEw0OHdVcDhfQUVMVzREUTlKeGdNQjlSYnVQbk03Z1JkaGVVVkpDNU9KSnViSmswblJ5NXREeFRCOG52VGhObGkxR2FIYklBUUtpdV8wNEN6Nl80dGZ5d19WMjZ3ekVDMkFZN2QxUTF2MXBBTnliRkRJRkdtRnZzVFBrN2xoVWxEZnRUdDhZQkNoaWpkMTNhSDV5RlZfM29vSWF1ZEtrZWItazM3ZDZoc3RoVzREQUFUQ3JhMVJTclZMUVlKZTFvUTkzMjdfYkxIbmY3WVI4dHV5VnlwTk1iRmVlbVEtZGFKNjFrdkNBZWdTaUNQREJtS1dDX1d3dDN5RjQ1THVkWkhYWVBCVElwV3hSRGNrdDdkTGFLS09WS1BTQzF0eWNDdldnYVFkWUtoeGtoSGVRWXZSU2NLaFMxUS04ZkpnNWQ1YzBMeGwwbFVsM2dpVGZuV2d0d05CRFZPVmQ2d1lFc01sWjhSVWNZXzU0R25IcW11Q0NrWk4zbDBTZHNodlNpZWd6RVZtWnJjamZWNVkwTVRfWW9LTXl4UmNzNzBCcnptZzdDSElMT25QcWJYdEhveXFYOWJQWU5CSFdCbEVZT0hUYzExT2V6X00xLW5iWGVCZk9ITTlDRkItLVZIZ1FzbHN0UjFsaDItUk5yMURsY0F3dTZEemZSUUdEaVhnWk1mR0ZXVDJuZmpiUDRNRVJPOE9aNHU0QjFhdjNTcnkwVFZVbnFDT01FbEg3YmVPWDMtWEpwd0tJZ0VxRi11djZrNkJ2SV94dHh5YkMtWHlmUVlYbjVmWGM0YTVZM3EzeWZlbEE4elN3aFZIa0JwUzRBamNvaHpNTHhQNG9lUQ?oc=5",
+      "source": "Thai PBS",
+      "published_at": "2026-12-28T15:05:02Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "เกี่ยวข้องกับสวัสดิการสังคมระดับประเทศ แต่ยังไม่มีมาตรการหรือตัวเลขที่ชัดเจน"
+    },
+    {
+      "id": "022293e8",
+      "title": "จาก ‘วัคซีน HPV’ ประกันสังคม สู่โอกาส 3 กองทุนสุขภาพ จัดซื้อร่วมกัน เพิ่มอำนาจต่อรองราคา",
+      "summary": "รายงานแนวทางการจัดซื้อวัคซีน HPV ร่วมกันระหว่างกองทุนสุขภาพสามกองทุน ได้แก่ กองทุนประกันสังคม ซึ่งเป็นช่องทางที่อาจเพิ่มอำนาจต่อรองด้านราคาและลดค่าใช้จ่ายด้านสุขภาพของประชาชน ทั้งนี้เนื้อข่าวยังไม่ระบุจำนวนเงินหรือกรอบเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UOEJ5OHQzaExiM1NHcnhtV1puVi1DelhhV2JDd2xRSG1IOTZtdFJPTjdrUzB0d1ZoWVBqejF3bGR2Qkl2MHNlbTU3aHFUdlpFM1p3dXZySnN1REk?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-29T06:08:02Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "ข้อเสนอลดต้นทุนบริการสุขภาพ ยังไม่ชัดเจน"
+    },
+    {
+      "id": "41677026",
+      "title": "พาณิชย์ยะลาบุกเบตง! ขนสินค้าอุปโภคบริโภคลดสูงสุด 40% ช่วยประชาชนลดค่าครองชีพช่วงปีใหม่",
+      "summary": "สำนักงานพาณิชย์จังหวัดยะลานำสินค้าอุปโภคบริโภคไปจำหน่ายที่อำเภอเบตง ลดราคาสูงสุดร้อยละ 40 เพื่อช่วยประชาชนลดค่าครองชีพช่วงปีใหม่",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BWFJ4MGZNWTFicEVwZnIxWU9XVW0tVnc1TkVxQVBGRUdsdXphOXExYmJaQUk3MVMxZ1NHdDMyVEpzSlVody0zQnUxMkpJeHc?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-28T12:22:24Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ยะลา"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "มาตรการลดค่าครองชีพระดับจังหวัด"
+    },
+    {
+      "id": "0637af10",
+      "title": "สปสช. เร่งเครื่อง 3 กองทุนสุขภาพท้องถิ่น เพิ่มบทบาท อปท. ดูแลประชาชน",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) เร่งดำเนินงานกองทุนสุขภาพท้องถิ่นสามกองทุน และเพิ่มบทบาทขององค์กรปกครองส่วนท้องถิ่นในการดูแลประชาชนด้านสุขภาพ ข่าวไม่ได้ระบุจำนวนเงินหรือพื้นที่นำร่องที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5aM25QaVlPVHhvY0liSTNWNjlZbWswaW1yVEVMVmpoQXd1anhZQ0tUY3ZkZ2Vnc1k5ODZlaHN2N2FiRGFjLThjVWpfMXVqZE5fSGtzSlBjcGlWeXJpajh3NFdNWm1sVlNTQWc?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-28T09:45:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 68,
+      "why": "มาตรการระบบสุขภาพระดับท้องถิ่นที่เกี่ยวข้องกับประชาชนทั่วไป"
+    },
+    {
+      "id": "c0e7f0f3",
+      "title": "เติมงบบัตรทอง เป็นหน้าที่รัฐ UHC ไม่จำเป็นต้องฟรีหมด แต่เงินต้องไม่เป็นอุปสรรคการเข้าถึง",
+      "summary": "มีความเห็นว่าการเติมงบประมาณบัตรทองเป็นหน้าที่ของรัฐ และระบบหลักประกันสุขภาพถ้วนหน้า (UHC) ไม่จำเป็นต้องให้บริการฟรีทั้งหมด แต่ต้องไม่ให้เรื่องเงินเป็นอุปสรรคต่อการเข้าถึงบริการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNGdlVi1LRk9jTkZGa1BsY1VEaFphWFpiUGRZWVNnZzdyNkVIR2hQcHp5Z3BZUVdSVno0Y1Y2M0xRalctVXlTaHUwZE5fSXh6SmZBeTh3?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-29T05:06:26Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวข้องกับการเข้าถึงบริการสุขภาพของประชาชน แต่เป็นบทความความเห็นเชิงนโยบาย"
+    },
+    {
+      "id": "3b1865fb",
+      "title": "‘พัฒนา’ ห่วงประชาชนเดินทางปีใหม่ กำชับ สปสช. ดูแลสิทธิบัตรทอง เจ็บป่วยต่างถิ่นรักษาได้",
+      "summary": "นายพัฒนาห่วงใยประชาชนที่เดินทางในช่วงปีใหม่ และกำชับให้ สปสช. ดูแลสิทธิบัตรทองให้ประชาชนสามารถรับการรักษาพยาบาลเมื่อเจ็บป่วยในต่างถิ่นได้ ข้อความที่ได้รับไม่ระบุมาตรการหรือระยะเวลาที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5VVXYtY0hleHZDQzFZdVRBX3lfVk1CSFFpd0R2UUVUQWc3RDdfaDlSMklHZERUUkM2bnpsak9UZ0pEMGlEYTVhQ3NIQjlLcGtCLUNDaVZpLVVsT00?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-29T03:43:08Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เป็นมาตรการดูแลสิทธิการรักษาของประชาชน"
+    },
+    {
+      "id": "44bce1d1",
+      "title": "SMD100 ลุย ! ขยาย Sleep Test – CPAP สิทธิประกันสังคม-บัตรทอง หนุนโต",
+      "summary": "ข่าวระบุว่ามีการขยายบริการตรวจการนอนหลับ (Sleep Test) และการรักษาด้วยเครื่อง CPAP ภายใต้สิทธิประกันสังคมและบัตรทอง ข้อมูลในเนื้อข่าวที่ให้มาค่อนข้างจำกัด ไม่ปรากฏรายละเอียดด้านจำนวนเงิน วันที่เริ่มใช้ หรือเงื่อนไขการเข้าถึงบริการ",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5OcUplYWhoU0pLY0VZRkRlM0J3cWEwVmgyYW1yWkdhTjl3MkRiNHgyWkR5TkhyQWVCbi1hdllwU1dXRkJVNmFmc2tWazJ5dw?oc=5",
+      "source": "Hoonsmart",
+      "published_at": "2026-12-29T07:21:20Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "มาตรการด้านสุขภาพที่เกี่ยวกับสิทธิสวัสดิการ แต่รายละเอียดน้อย"
+    },
+    {
+      "id": "4e0cc192",
+      "title": "เปิดสมรภูมิราคาสินค้าไทย จับตาต้นทุนเขย่าค่าครองชีพ เงินเฟ้อปี 70 ชะลอตัว 1.1%",
+      "summary": "รายงานสถานการณ์ราคาสินค้าและต้นทุนที่อาจกระทบค่าครองชีพ โดยระบุว่าอัตราเงินเฟ้อในปี 2570 คาดว่าจะชะลอตัวลงอยู่ที่ร้อยละ 1.1 ทั้งนี้เนื้อข่าวไม่ได้ระบุรายละเอียดเพิ่มเติมเกี่ยวกับแหล่งที่มาของตัวเลขคาดการณ์",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UeHpmREtSM3Zvb1p0NEJlNm9vME9rM0pGQ01ZY3F5UkIxWWMyNVJIMGd1enVRam1aaXZPMlRPckNlMlZOVzZtSVpPaVl5ckpRTkZVdGdHRnl1ZWFfWW5wQ2hGclJEUFNzdjRibFpB?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-29T04:47:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "ข้อมูลเงินเฟ้อกระทบค่าครองชีพ"
+    },
+    {
+      "id": "343b7f25",
+      "title": "‘หมอวรงค์’ เสนอ สส.-สว. ใช้สิทธิ ‘บัตรทอง’ ลั่นจะได้รู้ปัญหาแท้จริงของบัตรทอง | The Bangkok Insight",
+      "summary": "นพ.วรงค์ เสนอให้ สส. และ สว. ใช้สิทธิบัตรทอง เพื่อให้เข้าใจปัญหาที่แท้จริงของระบบบัตรทองด้วยตนเอง ข้อเสนอนี้เป็นความเห็นส่วนบุคคลที่เกี่ยวข้องกับการบริหารระบบหลักประกันสุขภาพสำหรับประชาชนผู้มีรายได้น้อย โดยข่าวยังไม่ระบุรายละเอียดมาตรการหรือกำหนดเวลาดำเนินการ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAtdldFSDlMUVZOOXNLWVVBUklxeTZ2bjVFVk14U25pNnNmN0lxUU9oMXA1blpGd3BiZXhEZ2VGbzczaFhueFFVdU15YU5ieTdEcWZVR053?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-29T03:41:53Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 62,
+      "why": "เกี่ยวข้องกับบัตรทอง แต่เป็นความเห็นและข้อเสนอ"
+    },
+    {
+      "id": "621687f0",
+      "title": "\"หมอยง\" เตือนแรงใกล้ถึงจุดล้มละลาย \"ระบบโรงพยาบาล\" ย้ำประเทศต้นแบบ \"ระบบประกันสุขภาพ\" เปลี่ยนหมดแล้ว ชี้ไทยยิ่งหนัก \"สปสช.\" ไม่ได้แค่ใช้เงินจ่ายเพื่อรักษา ยังนำให้ NGO ดำเนินงาน!!!",
+      "summary": "นายแพทย์ยง ภู่วรวรรณ เตือนว่าระบบโรงพยาบาลอาจใกล้ถึงจุดล้มละลาย และชี้ว่าประเทศต้นแบบด้านระบบประกันสุขภาพได้เปลี่ยนแปลงระบบไปแล้ว ขณะที่ไทยมีความท้าทายมากกว่า เนื่องจาก สปสช. ไม่ได้ใช้เงินเพียงจ่ายค่ารักษา แต่ยังมอบหมายให้ NGO ดำเนินงานด้วย",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9uZ2hKODNIZ0cwV19LVUhLWTJoSkkzcUVULTdkdm5MX3JhX2NVbmUtZmhueDczdXl5NUd6SFhSRUdtekpBRi1Ma2k5bWRqOVU?oc=5",
+      "source": "topnews.co.th",
+      "published_at": "2026-12-29T04:51:58Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ความเห็นผู้เชี่ยวชาญเกี่ยวกับความยั่งยืนของระบบบัตรทอง"
+    },
+    {
+      "id": "ffeb388f",
+      "title": "ยืนยันตัวตน บัตรสวัสดิการแห่งรัฐ 2569 สำเร็จแล้ว ต้องทำอะไรต่อ?",
+      "summary": "มีการเผยแพร่ข้อมูลเกี่ยวกับการยืนยันตัวตนบัตรสวัสดิการแห่งรัฐปี 2569 และขั้นตอนที่ต้องดำเนินการหลังยืนยันตัวตนสำเร็จ ข้อความที่ได้รับไม่ปรากฏรายละเอียดขั้นตอนหรือกำหนดเวลาที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3d19hSXh3OVMyWVFTRVdxZ3FFbUxWU2RPcUdWVnVXWDdCcG5VUG5Qb0wtMEVxMmNDRGJwcVB2c3JIQWpZYi1wZVc1Z0g?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-29T03:09:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับบัตรสวัสดิการ แต่ข้อมูลไม่ครบ"
+    },
+    {
+      "id": "df80f6d7",
+      "title": "'หมอวรงค์' ชง 'สส.-สว.' มาใช้บัตรทองเหมือนปชช. หวังสัมผัสปัญหาจริงทั้งผู้ป่วย-หมอ-พยาบาล",
+      "summary": "นายนพ.วรงค์ เดชกิจวิกรม สส.บัญชีรายชื่อและหัวหน้าพรรคไทยภักดี เสนอให้ สส. และ สว. ใช้สิทธิบัตรทองเหมือนประชาชนทั่วไป เริ่มตั้งแต่ 1 มกราคม โดยให้เหตุผลเพื่อให้เข้าใจปัญหาจริงของผู้ป่วย แพทย์ และพยาบาล ข้อเสนอนี้เผยแพร่ผ่านเฟซบุ๊กพรรคเมื่อวันที่ 28 ธันวาคม 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40770",
+      "source": "Hfocus",
+      "published_at": "2026-12-28T13:38:59Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ข้อเสนอเชิงนโยบายที่เกี่ยวกับบัตรทอง แต่ยังเป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "04acbdbe",
+      "title": "'ณัฏฐ์ มงคลนาวิน' ผ่าปมร้อน 'บอร์ด สปสช.' ถูกตั้งคำถามอิทธิพล NGO-เงาทับซ้อนนโยบาย 'พรรคส้ม' ท่ามกลาง รพ.รัฐติดลบ 61.9%",
+      "summary": "มีการตั้งคำถามต่อบทบาทของคณะกรรมการ สปสช. ว่าอาจมีอิทธิพลจากองค์กรพัฒนาเอกชนและมีความเกี่ยวข้องทับซ้อนกับนโยบายของพรรคการเมือง ท่ามกลางข้อมูลที่รายงานว่าโรงพยาบาลรัฐมีผลประกอบการติดลบร้อยละ 61.9 ข่าวเป็นการวิเคราะห์และตั้งข้อสังเกต ไม่ได้ระบุผลการตรวจสอบอย่างเป็นทางการ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ENHFJSmptaF9PR3A4MFJfVkFkVFdJYkQ2Wi0wQWRNU201cFgxTDBMM0dEc0ZzSFVTRVliMjdNa1BMNUdIeTh6SlFjYlk1Z0hueDMw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-28T13:36:49Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นการกำกับดูแลบัตรทองและการเงินโรงพยาบาลรัฐ เป็นข้อวิเคราะห์"
+    },
+    {
+      "id": "429943ac",
+      "title": "บัตรสวัสดิการแห่งรัฐเดือนมกราคม 2570 เข้าวันไหน? ถอนเงินสดได้ไหม",
+      "summary": "มีการตั้งคำถามเกี่ยวกับวันที่บัตรสวัสดิการแห่งรัฐของเดือนมกราคม 2570 จะเข้าบัญชี และการสามารถถอนเงินสดได้หรือไม่ ข้อความที่ได้รับไม่ปรากฏคำตอบหรือรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0tQjJheGx6eGlxSUZjQWlrNVFYLXJCei1QeGZUa0poQWtaQ21QSEdCM3ZNSmhuQzZsTGlrQ2NydDRsdlFkN0RBbUFOaUJwVDR1?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-28T10:11:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการจ่ายเงินสวัสดิการ แต่ไม่มีข้อมูลยืนยัน"
+    },
+    {
+      "id": "e5691f58",
+      "title": "ปฏิทินจ่ายเงินบัตรสวัสดิการแห่งรัฐ มกราคม 2570 สรุปครบทุกสิทธิ",
+      "summary": "มีการเผยแพร่ปฏิทินการจ่ายเงินบัตรสวัสดิการแห่งรัฐสำหรับเดือนมกราคม 2570 โดยสรุปสิทธิต่าง ๆ ของผู้ถือบัตร เนื้อหาในหัวข้อข่าวระบุเพียงการสรุปสิทธิ ไม่ปรากฏวันที่จ่ายหรือจำนวนเงินในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WbmRlWTF5VUxHODQtN1hBaUdvZ3NPUXBWTHlUbTdwaVZiOGNCTFZqdzRfOGhfYzNDc1RWYXZNQi1HdTkzSHkwZEtyblpMS3E1QnRsN3NWYkg3aEVTVGZkejVZbVJkQQ?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-28T08:37:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการจ่ายเงินสวัสดิการ แต่รายละเอียดไม่ครบ"
+    },
+    {
+      "id": "8e14d535",
+      "title": "เช็กเลย! บัตรคนจนเดือน ม.ค. 70 กรมบัญชีกลางเปิดปฏิทินจ่ายเงิน ได้สิทธิอะไรบ้าง",
+      "summary": "กรมบัญชีกลางเปิดปฏิทินการจ่ายเงินบัตรสวัสดิการสำหรับเดือนมกราคม 2570 เผยแพร่โดยสื่อออนไลน์ ข้อความที่ได้รับไม่ปรากฏวันที่จ่ายเงินหรือรายละเอียดสิทธิที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xYkM3M2w3R3NUYld5Qkg4ajgxLTFQM2pxZURIYzJyUkMxQXRWMU1JeXVMaGZ1VjNRdHhWemVVZkl3R0M5cWN5S0RVTlRtUFlpclVfMTVB?oc=5",
+      "source": "SondhiX",
+      "published_at": "2026-12-28T06:14:00Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับการจ่ายเงินสวัสดิการ แต่เป็นข่าวสรุปจากสื่อ"
+    },
+    {
+      "id": "cec2c1be",
+      "title": "สปสช. แจงปมจ่าย NGO 47.6 ล้าน พบยอดตรงกับมูลนิธิด้าน HIV มีคลินิก 4 แห่ง ทำงานร่วมกับ รพ.",
+      "summary": "สปสช. ชี้แจงว่ายอดจ่ายเงิน 47.6 ล้านบาท ตรงกับมูลนิธิด้านเอชไอวีที่ขึ้นทะเบียนเป็นหน่วยบริการ มีคลินิก 4 แห่งทำงานร่วมกับโรงพยาบาล และ UNAIDS ยกเป็นตัวอย่างการจัดบริการโดยชุมชนของไทย พร้อมเชิญชวนประชาชนตรวจสอบข้อมูลการจ่ายเงิน",
+      "url": "https://www.hfocus.org/content/2026/12/40778",
+      "source": "Hfocus",
+      "published_at": "2026-12-29T02:25:12Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "รายละเอียดการชี้แจงงบบัตรทอง แต่เป็นการตอบข้อกังขาเฉพาะกรณี"
+    },
+    {
+      "id": "3444ce19",
+      "title": "ตั้งวงถกดราม่า “ร่วมจ่าย” ในสิทธิบัตรทอง หากแก้ พ.ร.บ.ใหม่ l ไทยรัฐนิวส์รูม - NEWSROOM Highlight",
+      "summary": "ไทยรัฐนิวส์รูมจัดวงเสวนาถกประเด็นการร่วมจ่ายในสิทธิบัตรทอง หากมีการแก้ไข พ.ร.บ.ใหม่ ข้อมูลที่ให้มาเป็นเพียงหัวข้อรายการ ไม่มีรายละเอียดข้อเสนอหรือจำนวนเงินร่วมจ่าย",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LQ1FhSTJsOWNMQUFuNDFFQVl3dHVEMi00a1ZWOV9ZQmctME1FZnlDa0VWVU41ZUFOTDk3dTRVY194Qm1kY1Vkb003b3pOTnNxd3ZWa21MV1paQTZJMWZlSVNmaWU4ZVdjMzBLeFZ6czI5dm9CMHF1TjdQMA?oc=5",
+      "source": "Thairath.co.th",
+      "published_at": "2026-12-28T16:11:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 58,
+      "why": "ประเด็นการร่วมจ่ายกระทบผู้ใช้บัตรทอง แต่เป็นการถกเถียงเบื้องต้น"
+    },
+    {
+      "id": "1ddd3b1f",
+      "title": "“ศ.สุชาติ” ยันไม่ต้องเลิกบัตรทอง ไม่ต้องร่วมจ่าย เสนอ สปสช. ตัดงานซ้ำซ้อน นำงบรักษาผู้ป่วย",
+      "summary": "ศาสตราจารย์สุชาติ ยืนยันว่าไม่จำเป็นต้องเลิกบัตรทองและไม่ต้องให้ผู้ป่วยร่วมจ่ายค่ารักษา พร้อมเสนอให้ สปสช. ตัดงานซ้ำซ้อนและนำงบประมาณไปดูแลผู้ป่วย ข้อความเป็นความเห็นเชิงนโยบาย ไม่มีมาตรการหรือตัวเลขที่ยืนยันจากหน่วยงานรัฐ",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBKN1ZISzI4RkIyWjlHN3lOQjJmYWlzc3Y4NXpjQWRiaEJWTzVVT0RsREwwOUdPdVhGTnlRZldKSE9pbFBEU1pDcGw0NnFobE5BajJESVg1Ync?oc=5",
+      "source": "สยามรัฐ",
+      "published_at": "2026-12-29T04:47:07Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นความเห็นเชิงนโยบายเกี่ยวกับสิทธิบัตรทอง"
+    },
+    {
+      "id": "23b38bfc",
+      "title": "เปิดจำนวนเงินช่วยเหลือ! มอบให้ครอบครัว หลัง ร.ต.อ.ธารณ เสียชีวิต | มุมข่าว",
+      "summary": "รายงานข่าวระบุว่ามีการมอบเงินช่วยเหลือให้แก่ครอบครัวของ ร.ต.อ.ธารณ หลังเสียชีวิต โดยเนื้อหาข่าวที่ให้มาไม่มีรายละเอียดจำนวนเงินหรือหน่วยงานผู้จ่าย",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HRWJLV0lxazZYcUtqUEdrd3lOYl91QmJQMXc5c0laaHA2T1RTQnBMdUNvcUtwWFVjRm1RaDFmdU93Z3dKc0tfcklXckozeGtxY3RPc0tB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-29T03:22:55Z",
+      "category": "other",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "การช่วยเหลือเฉพาะกรณี มีขนาดจำกัด"
+    },
+    {
+      "id": "b2955b51",
+      "title": "สวัสดิการรัฐไม่ดี แต่ยังจะเก็บ ‘ภาษีคนโสด’ ?",
+      "summary": "บทความตั้งประเด็นว่าสวัสดิการรัฐยังไม่ดีพอ แต่รัฐยังอาจเก็บ “ภาษีคนโสด” ข้อความที่ให้มาเป็นเพียงหัวข้อ ไม่มีรายละเอียดเกี่ยวกับนโยบายภาษีหรือแนวทางที่เสนอ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tT3ZkMU5WZkZtV0JOOEJvVEVRSWN1ZmVGazJ4M1NoRFhoVDlPdUxxTDhhNVJFN3I1SG03WnVfY3lCOERxWHlvcEhwMGxnYUlkYmhZ?oc=5",
+      "source": "The Momentum",
+      "published_at": "2026-12-29T03:01:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นประเด็นความเห็นและการวิพากษ์ ข้อมูลเชิงนโยบายยังไม่ชัดเจน"
+    },
+    {
+      "id": "cf84b1dc",
+      "title": "สปสช. แจงปมจ่าย NGO 47.6 ล้านบาท ยันตรวจสอบได้",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) ชี้แจงกรณีสื่อสังคมออนไลน์ตั้งคำถามเรื่องการจ่ายเงิน 47.6 ล้านบาทให้องค์กรพัฒนาเอกชน (NGO) แห่งเดียว โดย สปสช. ยืนยันว่าเป็นข้อมูลที่เปิดเผยต่อสาธารณะและตรวจสอบได้",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBhMzZ6ak40MTZsN0l0emQ1aUFMaThxMjQwbGdZTzJyMkdUNHk2bTB2U3FMV2FHSHdJX205X0pjSUZDcWhLNVNldzIydUlDZFRJMmFaWURCdGdHQ3lxY0tMMUtsRnRPUUdjZ2F0b3ROaGxId0puN2RUaE9xaVk?oc=5",
+      "source": "The Bangkok Insight",
+      "published_at": "2026-12-29T02:13:23Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับการบริหารงบบัตรทอง เป็นประเด็นการชี้แจงข้อกังขา"
+    },
+    {
+      "id": "f12b942c",
+      "title": "“สุชาติ” ค้านร่วมจ่ายบัตรทอง ชี้รักษาพยาบาลเป็นสิทธิขั้นพื้นฐาน ไม่ใช่การสงเคราะห์รัฐ เสนอรื้อภารกิจซ้ำซ้อน สปสช. นำงบกลับมาดูแลผู้ป่วย",
+      "summary": "ศาสตราจารย์สุชาติ เสนอคัดค้านการให้ผู้ใช้สิทธิบัตรทองร่วมจ่ายค่ารักษาพยาบาล โดยระบุว่ารักษาพยาบาลเป็นสิทธิขั้นพื้นฐาน และเสนอให้ สปสช. ตัดภารกิจที่ซ้ำซ้อนเพื่อนำงบประมาณกลับมาดูแลผู้ป่วย ข้อความเป็นความเห็นของบุคคลที่ให้สัมภาษณ์",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Ma2FTSk5pZ3JRZVdaNjd2R2RocC16SHlTenJReFZ6Mnc0WU56aDFNZGFTUDdhbDJMQ2NUQk9BSVUzNHF0R2lERFRfc2RrN2UzQUVkTGNVc0hhTWc2R0s4bVVzbw?oc=5",
+      "source": "banmuang.co.th",
+      "published_at": "2026-12-29T02:01:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เป็นความเห็นเชิงนโยบายเกี่ยวกับสิทธิบัตรทอง"
+    },
+    {
+      "id": "d16010ba",
+      "title": "พนักงานโรงงาน จ.ปราจีนบุรี ยื่นคำร้องต่อ สำนักงานสวัสดิการและคุ้มครองแรงงาน เพื่อขอความเป็นธรรม หลังถูกเลิกจ้างกะทันหัน รวม 154 คน | CH7ON ช่อง 7HD",
+      "summary": "พนักงานโรงงานใน จังหวัดปราจีนบุรี จำนวน 154 คน ยื่นคำร้องต่อสำนักงานสวัสดิการและคุ้มครองแรงงานเพื่อขอความเป็นธรรม หลังถูกเลิกจ้างกะทันหัน ข้อความที่ได้รับไม่ปรากฏผลการพิจารณาหรือค่าชดเชยที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE91WFVtcWgtWE1RODJsNnRBeUQzWW44aU1FeXhuUk1fQ3dLOWNZdktKVnlYVEgwM2ZrZXRRVkd0bG5Kbm5fVjBIRFJodw?oc=5",
+      "source": "ch7.com",
+      "published_at": "2026-12-28T11:21:26Z",
+      "category": "employment",
+      "provinces": [
+        "ปราจีนบุรี"
+      ],
+      "eastern": true,
+      "score": 55,
+      "why": "ผลกระทบด้านแรงงานต่อผู้มีรายได้น้อยในพื้นที่"
+    },
+    {
+      "id": "04dd2e9e",
+      "title": "บัตรทอง : ความจริงที่พูดไม่หมด โดย นพ.เรวัต วิศรุตเวช",
+      "summary": "นพ.เรวัต วิศรุตเวช เขียนบทความวิเคราะห์เกี่ยวกับระบบบัตรทอง โดยระบุว่ามีข้อเท็จจริงบางส่วนที่ยังไม่ถูกกล่าวถึงอย่างครบถ้วนในการอภิปรายสาธารณะ เนื้อหาในส่วนที่ปรากฏเป็นความเห็นของผู้เขียนและไม่มีมาตรการหรือตัวเลขที่ยืนยันได้จากข้อความที่ให้มา",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lWWpkVV9hTTBMY1VCRGNWUEkwTDItVXpFT2lfV2d3ZDV0b3lTdFBLaVhES0dOc282anFOa1RQbFdKWEV2MUs2MXJZOTF4TkhsOE8xc3ZCOUgzazBzSlc2UnlsZ3dWdw?oc=5",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-28T06:56:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับบัตรทอง แต่เป็นบทความความเห็น"
+    },
+    {
+      "id": "4a879118",
+      "title": "‘ภัสริน’ ซัดข้อเสนอ สว.เดชา เก็บ ‘ภาษีคนโสด-ไม่มีลูก’ สะท้อน 4 อคติ ย้ำมดลูกไม่ใช่ทรัพยากรของชาติ ชง 5 นโยบายสร้างสวัสดิการที่เป็นมิตรกับครอบครัว แก้วิกฤตเด็กเกิดน้อยที่ต้นเหตุ",
+      "summary": "ภัสริน ตอบโต้ข้อเสนอของ สว.เดชา ที่ให้เก็บภาษีคนโสดและคนไม่มีบุตร โดยระบุว่าข้อเสนอสะท้อนอคติ 4 ประการ และเสนอ 5 นโยบายสวัสดิการที่เป็นมิตรกับครอบครัวเพื่อแก้ปัญหาเด็กเกิดน้อย",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE44VjhSY2U2RlhTTVZTRzYxNndicDZCQWlPMGpvd1hiNzdZX1V0V3hwLXYwNHQwaUZWYjVkZzFyODBwMVZjbXBpeTNvbjJndElHWndpaVlKOFZXMkpqMURvU2RB?oc=5",
+      "source": "nationtv.tv",
+      "published_at": "2026-12-28T06:09:00Z",
+      "category": "children",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "นโยบายสวัสดิการครอบครัว เป็นการโต้แย้งความเห็น",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "668a11bf",
+      "title": "โฆษกไทยภักดีตอก กูรูส้ม เพิ่มงบสปสช. ไม่ใช่คำตอบเดียวกับการทำให้โรงพยาบาลมีเงินรักษาคนไข้",
+      "summary": "โฆษกไทยภักดีโต้แย้งความเห็นของนายกูรูส้มที่ว่าการเพิ่มงบประมาณ สปสช. เป็นคำตอบเดียวกับการทำให้โรงพยาบาลมีเงินรักษาผู้ป่วย โดยระบุว่าทั้งสองประเด็นไม่ใช่สิ่งเดียวกัน",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaTWVwVndSQ1FmeWYzS0o1QTlqM2VHcFhoWlZsdkx1d0dDOE1qTHVJeTduSHVDODExSmsybENHb3NlX0FEYXlvY3dsMXJUbV9DWnBhZWRYbjg?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-29T04:30:08Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เกี่ยวข้องกับงบบัตรทอง แต่เป็นการโต้เถียงทางความคิดเห็น"
+    },
+    {
+      "id": "95fcde7f",
+      "title": "\"สวนสัตว์เปิดเขาเขียว\" เปิดบ้านต้อนรับปีใหม่ 2570 เปิดให้เด็ก และผู้สูงอายุ เที่ยวฟรี 4 วันเต็ม",
+      "summary": "สวนสัตว์เปิดเขาเขียวเปิดให้เด็กและผู้สูงอายุเข้าชมฟรีตลอด 4 วันในช่วงต้อนรับปีใหม่ 2570 ข้อมูลที่ให้มามีเพียงหัวข้อข่าว ไม่มีรายละเอียดเพิ่มเติมเรื่องวันที่หรือเงื่อนไข",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBVdFQ4Zlc4NGNwbXdwem02M2dQbWs0UGU5cmlxdmtsdVpWRS1RNF9wQXMxZkk2elNORmh3NWhqWG0xUXVuTGZQY1VjNA?oc=5",
+      "source": "ช่อง 7",
+      "published_at": "2026-12-28T07:56:26Z",
+      "category": "other",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 50,
+      "why": "เป็นการให้สิทธิพิเศษแก่กลุ่มเด็กและผู้สูงอายุ แต่เป็นกิจกรรมท่องเที่ยวและมีขอบเขตจำกัด"
+    },
+    {
+      "id": "4340a99b",
+      "title": "หมอวรงค์ท้า! เสนอ สส.–สว. ใช้บัตรทอง 30 บาท เริ่ม 1 ม.ค. สัมผัสปัญหาจริงของประชาชนและบุคลากรแพทย์!",
+      "summary": "นพ.วรงค์ เสนอให้ สส. และ สว. ใช้บัตรทอง 30 บาทเป็นเวลาเริ่มต้นวันที่ 1 มกราคม เพื่อสัมผัสปัญหาจริงของประชาชนและบุคลากรแพทย์ ข้อมูลในข้อเสนอยังไม่ปรากฏรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qbGZSbHVZeXlFcUZEZWNtSUZIdkwxSWRwV2djaUhoUnk0TXdJLVl1STNPOF8zUnlzcUhETHlvX25VOWtqYTFib3RLN2dFXzNDcURzTg?oc=5",
+      "source": "News1Live",
+      "published_at": "2026-12-29T06:30:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "ข้อเสนอความเห็นส่วนบุคคล เนื้อหาสั้น"
+    },
+    {
+      "id": "81963246",
+      "title": "ปมทวงหนี้นอกระบบ",
+      "summary": "ข่าวกล่าวถึงประเด็นการทวงหนี้นอกระบบ ซึ่งเป็นปัญหาที่กระทบประชาชนรายได้น้อยจำนวนมาก แต่ข้อมูลในหัวข้อและเนื้อหาสั้นเกินกว่าจะระบุรายละเอียดเหตุการณ์ ผู้เกี่ยวข้อง หรือมาตรการได้",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNczJKSG56bmZPRjFXS1R3MW1RZi1VYnFuTmtzaXJxRXd5UHVlVjRMbFN1bkE4OERSSmRCc2FObHJ5ZlM1c19JeHJvNGxCNzB3SlZNakdYcWdXdThKMElMbDVLaXVVTFl5VHNfMTJObndTeXJtYXIxQk55bGJFTmdCaDBrN19fdS1Ub3ZYLVpUOGd0SlVRNHJZWnpTQTR1S3dRZEpJTnZ4bk0xM29FWkt3ZjRFOFNZZFJLRVpQaUdHNmZraDFRQjhSUktEX0ZlSTdmNEdRT3ZrcGhUUFg4dTVucXloS2xOZVVGanhkdFRMejQ1NjlRZ2VUVXBOMVJFaXREUkdZQXpDeTdpUXlhMHc?oc=5",
+      "source": "Workpoint TV",
+      "published_at": "2026-12-28T21:45:43Z",
+      "category": "debt",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับหนี้ของประชาชน แต่ข้อมูลไม่เพียงพอ",
+      "first_seen": "2026-12-23"
+    },
+    {
+      "id": "1f0a32a8",
+      "title": "สุริยา เยาวสังข์ ดาราดังยุค 80 วอนเร่งเยียวยาน้ำท่วมแฟลตคลองจั่น",
+      "summary": "นักแสดงสุริยา เยาวสังข์ ออกมาเรียกร้องให้เร่งเยียวยาผู้ได้รับผลกระทบจากน้ำท่วมที่แฟลตคลองจั่น ข่าวไม่ได้ระบุจำนวนผู้ประสบภัย มาตรการช่วยเหลือ หรือหน่วยงานที่รับผิดชอบ",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02dFlubXRqQ2lkZUdZTm1rOHBDNWpCQkxtTlhKY3FvR19jdWxLeFpJRm5VTFhXQXNWOXBUb29oeEhtRUNWUDM4ZkNjUHp6RkF0?oc=5",
+      "source": "Thaiger",
+      "published_at": "2026-12-28T07:30:00Z",
+      "category": "disaster",
+      "provinces": [
+        "กรุงเทพมหานคร"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องกับการเยียวยาประชาชนแต่รายละเอียดจำกัด",
+      "first_seen": "2026-12-28"
+    }
+  ]
+}
