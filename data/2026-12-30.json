@@ -1,0 +1,612 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T07:38:41Z",
+  "window": {
+    "from": "2026-12-29T05:37:53Z",
+    "to": "2026-12-30T07:37:53Z"
+  },
+  "stats": {
+    "fetched": 216,
+    "excluded_by_blocklist": 0,
+    "ai_input_tokens": 14564,
+    "ai_output_tokens": 12157,
+    "cost_thb": 0.28,
+    "runs": 1,
+    "kept": 39,
+    "eastern": 2,
+    "national": 37,
+    "new": 36,
+    "followups": 3,
+    "sources": 26
+  },
+  "items": [
+    {
+      "id": "5935e560",
+      "title": "เงินเข้าปีใหม่ 70 วันโอน 3 กลุ่มเปราะบาง ม.ค. รับเงินไวขึ้น",
+      "summary": "เงินช่วยเหลือปีใหม่ 70 วันโอนให้กลุ่มเปราะบาง 3 กลุ่ม โดยเงินจะถึงมือผู้รับในเดือนมกราคม รายละเอียดจำนวนเงินและเงื่อนไขการรับเงินของแต่ละกลุ่มยังไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9rb3NmQ0xlUy01aFBuX2VMUDlZS2o5b1ltX19OQlFnN1BZVnF1Tm9NRkxKRVowVFRKYUtwNWo0eVFQTkxmajNCMS1nTQ?oc=5",
+      "source": "ช่อง 7",
+      "published_at": "2026-12-29T09:14:47Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "เงินโอนถึงกลุ่มเปราะบางโดยตรง"
+    },
+    {
+      "id": "846c1d15",
+      "title": "กระทรวงการคลัง เตือนผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐ ปี 2569 กว่า 3 แสนราย เร่งยืนยันตัวตน (e-KYC) ภายใน 12 มกราคม 2570 เพื่อไม่ให้พลาดสิทธิ",
+      "summary": "กระทรวงการคลังเตือนผู้ได้รับสิทธิบัตรสวัสดิการแห่งรัฐ ปี 2569 กว่า 3 แสนราย ให้เร่งยืนยันตัวตนผ่านระบบ e-KYC ภายในวันที่ 12 มกราคม 2570 เพื่อไม่ให้พลาดสิทธิ ข่าวเผยแพร่โดยกรมประชาสัมพันธ์",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83YjRGOVFYVnRITzBDSkNEUmxJU0MyYTVreEZnVThKb21NTDhEU2lLNlRkd2NvendGcDhrcWtSalBzMFFvUnZIanV5em9WbkV5R24tOF9fb09fY3FnbEhiT2dXMUNlT19HS3liV2ZoN3hva2dOUkE?oc=5",
+      "source": "กรมประชาสัมพันธ์",
+      "published_at": "2026-12-29T06:14:06Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 92,
+      "why": "นโยบายระดับชาติ มีจำนวนผู้ได้รับผลกระทบและกำหนดเวลาชัดเจน"
+    },
+    {
+      "id": "8546d0c0",
+      "title": "สปสช.โอนเงินบัตรทอง 4,080 ล้านให้ รพ.ทั่วประเทศ เร่งจ่ายค่าตอบแทนบุคลากรให้เป็นปัจจุบัน",
+      "summary": "สปสช. โอนเงินบัตรทองจำนวน 4,080 ล้านบาทให้โรงพยาบาลทั่วประเทศ เพื่อเร่งจ่ายค่าตอบแทนบุคลากรให้เป็นปัจจุบัน ข้อมูลที่ให้มาไม่ระบุวันที่โอนเงินโดยละเอียด",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6031594",
+      "source": "มติชน",
+      "published_at": "2026-12-30T06:35:15Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "เงินบัตรทองจำนวนมากที่ถึงโรงพยาบาลทั่วประเทศ"
+    },
+    {
+      "id": "be558622",
+      "title": "เดอะมอลล์โคราชปิด กระทบลูกจ้าง 680 คน ประกันสังคมเร่งเข้าแจงสิทธิว่างงาน รับเงินชดเชย 60%",
+      "summary": "เดอะมอลล์โคราชปิดกิจการ ส่งผลกระทบต่อลูกจ้างจำนวน 680 คน ประกันสังคมเร่งชี้แจงสิทธิประโยชน์กรณีว่างงาน โดยผู้ประกันตนจะได้รับเงินชดเชยร้อยละ 60 ของค่าจ้าง",
+      "url": "https://www.matichon.co.th/local/quality-life/news_6031504",
+      "source": "มติชน",
+      "published_at": "2026-12-30T05:45:49Z",
+      "category": "employment",
+      "provinces": [
+        "นครราชสีมา"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "ผลกระทบแรงงานและสิทธิว่างงานในพื้นที่"
+    },
+    {
+      "id": "f9aaf3ab",
+      "title": "บัตรสวัสดิการแห่งรัฐบัตรคนจน ใครต้องยืนยันก่อน 12 ม.ค. 70",
+      "summary": "บทความจาก TrueID ระบุผู้ที่ต้องยืนยันตัวตนก่อนวันที่ 12 มกราคม 2570 สำหรับบัตรสวัสดิการแห่งรัฐ เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีรายละเอียดเพิ่มเติมเกี่ยวกับกลุ่มเป้าหมาย",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KekFrN0FHVTVTZDZDQ2pGUVlDMHdDX0JvaTRoYVZxN1lrNkJjMlhaYTIzVzlSaGJqOGRYdmMtQnJWNVQwRU9YQkZzT0ZJcGZFMVJzVWtB?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-29T14:17:36Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มีกำหนดเวลายืนยันตัวตนชัดเจน"
+    },
+    {
+      "id": "cec7dba8",
+      "title": "เปิดมาตรการรัฐบาลอนุทินรับปี 2570 ลดค่าครองชีพ แก้หนี้ เติมทุน เพิ่มสิทธิแรงงาน ประชาชนได้อะไรบ้าง?",
+      "summary": "รายงานมาตรการของรัฐบาลสำหรับปี 2570 ที่มุ่งลดค่าครองชีพ แก้ไขหนี้สิน เติมทุน และเพิ่มสิทธิแรงงาน ข้อมูลที่ให้มามีเพียงหัวข้อข่าว จึงไม่ปรากฏรายละเอียดของแต่ละมาตรการหรือวงเงิน",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9fX0Myc09QOHdlczRBWkZMaUFJVWlBQXhYVXRzeHB0b3FadGFWSWNqOXFaMllLUGI2V1JucGFuUlZITGttRHBLb1QwbkNJZ3p0ZFlwWjRiZzdyWEtSOVM5YUtoWXVxZw?oc=5",
+      "source": "thestandard.co",
+      "published_at": "2026-12-29T12:09:58Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการรัฐครอบคลุมหลายด้าน แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "3f2dae0a",
+      "title": "เคาะงบ 5,805 ล้านบาท อุดหนุนค่าโดยสารร่วมรถไฟฟ้า ลดภาระค่าครองชีพประชาชน",
+      "summary": "คณะรัฐมนตรีอนุมัติงบประมาณ 5,805 ล้านบาท เพื่ออุดหนุนค่าโดยสารร่วมรถไฟฟ้า โดยมีวัตถุประสงค์ลดภาระค่าครองชีพของประชาชน ข่าวไม่ระบุรายละเอียดการดำเนินการหรือกำหนดเวลาเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XQmJ3VVZlbjdKTVhmdG4zVnNyMjJrQ3Buei0tcmFHVVlBTVBFVmZKeGpMVkdacHRObnNlNGpWVnZqbHNKVWlyVVhtdks3cDBzSkhjdm9sRGNHYlE?oc=5",
+      "source": "thairath.co.th",
+      "published_at": "2026-12-29T10:16:33Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการอุดหนุนค่าครองชีพที่มีงบประมาณชัดเจน"
+    },
+    {
+      "id": "aad3faf3",
+      "title": "ครม. ทุ่ม 5.8 พันล. ลดค่าครองชีพปชช. ผ่านตั๋วร่วมรถไฟฟ้า - มิติหุ้น | ชี้ชัดทุกการลงทุน",
+      "summary": "คณะรัฐมนตรีอนุมัติงบประมาณ 5.8 พันล้านบาท เพื่อลดค่าครองชีพของประชาชนผ่านตั๋วร่วมรถไฟฟ้า ข่าวเป็นเรื่องเดียวกับมาตรการอุดหนุนค่าโดยสารรถไฟฟ้า โดยไม่มีรายละเอียดการดำเนินการเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xa1ZibGt5ZzhwcG9GS25waDE4eGZIMUtQM3B3a1ZsaC03cXNhcTgzMHY4WER1RTZKZmdNRHhhS3NMaXBvSDM0cEZQWXI4N05XckJuS0t3?oc=5",
+      "source": "มิติหุ้น",
+      "published_at": "2026-12-29T09:13:44Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 85,
+      "why": "มาตรการอุดหนุนค่าครองชีพที่มีงบประมาณชัดเจน ซ้ำกับข่าวอื่น"
+    },
+    {
+      "id": "3f020b92",
+      "title": "บัตรสวัสดิการแห่งรัฐ เดือนมกราคม 2570 เงินเข้ากี่บาท",
+      "summary": "รายงานจาก Sanook และแหล่งข่าวอื่นเกี่ยวกับบัตรสวัสดิการแห่งรัฐ เดือนมกราคม 2570 ระบุประเด็นจำนวนเงินที่จะเข้าบัญชี และรายงานว่ามีผู้ได้รับสิทธิกว่า 3 แสนคนที่ยังไม่ยืนยันตัวตน โดยกำหนดเวลาถึง 12 มกราคม 2570",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE14dVBoRGFWdEZHMXlRbm5weVFSbzlZcjZXaTZucmJsQ2FwaGUzdk9tSC1wLUs1RkhtUUxlcFlfbzhSRjY1Wjk2WlhueVI?oc=5",
+      "source": "Sanook",
+      "published_at": "2026-12-30T06:58:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มีกำหนดเวลายืนยันตัวตนและเกี่ยวข้องกับการรับเงินโดยตรง"
+    },
+    {
+      "id": "34db3ef7",
+      "title": "‘กรมบัญชีกลาง’ อัปเดตบัตรสวัสดิการแห่งรัฐ ม.ค.70 จ่ายอะไรบ้าง",
+      "summary": "bangkokbiznews รายงานการอัปเดตบัตรสวัสดิการแห่งรัฐ มกราคม 2570 โดยอ้างอิงกรมบัญชีกลาง ระบุรายการที่จะจ่ายในเดือนดังกล่าว เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีจำนวนเงินรายละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOaU5ZdUNaSjhjV3cydUhPWlBZemRfXzJZSkVSWDZjRWJQSmkzM3VTSDVvcHJQSUY4c1VxVFo0X2NtaTA4QVl0LVpLb3NlTlZVODVmb3lKMUhCVjVXenRILUJybDk3dw?oc=5",
+      "source": "bangkokbiznews",
+      "published_at": "2026-12-30T05:25:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "อ้างอิงหน่วยงานราชการและเกี่ยวกับการจ่ายเงินจริง"
+    },
+    {
+      "id": "e69bb132",
+      "title": "ครม. เคาะงบกลางปี 70 กว่า 5.8 พันล้านบาท อุดหนุน “ค่าโดยสารรถไฟฟ้า” ลดภาระค่าครองชีพ",
+      "summary": "คณะรัฐมนตรีเห็นชอบงบกลางปี 2570 กว่า 5.8 พันล้านบาท เพื่ออุดหนุนค่าโดยสารรถไฟฟ้า เพื่อลดภาระค่าครองชีพ เป็นข่าวเดียวกับรายการที่เกี่ยวข้องกับการอนุมัติงบกลางของคณะรัฐมนตรี",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CbUcyYlJoUk53dWs5OGdrMXBpT1A0c1pvUnFMZFZpRFE5emE4a1pYckJ3N2lmSDJ4aDVfMFJBc2Ztb19tSTA2TmJiLU45WWVWVEVv?oc=5",
+      "source": "ข่าวหุ้นธุรกิจออนไลน์",
+      "published_at": "2026-12-29T15:03:40Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดค่าครองชีพที่มีวงเงินชัดเจน (ซ้ำกับข่าวอื่น)"
+    },
+    {
+      "id": "be2a374f",
+      "title": "รัฐบาลมอบของขวัญปีใหม่ 2570 จัดเต็ม 17 หน่วยงาน ลดค่าครองชีพ-เพิ่มรายได้",
+      "summary": "รัฐบาลมอบของขวัญปีใหม่ 2570 จากการดำเนินงานของ 17 หน่วยงาน มุ่งลดค่าครองชีพและเพิ่มรายได้ของประชาชน รายละเอียดมาตรการแต่ละรายการยังไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1lNDIxRnpZQ0pFUlFSREdPRHIwRDdXdk53aUQwT3hKS0pkTEp4SVJWQkN1d1dTbEhWRmFyeWR0Z0pVSWRfZ2VkWUZSaC1VVm5FZkFjTQ?oc=5",
+      "source": "Thaipost.net",
+      "published_at": "2026-12-29T08:39:23Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดค่าครองชีพและเพิ่มรายได้ระดับชาติ"
+    },
+    {
+      "id": "1e96e0ed",
+      "title": "ครม. อนุมัติงบกลาง 5,805.38 ลบ. อุดหนุนอัตราค่าโดยสารร่วมรถไฟฟ้า ลดภาระค่าครองชีพประชาชน",
+      "summary": "คณะรัฐมนตรีอนุมัติงบกลางจำนวน 5,805.38 ล้านบาท เพื่ออุดหนุนอัตราค่าโดยสารร่วมรถไฟฟ้า เพื่อลดภาระค่าครองชีพของประชาชน ข้อมูลที่ให้มาไม่ระบุระยะเวลาการใช้งบประมาณหรือรายละเอียดการลดค่าโดยสาร",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1NT3dFTnc0UWsySGZiaHZVQ1JsVzhZRFFLLUs1dkI0SVNYUURzTnlaRlZyR2dGMUhucTdFOGNCZlZ5VTdDd3BwdkRNdVA2Vl9G?oc=5",
+      "source": "สำนักข่าวอินโฟเควสท์",
+      "published_at": "2026-12-29T08:26:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดค่าครองชีพที่มีวงเงินชัดเจน"
+    },
+    {
+      "id": "4c0fb568",
+      "title": "17 ของขวัญปีใหม่ จากรัฐบาลอนุทิน จัดเต็มมาตรการลดค่าครองชีพ",
+      "summary": "รัฐบาลอนุทินเปิดตัวมาตรการของขวัญปีใหม่รวม 17 รายการ มุ่งลดค่าครองชีพของประชาชน รายละเอียดเชิงตัวเลขและระยะเวลาของแต่ละมาตรการยังไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hTmlleEh6VTl1aS1OZnpKODRkTk9zdk9rajlFN3dBM1dCbjRlNnJleUJNT1h4MTVZWFg0eFBLcElEWWxKNlNQZlhjMy01ZXhkTXVmbEpza0xvQXE0?oc=5",
+      "source": "TNN Thailand",
+      "published_at": "2026-12-29T08:14:34Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 80,
+      "why": "มาตรการลดค่าครองชีพระดับชาติ"
+    },
+    {
+      "id": "13949fce",
+      "title": "เปิดของขวัญปีใหม่ 70 รัฐบาลจัดเต็ม ลดค่าครองชีพ–เที่ยวฟรี–เพิ่มเครดิต AI | ข่าวหุ้นธุรกิจ",
+      "summary": "รัฐบาลเปิดของขวัญปีใหม่ 70 รายการ ครอบคลุมการลดค่าครองชีพ การท่องเที่ยวฟรี และการเพิ่มเครดิตด้าน AI รายละเอียดเชิงปริมาณและระยะเวลาไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81b0hYc0R3UWU0cGM5MTJUOVZNMkJzYjBDQk9mRkw4NDdRdWNoSEtkc3pZNmptY2Y3RlhBYTF0YlA4WE9URGF1dldyelc0WWpGdHJ3ZHRB?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-30T03:08:42Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "มาตรการลดค่าครองชีพระดับชาติ"
+    },
+    {
+      "id": "f00e9b07",
+      "title": "เปิดปม “บัตรทอง” เงินภาษีเกือบ 3 แสนล้านบาท ชี้ปัญหาบริหารกองทุน",
+      "summary": "รายงานประเด็นบัตรทองที่ใช้เงินภาษีเกือบ 3 แสนล้านบาท และชี้ถึงปัญหาในการบริหารกองทุน ซึ่งเป็นกองทุนหลักประกันสุขภาพที่ครอบคลุมประชาชนจำนวนมาก เนื้อหาในส่วนสรุปไม่ได้ระบุรายละเอียดของปัญหาที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOOUxIeXUwQjlIa0VWQ3dDSXJubUh0Q3FlY19qaWhXa3U5QndDdU03OVVmbEo0R1FJamh5VjVnSW1EZ25MREJrNXdlTEZrRWVBcFcydVpfOXVJSXpmQXZyNUt0UkVmdUlCZWV4ZFdoMWNYMmNHa3ZqQWdxLU1DS0JRb2RvVjY2RmVwVEE?oc=5",
+      "source": "pptvhd36",
+      "published_at": "2026-12-30T02:12:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 78,
+      "why": "ประเด็นบัตรทองและงบประมาณขนาดใหญ่"
+    },
+    {
+      "id": "375fe50a",
+      "title": "บัตรสวัสดิการแห่งรัฐ มกราคม 2570 เงินเข้าวันไหน ได้สิทธิอะไรบ้าง",
+      "summary": "บทความจาก thansettakij เกี่ยวกับบัตรสวัสดิการแห่งรัฐ มกราคม 2570 ครอบคลุมวันที่เงินเข้าและสิทธิที่ผู้ถือบัตรจะได้รับ เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีรายละเอียดตัวเลขหรือวันที่โดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE82T3NPV2tfeFg4N2tGNU5YbzdEOW45Ui1ObHJWb2g1UEV0U1dyaEhuNW9QRGlTcUNWSVJadVdVMFVjeTFzeGc4ZGNMMWJJeVpWUkF6YnNGdWhsMkgt?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-30T01:28:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เกี่ยวกับวันรับเงินและสิทธิที่ได้รับจริง"
+    },
+    {
+      "id": "b3a12ae3",
+      "title": "รัฐแจกหนักปีใหม่ 70 ”ลดน้ำมัน 1 บาท-ค่าครองชีพ 17 หน่วยงาน“",
+      "summary": "รายงานระบุว่ารัฐแจกของขวัญปีใหม่ 70 รายการ ประกอบด้วยการลดราคาน้ำมัน 1 บาท และมาตรการค่าครองชีพจาก 17 หน่วยงาน แหล่งข่าวเป็นโซเชียลมีเดียซึ่งควรตรวจสอบกับข้อมูลทางการก่อนเผยแพร่",
+      "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxNQ3NMQTNwX3dVMlptUzQ4aWdBZXVEUHh4dTZMSEhXRUJ3T3NUaWFTLTdEbUJCRDR1RFVpWV93ZEdEM20wQVVkd01DdEZoOVVGYVlaYlBDenl2SFRsYVVuVEVjLWw1UFVYRmszVnNuRUpZQ2ttZENvWmJUbHJ3LTQ2YjJjZ0J1bGwyTW03QWk4VGQzOXk4ZzZWX0ZIUmdxNzhETi04YUtMZ2tIRzRWM09ZU0tsTXduRE5hQ0RsM2NudW9vZnB2Rk5lb3d4eS11aDFESENFcmg5LWZfQVNJYnYxeWJCUm14OEI4aENLMzRsNTdPdkJtUXVIcE9PMWtGblBJNkVMbzN0OHIxV0NqZkstUXFrREJpSDJxcjltWXBqd2Z1cEFqWnlvVlRpMWpJZm5UNkNmRlVSQjZ4ZjZQX2FheDlsM3FVM0phY09uYnpwWURyblVEUEhxQllXV1FFWTVua2NYVzJicmw2dTBJdXhtOUNzN2tyZTFGaG1KVk5PdVJfakJ5TWRkSWd5WmFuTHpRZEhuR0FsdFZzeE9xQ2Q0bFlMVjJhVU9hN0k5TUwzcWNDLTFWMzJBRmVZbG5xQUhZdktoZnRfcTU1V0ZpUHpCbEVHcTNFb0VGUXY2UzI2blhWQlQwUW5JekZ5dVhPLVYtdWhwbXZCVVhvVmNxVVNOWTBZZlphbmhOLVJKZ2pMUFdDNVBOR3dydVZVSjdOM2JTeFJPNmdKR3V1eDRSSmRSSkpub3J6ZWtGUFlFcEF5RENGQWE5Z3BpbUpybTJ0NW5CMkJNSGVxNzNQTmNjd0hid2xuUVRoTkFBM0lxeXlGWVZoOHRHREkxdlJKYzV4LUZrcmFmOU1vU3pkakE2YXhDeUNya0hCZFUza0gxejZKZDdiUy03RWJDQk9B?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-29T08:33:59Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "มาตรการลดราคาน้ำมันและค่าครองชีพ แต่แหล่งข่าวไม่เป็นทางการ"
+    },
+    {
+      "id": "28737ba4",
+      "title": "มกราคม 2570 บัตรสวัสดิการแห่งรัฐจ่ายอะไรบ้าง? เปิดสิทธิครบทั้ง 2 รอบ ใครได้บ้างเช็กเลย",
+      "summary": "บทความจาก thainewsonline ระบุว่าบัตรสวัสดิการแห่งรัฐเดือนมกราคม 2570 มีการจ่ายสิทธิครบทั้งสองรอบ และให้ผู้อ่านตรวจสอบว่าตนเองได้รับสิทธิหรือไม่ เนื้อหาในส่วนที่แสดงไม่มีจำนวนเงินรายละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE45RHlXOUE4MVR4SGJOODI0T01NWkRlNUFjemkwWkp4VzYwM09zM01ERk5yYUZKVXNFM3VnNUNlNUlFalVvcjJNZXhKcTQxN25fTHhr?oc=5",
+      "source": "thainewsonline",
+      "published_at": "2026-12-29T07:15:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 75,
+      "why": "เกี่ยวกับการจ่ายสิทธิจริงในเดือนมกราคม 2570"
+    },
+    {
+      "id": "bce1355f",
+      "title": "‘ศ.สุชาติ’ ชง สปสช.ลดงานป้องกันโรคที่ซ้ำซ้อนกับ ‘สธ.-สสส.’ เพื่อนำงบประมาณกลับรักษาผู้ป่วย",
+      "summary": "ศาสตราจารย์สุชาติเสนอให้ สปสช. ลดงานป้องกันโรคที่ซ้ำซ้อนกับ สธ. และ สสส. เพื่อนำงบประมาณกลับมาใช้ในการรักษาผู้ป่วย ข้อเสนอนี้มุ่งจัดสรรทรัพยากรด้านสุขภาพให้เกิดประโยชน์แก่ผู้ป่วยมากขึ้น",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wbEx4TlpEU1cyOFJhdFd0SG52SEZoNzR0dkVkV1NCMzU3S2JHUVQ4WlluZ1UwUmlIdTd6enU2T241UzJZOUFkSzk2Mm1PZ3dxcUtUcGRIaw?oc=5",
+      "source": "Hfocus.org",
+      "published_at": "2026-12-29T09:57:50Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 72,
+      "why": "ข้อเสนอปรับงบบริการสุขภาพของ สปสช."
+    },
+    {
+      "id": "45d6d34d",
+      "title": "โอนเงินแล้ว! 4,080 ล้านบาท ให้ \"รพ. - รพ.สต.\" หลังหารือร่วมกัน เสริมสภาพคล่องหน่วยบริการ",
+      "summary": "สำนักงานหลักประกันสุขภาพแห่งชาติ (สปสช.) โอนเงินจำนวน 4,080 ล้านบาทให้โรงพยาบาลและโรงพยาบาลส่งเสริมสุขภาพตำบล แบ่งเป็นงบ OP-PP ล่วงหน้า 2,590 ล้านบาท และงบ Hardship 1,490 ล้านบาท เพื่อเสริมสภาพคล่องให้หน่วยบริการจัดบริการและจ่ายค่าตอบแทนบุคลากร โอนเมื่อวันที่ 30 ธ.ค. 2569",
+      "url": "https://www.hfocus.org/content/2026/12/40798",
+      "source": "Hfocus",
+      "published_at": "2026-12-30T06:23:22Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มีการโอนเงินจริงจำนวนมากที่ส่งผลต่อหน่วยบริการสาธารณสุขทั่วประเทศ"
+    },
+    {
+      "id": "a95ff215",
+      "title": "วิ่งฟรี มอเตอร์เวย์ 5 สาย ช่วงปีใหม่ 2570 เช็กเลยมีเส้นทางไหนบ้าง!",
+      "summary": "รัฐบาลเปิดให้วิ่งฟรีบนมอเตอร์เวย์ 5 สาย ระยะทางรวม 545 กิโลเมตร ช่วงปีใหม่ 2570 ภายใต้โครงการของขวัญปีใหม่ของกระทรวงคมนาคม เพื่อลดค่าใช้จ่ายในการเดินทางของประชาชน รายละเอียดช่วงเวลาที่แน่นอนยังไม่ปรากฏในข้อความที่ได้รับ",
+      "url": "https://www.khaosod.co.th/around-thailand/news_10517296",
+      "source": "ข่าวสด",
+      "published_at": "2026-12-30T04:07:08Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "มาตรการลดค่าใช้จ่ายเดินทางที่มีผลต่อประชาชนทั่วไป"
+    },
+    {
+      "id": "fc74ebde",
+      "title": "ผ่าปมร้อนทางออก ‘บัตรทอง’",
+      "summary": "รายงานข่าวระบุถึงการหาทางออกสำหรับปัญหาที่เกิดขึ้นกับบัตรทอง ซึ่งเป็นสิทธิหลักด้านหลักประกันสุขภาพของประชาชนผู้มีรายได้น้อย เนื้อหาในส่วนสรุปมีจำกัด จึงยังไม่ทราบรายละเอียดของมาตรการที่เสนอ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56VnlXNHNzSnA0SGlNVUdyS2NwQVBEOFpwMlB4VEd6RFNIOFZ1em5yU092S3lmRDIydWM0eWRhUHpjX0hUZ1dZTmJzQjZPSXNuS3Nv?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-29T14:35:40Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "ประเด็นบัตรทองโดยตรง แต่เนื้อหาสั้น",
+      "first_seen": "2026-12-28"
+    },
+    {
+      "id": "f7ee0569",
+      "title": "อัปเดตวงเงิน “บัตรสวัสดิการแห่งรัฐ” มกราคม 2570",
+      "summary": "รายงานอัปเดตวงเงินของบัตรสวัสดิการแห่งรัฐสำหรับเดือนมกราคม 2570 โดยสถานีโทรทัศน์ ททบ. 5 เนื้อหาในข้อมูลที่ให้มามีเพียงหัวข้อข่าว จึงไม่ปรากฏรายละเอียดจำนวนเงินหรือกลุ่มผู้มีสิทธิ์",
+      "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxOVWdYX2l3cVN0NlFkd0d2MkUwNUtsTk9Ja2dDOEx2WFVKSUoxY3Z3Z2RQSFFZbExYZUNaRVpSY214U2g5akxQYjZvUExra203UHI1TnlXWXhyeVJZaGVXQ3REZmZ4RlJoMWFRTC1ud01Gd0xYZ0xNbkZQc2ZWbW1qUFJXTW1TTzA2WXhuV1dQejBuVjBYanBmQ2dMV29YN2ZHRWcyS2plZW1jQlh2VnhhSThmT3hrLW1qeGZ0VzhIcUYxdml3S0t1WWV6Q0V1ZEZIRVNzcHQxQXhVYnhhU1FNaGlWb2lYa1BGUjByY05Kc0xBZ2pJWUQ4VjRBem5CTW0taS1wZDlSczNnRGZTU1BWYVpHdEVabVowYm5pckFzclRLZE8zY1hMS3NDazg0UGlXQkoyWFBMZ0ExUFpvd1JSRWZQdkxTaTR5b0R3VW1uU2IzVUlCaGZSQjhsbnhUZ25obXFWUElzQ3lHMU9VS2lXdXdlSkMxd0xJNFF3VlFJZlJKWEJMZGtaY3JPVXZwRGdISzFFemVtUGpKRkZqUjdEcFF3TV9XQmg3cEpCaWhJX2syVlVzSXI4bjczeFN5MWF6LW5FYU4wR3RDU3BRQkZwVXphNHpnWXRZbnY4RS1ETDJ3S0drS25CLVlGTEg2U00yUWdweUhvRmlCaXhreEJrdkFVZ2g5UENFTmFNVUlzZ01OLXZRblZabXl4RmNGRGM?oc=5",
+      "source": "ททบ. 5",
+      "published_at": "2026-12-29T07:50:00Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 70,
+      "why": "เกี่ยวข้องกับบัตรสวัสดิการโดยตรง แต่ข้อมูลจำกัด"
+    },
+    {
+      "id": "0bda53c8",
+      "title": "เพจ \"Doctor กล้วย\" โพสต์ทวงค่าตอบแทน ฉ.10-ฉ.11 และ P4P รพ.ค้างจ่าย จี้เร่งจ่ายก่อนปีใหม่!",
+      "summary": "เพจ Doctor กล้วยโพสต์ทวงถามค่าตอบแทน ฉ.10 ฉ.11 และ P4P ที่โรงพยาบาลยังค้างจ่ายบุคลากรสาธารณสุข พร้อมชี้ว่า สปสช. โอนเงิน OP-PP ล่วงหน้าบางส่วนแต่ไม่ได้กำชับให้นำไปจ่ายค่าตอบแทน และเรียกร้องให้จ่ายก่อนปีใหม่ เป็นความเห็นจากผู้ดูแลเพจ",
+      "url": "https://www.hfocus.org/content/2026/12/40797",
+      "source": "Hfocus",
+      "published_at": "2026-12-30T05:49:31Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ประเด็นการจ่ายเงินบุคลากร เป็นความเห็นจากเพจ"
+    },
+    {
+      "id": "bcfad3af",
+      "title": "ชลบุรีส่งต่อน้ำใจ! ผู้ว่าฯ นำทีมแจก “ตู้ปันสุข” 200 ชุด ช่วยประชาชนลดค่าครองชีพรับปีใหม่",
+      "summary": "ผู้ว่าราชการจังหวัดชลบุรีนำทีมแจก “ตู้ปันสุข” จำนวน 200 ชุด เพื่อช่วยประชาชนลดค่าครองชีพในช่วงปีใหม่ เป็นกิจกรรมระดับจังหวัด",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YY1AtTE1RLVVENVpuLWJIWjlWWk9PSzZUa0pyOE05YWVUX0xXTUttUXdGUWxkbUlRUnJidmJKLTI2aTdoTlFwdm8tdm9rSFk?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-30T04:44:43Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 65,
+      "why": "โครงการระดับจังหวัด ขนาดเล็ก"
+    },
+    {
+      "id": "02160e3d",
+      "title": "หมอม็อด ซัดเดือด! สปสช.-สภาผู้บริโภค ค้านแก้ กม.บัตรทอง กลัว ปชช. เสียสิทธิ์ หรือกลัวเสียอำนาจ?",
+      "summary": "นายแพทย์ม็อด ออกมาคัดค้านการแก้ไขกฎหมายบัตรทอง ร่วมกับ สปสช. และสภาผู้บริโภค โดยมีข้อกังวลว่าประชาชนอาจเสียสิทธิ์ หรือเป็นการรักษาอำนาจขององค์กร ข้อมูลที่ให้มาไม่ระบุรายละเอียดของร่างแก้ไขกฎหมาย",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kMTdQdFpON2d6M2lfczg2MXZickhqNU10NmhYV2hsc01NdEZOZUFyYTcwM1luaVJlTzBpQVk3SEIyMHBISkRNMXlWd2NvbFlCZ0Z1UERNdw?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-30T01:33:21Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "ประเด็นสิทธิการรักษาบัตรทอง แต่เป็นความเห็นทางการเมือง"
+    },
+    {
+      "id": "0bebf085",
+      "title": "บัตรสวัสดิการแห่งรัฐบัตรคนจน ม.ค. 2570 เช็กสิทธิรับเงิน",
+      "summary": "บทความจาก TrueID เกี่ยวกับบัตรสวัสดิการแห่งรัฐ (บัตรคนจน) สำหรับเดือนมกราคม 2570 เน้นการเช็กสิทธิการรับเงิน เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีรายละเอียดจำนวนเงินหรือวันที่โดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yS1U3QlhPdW9ScnRJbkprRkh5WTVsTzFENVBMd2ZScUFpMUdKT0N4bXNpYm1HV1lKUzZYUE1WTUJ5ZG8yd2p6ckwxVHA0d05xUTBaQlhn?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-29T09:47:30Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวกับการรับเงินสวัสดิการ แต่เนื้อหาสั้น"
+    },
+    {
+      "id": "e8c51d7c",
+      "title": "ครม. เคาะคงเป้าเงินเฟ้อปี 70 ที่ 1-3% รับมือวิกฤตพลังงาน-ดูแลค่าครองชีพ",
+      "summary": "คณะรัฐมนตรีมีมติคงเป้าหมายอัตราเงินเฟ้อปี 2570 ไว้ที่ร้อยละ 1-3 เพื่อรับมือวิกฤตพลังงานและดูแลค่าครองชีพของประชาชน ข่าวไม่ระบุมาตรการเฉพาะเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RLVVzU3RFWm5RWTliVXQwYWFNRmJTS1M5M1VjNVR3c2U2Mzg0Q0NEQk9SakdpZ2dLZEtwek13NDdyWVpaZ0F6Q1dGZGMwMG1yR2JrTEF3?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-29T07:30:00Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 65,
+      "why": "เกี่ยวข้องกับค่าครองชีพในภาพรวม แต่เป็นเป้าหมายเชิงนโยบายทั่วไป",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "88e42452",
+      "title": "บัตรทองต้องรู้!! ย้ายสิทธิออนไลน์ได้เลย | The Bangkok Insight",
+      "summary": "ข่าวแนะนำให้ผู้ถือบัตรทองทราบว่าสามารถย้ายสิทธิการรักษาพยาบาลผ่านช่องทางออนไลน์ได้ ข้อมูลในเนื้อข่าวมีจำกัด ไม่ระบุขั้นตอนหรือเงื่อนไขโดยละเอียด",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySENlRzhoU1ppaXk3RnZYbUw4TXRrWDVKbmFPcG9DYVkzSkY2bzd2VVdtVWlxaXJTR1pmN29aSVFIeGc0RWVrb0hFMlRFU1d1cFJEU0l3?oc=5",
+      "source": "LINE TODAY",
+      "published_at": "2026-12-29T11:57:20Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวข้องกับสิทธิบัตรทอง แต่เป็นข่าวเชิงแนะนำและข้อมูลน้อย"
+    },
+    {
+      "id": "59c533ac",
+      "title": "บัตรสวัสดิการแห่งรัฐบัตรคนจน 5 สิทธิที่ควรรู้ก่อนใช้จ่ายจริง",
+      "summary": "บทความจาก TrueID เกี่ยวกับบัตรสวัสดิการแห่งรัฐ (บัตรคนจน) นำเสนอสิทธิห้าประการที่ผู้ถือบัตรควรทราบก่อนใช้จ่ายจริง เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีรายละเอียดเพิ่มเติม",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE13cTYtOG1kQjdQZDQ5VUswTC1TYVItLUxIa3M1ZEg5em8xQVRWbC1adzR0Y2lQaHBobF9LTVJfSFVIMkxuUmU3c2dwOS1LdWNUWE1KMUdB?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-29T10:17:37Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับสิทธิบัตรสวัสดิการ แต่เนื้อหาสั้น"
+    },
+    {
+      "id": "d998df7f",
+      "title": "บัตรสวัสดิการแห่งรัฐบัตรคนจน เดือนมกราคมเงินเข้าวันไหน ?",
+      "summary": "บทความจาก TrueID ตั้งคำถามเกี่ยวกับวันที่เงินบัตรสวัสดิการแห่งรัฐเดือนมกราคมจะเข้าบัญชี เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีวันที่ระบุ",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WM0cyaDB4UGtLQ3hDSUVIc01zRmZMUmpLUEtvRV9LWkticTJUWjNXNF9Id0hFY01fcnd5V0Q4ZWo3Slh0SmlkS21uQXdvdko5U3dYTDdn?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-29T10:17:37Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "เกี่ยวกับวันรับเงิน แต่เนื้อหาสั้นและไม่มีวันที่ยืนยัน"
+    },
+    {
+      "id": "da0880e1",
+      "title": "บัตรสวัสดิการแห่งรัฐบัตรคนจน เช็กสิทธิอะไรบ้าง?",
+      "summary": "บทความจาก TrueID เกี่ยวกับบัตรสวัสดิการแห่งรัฐ (บัตรคนจน) อธิบายการตรวจสอบสิทธิและสิทธิที่ควรทราบก่อนใช้จ่ายจริง เนื้อหาในส่วนที่แสดงมีเพียงหัวข้อ ไม่มีรายละเอียดจำนวนเงินหรือวันที่โดยตรง",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE56bFYyRnd4TXA2VGVfX05FQTZaMjduM09RQUNNVVdJbnNPc3VvQTQwZndMY1JnWXdFTDhwZVd6SU0ySnM5RUcyMGtjc29OODBGVWxVanZR?oc=5",
+      "source": "TrueID",
+      "published_at": "2026-12-29T09:47:30Z",
+      "category": "welfare_card",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "หัวข้อเกี่ยวกับสิทธิบัตรสวัสดิการ แต่เนื้อหาสั้น"
+    },
+    {
+      "id": "e71b3887",
+      "title": "พรรคประชาชน บี้ค่าแรงขั้นต่ำ-ปฏิรูปประกันสังคม ตั้งฉายา “เชฟหนิม ผัดวันประกันพรุ่ง”",
+      "summary": "พรรคประชาชนเรียกร้องให้รัฐบาลดำเนินการเรื่องค่าแรงขั้นต่ำและการปฏิรูปประกันสังคม โดยวิจารณ์การเลื่อนการดำเนินการของรัฐมนตรีที่เกี่ยวข้อง ข้อมูลที่ให้มาไม่ปรากฏตัวเลขค่าแรงหรือแผนการปฏิรูปที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9NdEVWOGFZTVN6Qm05bnd5QWx3R09peWp0SHg2TGNiRURwYlFmWTBZZm1yNzhTc3BLb3c0eWZ3bmRwb1lTZ1h2VjVOTFpEM0xwb2hmZTM0ckJ4Mms?oc=5",
+      "source": "thairath.co.th",
+      "published_at": "2026-12-29T08:41:30Z",
+      "category": "employment",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 60,
+      "why": "ประเด็นแรงงานและประกันสังคม เป็นการเมืองและความเห็นฝ่ายค้าน"
+    },
+    {
+      "id": "541d1c34",
+      "title": "‘สุชาติ’ แนะทางแก้ปัญหา ‘บัตรทอง’ จาก 3 หน่วยงานมีภารกิจทับซ้อนกันหลายเรื่อง",
+      "summary": "นายสุชาติเสนอแนวทางแก้ไขปัญหาบัตรทองที่มีภารกิจของหน่วยงานทับซ้อนกันสามแห่ง ข่าวระบุเป็นข้อเสนอแนะ ไม่มีมติหรือมาตรการที่ดำเนินการแล้ว",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOR0xuR09rTi1uN0E1YW9vaTg3YURpdU85dnpESkxQdWVfeFRwSzFuTzRjd0QwbnIzWXFFU2VtemRZYnQ4cTVxMGRGRFI4M2l5Tll3?oc=5",
+      "source": "เดลินิวส์",
+      "published_at": "2026-12-29T07:56:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "เกี่ยวข้องกับบัตรทองในเชิงนโยบาย แต่เป็นความเห็นและข้อเสนอ"
+    },
+    {
+      "id": "e0359878",
+      "title": "ผู้ว่าฯ ชลบุรี มอบเงินเยียวยา 6 แสนบาท ช่วยครอบครัวตายายเหยื่อถูกขวานทำร้ายเสียชีวิตที่พนัสนิคม",
+      "summary": "ผู้ว่าราชการจังหวัดชลบุรีมอบเงินเยียวยา 600,000 บาทแก่ครอบครัวของตายายที่เสียชีวิตจากการถูกขวานทำร้ายในพื้นที่อำเภอพนัสนิคม เป็นการช่วยเหลือครอบครัวผู้สูญเสียในระดับท้องถิ่น",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TTmNXdmwxY3ZicmZxemVqeXdRZ1pEY2tlTS1jd0lMMm84aE9SWXJYc2txbUVfSjdwREUwaVlLTVpwbzZyTWdnNEs4ZXUtQjA?oc=5",
+      "source": "www.topnews.co.th",
+      "published_at": "2026-12-29T07:03:31Z",
+      "category": "cash_transfer",
+      "provinces": [
+        "ชลบุรี"
+      ],
+      "eastern": true,
+      "score": 55,
+      "why": "เงินเยียวยาระดับจังหวัด กลุ่มเป้าหมายเป็นผู้สูงอายุ แต่ผลกระทบเฉพาะพื้นที่"
+    },
+    {
+      "id": "022293e8",
+      "title": "จาก ‘วัคซีน HPV’ ประกันสังคม สู่โอกาส 3 กองทุนสุขภาพ จัดซื้อร่วมกัน เพิ่มอำนาจต่อรองราคา",
+      "summary": "รายงานแนวคิดให้กองทุนสุขภาพสามแห่งจัดซื้อวัคซีน HPV ร่วมกัน เพื่อเพิ่มอำนาจต่อรองด้านราคา โดยเริ่มจากประเด็นวัคซีนของกองทุนประกันสังคม เนื้อหาในส่วนสรุปยังไม่มีมาตรการหรือจำนวนเงินที่ชัดเจน",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UOEJ5OHQzaExiM1NHcnhtV1puVi1DelhhV2JDd2xRSG1IOTZtdFJPTjdrUzB0d1ZoWVBqejF3bGR2Qkl2MHNlbTU3aHFUdlpFM1p3dXZySnN1REk?oc=5",
+      "source": "The Coverage",
+      "published_at": "2026-12-29T06:08:02Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 55,
+      "why": "แนวคิดด้านการจัดซื้อยาและวัคซีน ยังไม่มีมาตรการชัดเจน",
+      "first_seen": "2026-12-29"
+    },
+    {
+      "id": "3c89cd25",
+      "title": "สปสช. แจงปมจ่ายเงิน NGO แห่งเดียว 47.6 ล้านบาท ชี้เป็นมูลนิธิด้าน HIV",
+      "summary": "สปสช. ชี้แจงกรณีการจ่ายเงินจำนวน 47.6 ล้านบาทให้องค์กรพัฒนาเอกชนเพียงแห่งเดียว โดยระบุว่าเป็นมูลนิธิด้าน HIV ข่าวไม่ระบุรายละเอียดเพิ่มเติมเกี่ยวกับเงื่อนไขการจ่ายเงิน",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBJVGgtWVlldVRlMFhGTUVyNWZMbFNUemxWRm9wMjl3bmVqSjJFeVdPT3NLUTRtZFRUNU9RcG04WUF6RUk3ZF9IeUpYMnNmb2cxRDNkajk2d0xYUGFSNk1VeEpJa25Uenpscmc?oc=5",
+      "source": "thansettakij",
+      "published_at": "2026-12-29T08:50:00Z",
+      "category": "health",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 50,
+      "why": "เป็นการชี้แจงประเด็นการใช้เงินของหน่วยงานสุขภาพ เกี่ยวข้องแต่ไม่ใช่มาตรการโดยตรง"
+    },
+    {
+      "id": "7fabab2e",
+      "title": "กรมพัฒนาธุรกิจฯ จัดเต็มของขวัญปีใหม่ 2570 มอบลดค่าครองชีพสูงสุด 70% พร้อมยกระดับบริการดิจิทัล สะดวก รวดเร็ว ไม่มีวันหยุด",
+      "summary": "กรมพัฒนาธุรกิจการค้าจัดกิจกรรมของขวัญปีใหม่ 2570 โดยมีการลดค่าครองชีพสูงสุดร้อยละ 70 และยกระดับบริการดิจิทัลให้สะดวกและรวดเร็ว รายละเอียดโครงการและเงื่อนไขการลดราคาไม่ได้ระบุในส่วนสรุป",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5RnA1bDNrdEpQQkxRN01MdzlwOUwwSFF0UjZ0M1VEWjctaVhtM2tmTWRrdkZzT2VOTE96QlZneG85MU5YeFB1R21IZHJRRXlWVG44dUZnRkxqaXM?oc=5",
+      "source": "แนวหน้า",
+      "published_at": "2026-12-29T06:41:20Z",
+      "category": "cost_of_living",
+      "provinces": [
+        "ทั่วประเทศ"
+      ],
+      "eastern": false,
+      "score": 45,
+      "why": "เกี่ยวข้องค่าครองชีพ แต่เป็นกิจกรรมส่งเสริมการขาย"
+    }
+  ]
+}
